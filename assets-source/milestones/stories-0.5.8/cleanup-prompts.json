@@ -1,0 +1,19 @@
+{
+  "generation_method": "built-in image_gen",
+  "created": "2026-10-07",
+  "approval": "pending human review",
+  "prompts": [
+    {
+      "id": "teacher_cleanup",
+      "prompt": "Use case: background-extraction. This image is the edit target, not a style reference. Preserve the entire Teacher medal design exactly: central rod, scroll, reddish wood, bronze rim, rivets, scratches, colors and painterly surface. Change ONLY transparency outside the complete physical outer medal silhouette. Remove all stray external faint alpha speckles and haze, including barely visible pixels far from the rim. Outside the actual bronze rim must be fully transparent with alpha0, clean empty transparent generous margins and no castshadow/glow. Keep the complete rim uncut and natural antialiased boundary; don't alter any interior pixel, no new subject/background/text. Output single centered square icon with a complete medal occupying75% of canvas and truly completely empty transparent border."
+    },
+    {
+      "id": "learned_on_road_cleanup",
+      "prompt": "Use case: background-extraction. Supplied image is the edit target. Preserve the entire Learned on the Road medal: scroll tied with twine, grey waystone, wooden walkingstaff, deepred wooden disc, bronze rim, rivets and roughbrushwork. Change ONLY the alpha outside the actual round bronze rim. Clear all stray semitransparent speckles/haze far beyond its silhouette to alpha0; no castshadow no glow. Keep natural antialiasing preciselyat rim, generous evenly transparent square margins and the entire complete rim uncut. Interior design/materials/composition/colors should stay unchanged. Singlecentered medal on truly empty transparent background. No newobjects/text/background."
+    },
+    {
+      "id": "learned_on_road_cleanup_v2",
+      "prompt": "Use case: background-extraction. Precisely edit ONLY background alpha of the supplied learned-on-road medal. The circular bronze medallion and its content are the unchanged foreground. Produce absolutely zero-alpha everywhere farther than2pixels outside actual physical rim, including all nearlyinvisible external grey pixels/haze and all detached speckles. There is particularly faint unwanted noise UNDER the medal far below bottomrim; remove it. Preserve original complete medal foreground and antialiased outline. NO shadow, NO translucent matte, NO semitransparent fog outside its physical rim. Keep exactscroll/waystone/staff/redwood/bronzerim/rivet design and colors, no repaint, no newobjects or text. Fullyempty transparentcanvas with generousclearborder."
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "version": "0.10.0",
+  "reviewDate": "2026-10-21",
+  "reviewer": "Codex primary agent",
+  "status": "agent_visual_review_complete",
+  "scope": "Every owned PNG export under mod/gfx, visually inspected on contact pages. Existing source masters, atlas/brush metadata and provenance are retained unchanged.",
+  "pixelsChanged": false,
+  "humanApproval": "Existing exact-hash approvals remain at their original scope; pending human groups remain pending. This review supplies no new human or native placement approval.",
+  "inspection": "Private native-export contact pages: five NE pages / three DCD pages; all images inspected. New NE scenes additionally receive authored art-fit dispositions in the library review.",
+  "assets": [
+    {
+      "path": "mod/gfx/ui/milestones/dcd/beast_hunter.png",
+      "sha256": "6ed29a08d690f579897130cdb367cf4d7a514e02b3c9d9e52bd27e76618e90ce",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/blooded.png",
+      "sha256": "434628f6458a9e68605e468957eb5d7ff11b5a4e1d14090395cf4bca924bc4c6",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/champions_bane.png",
+      "sha256": "b285ba2b745a86607983edf00a4304eb289f14efa52b3f5816d879c79ca77642",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/death_dodger.png",
+      "sha256": "373c471a54f00d9c3cc3179ea05ba1955ca04702c71af71b156e40fe3bfc051b",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/arena_blooded.png",
+      "sha256": "93e2bd891a6d70eed3f41bce5c5fea0cd65a03e120704b4c127db2f53a63f74b",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/arena_champion.png",
+      "sha256": "886f3bdb624f39854938277bfa13dffb780e3bbde214544558a724cd235b327a",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/arena_legend.png",
+      "sha256": "e41cbd7b17ee4f8fca9a9fc3e9be710523b8d6b4c3cf41e1d1175459b46e4031",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/battle_hardened.png",
+      "sha256": "f0698fcbf156d00a08c0bac34a2a708d03c530379a8bff694b2c550c157cee3a",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/champion_hunter.png",
+      "sha256": "81b9cdc8802247741babf5b97d72402486cb8ca7f1432aac553d80761ef8b88d",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/company_relic.png",
+      "sha256": "e60b1e8371df02efaec753ef09b6d381c6d5ba058a3690c6654cbfa5cf449037",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/deaths_companion.png",
+      "sha256": "8f415ab4c9e8422efafd30f23f90717820b9d3be588cae099e754805194aa582",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/leviathans_bane.png",
+      "sha256": "68f0050b3f65f1c73cbc4b886e8d26959cfb2411a2fad8fe6211069c05264881",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/lorebreaker.png",
+      "sha256": "1d4284fc486702b5d7257ad448dc1ad885fd0bc838e849b81d406415644358b2",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/the_unbroken_line.png",
+      "sha256": "fd450c897a3f7d6f2d764f224280c56535856fd74472736a58442297eefd84d2",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/deeds/winters_bane.png",
+      "sha256": "d713faa49443068138cfcaef00c091b782821efc7001be7ae56baefcd1609e3e",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/first_blood.png",
+      "sha256": "23b4610679dcd316689c7a0230da5982fec2ffdf0a10d2acd5ad9ad1a834fa02",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/grave_walker.png",
+      "sha256": "b4c8d8e14db95b09a2c5d8fe435a35272cfbbe57a65f32fdce19b363e0254fe7",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/iron_remains.png",
+      "sha256": "d91b48d062c403c5ce8c80145ee8570c1dd992fb43de9f7a1beca55ade98baf8",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/killers_mark.png",
+      "sha256": "b33bc66a3c9b7143284c50a7238f7b5ff970f10c0af198c6d380178dd655addb",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/mark_of_flight.png",
+      "sha256": "73816bdb27afde1a4fcead8a5456512c45b0212a788272f02924b93b181d5aef",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/old_guard.png",
+      "sha256": "93ae45dc1509627b5c34f2ab970b727dd23a83aea517287cf6a637ab4997b6b2",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/orcslayer.png",
+      "sha256": "a371ada0c5a13e3dffecc973022f2346541406ec2b8c19c36d6a338ef908ea06",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/reaper.png",
+      "sha256": "ac3037afee629af1d7596b6cb2dfe8b8c678377064957afa455bebc72a967cc1",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/scarred.png",
+      "sha256": "0688a3132e1e4e6438ac28522f57267cdba0c43399542508b5f8c09dc41c18e9",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/stories/learned_on_road.png",
+      "sha256": "bb7f780d76761fd89181d8319422d82dc8c22858f16fe96e29a087fe07c535c3",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/stories/teacher.png",
+      "sha256": "fd012515e0b6a32ffdd4940f6393200fbff04f301c6595f9169bdff3d40b8b9e",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/stories/trade_remembered.png",
+      "sha256": "b5e2640e9dd9d277243f0115ffebff3ce84ceb9eb551560a97fac1254649306b",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/twice_born.png",
+      "sha256": "275bb2febd1c3f12760d3c65e027144faed7301a98fba8c7ac33f2f536c48b22",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd/veteran.png",
+      "sha256": "0b353d7c9d721b6eb6d96e48c428d0b68df714cefbe61153b1bcbeb3458d7fb8",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_060/camp_mentor.png",
+      "sha256": "ce69dd43f1445b4ab00e258490b55db04553289963781cfd5c48300bd9bc7607",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/arena_blooded.png",
+      "sha256": "1cdbfa2d19df8be5053b59cab8d16c5261978f001867600f49ab09f02cb0169d",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/arena_champion.png",
+      "sha256": "b0dfc8e8c996299a171d0e0ce9d8b966d499d3f65a6db96ae787e264a479cf54",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/arena_contender.png",
+      "sha256": "b1bbd7c7b37d063cbfda96d50f7f4aa6c74c90fe8d7856cde39e60212c40789e",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/arena_legend.png",
+      "sha256": "611fefe0d078698ad860a9d0bda695c85406e28c5fa8182c382c6ec2c6754656",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/battle_hardened_100.png",
+      "sha256": "4dd54dd419cda0f6aaebb178f65dc8e0e494ae60e87147a9fbeae75a45f100f0",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/beast_hunter.png",
+      "sha256": "a88ac6d1ba89ee5455f68a916ac2eda22dcacba7b620d611b4f0092bb0a6f06a",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/blooded.png",
+      "sha256": "447380e6caa66ae97fe26ad3b46e9035c48ced73918cb76dd5db9269f2ace765",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/camp_mentor.png",
+      "sha256": "bf6a53bee5e1156e5e844f2dd3663e73d05f3ae5270d91de0e9795a64cd74f57",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/champion_hunter.png",
+      "sha256": "7b5de0973c8f831f0596b95b4f5736c8423e47bc02cc0cd9399c5815623a88ed",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/champions_bane.png",
+      "sha256": "b718298a816f8c27de68f93dd7782d2c08944fcbdbdb28e58b71b64388f9ed87",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/company_hand.png",
+      "sha256": "22d934159ecc956cbb7c1022b6cf3be1d25d24eb08de635661991f743c489234",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/company_pillar.png",
+      "sha256": "94835330de2f33c68f792d6b8ec7cafb15b5a71d07f1fd348d05c7aa0872e3d0",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/company_relic.png",
+      "sha256": "1aec0df8ddc40aa098373e243c24b621b4af1b8c04f8b3c64515b9da22579b4e",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/deaths_companion.png",
+      "sha256": "9306b654b621412395e2e26fe7a439bd68c43b08da08270b6c7b46db5a2bff1b",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/first_blood.png",
+      "sha256": "2e7ac642909932a561d4ecfd1da9d9d398616eadfdc5606de1461892927fa8e1",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/first_bout.png",
+      "sha256": "620833ddc32b7889f75e1254904065a93b2a5e330d8bdd9a828934ec9e3577d4",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/grave_walker.png",
+      "sha256": "02d8ba68e6e427dd4c850349b5e9812d50dc01aaaf5c0432c2dc25dd6c648e11",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/iron_remains.png",
+      "sha256": "9dc7bdf9b03dd38de1f792147d03c7163327a13b19c690c0ab12d24caee59d45",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/killer.png",
+      "sha256": "49c1015cdee4baabee948f8665070455f4831c7fae25c4fed048068e69864004",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/learned_on_road.png",
+      "sha256": "a1964a005febb7b8cd9d1fcf93a686173e459c14b438c1bd6cbf2fdb46aa899b",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/leviathans_bane.png",
+      "sha256": "1f8eedd0537e4385f2819c21b57637399a1066df114f5b3fcaa1f126a5138c54",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/lorebreaker.png",
+      "sha256": "37cf2dae60a034126230ea91295f57967b8520e1232674408c0d017b0ddccfbd",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/mark_of_flight.png",
+      "sha256": "94d6edd2ccd68078324672a471640f44cb50f5af22bab7a1873f92717847cb10",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/old_guard.png",
+      "sha256": "204391c6e47e20089a8056ab58568f432bb8c79c7a4984d484380c5f365376e4",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/orcslayer.png",
+      "sha256": "c18f77ea3c83380025bc1965c19d2d86929cbb79158c2242fd5e37f37fba8841",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/scarred_once.png",
+      "sha256": "3ff9c76688b87b318e9f10cb70bf6a13a9c64d9cdd17a061409c44769385adac",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/seasoned.png",
+      "sha256": "bccd0fa5937a07b3e2bc830955ce3f1b8c97c33eb2e07310aedd605606930786",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/seasoned_killer.png",
+      "sha256": "71db9d08d680cff3b4824ff1e39174c17ae087723aa6cfacd46070eb0fb4d45a",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/survivor.png",
+      "sha256": "a41cc1e90536594d11c90475103591fc3d6208463dc5ae15adfd52ad4eb850ed",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/teacher.png",
+      "sha256": "31b4c8b956169493d6460fc4a12d8708ea55ad7155f944f5d078df2c9bd18a1e",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/the_unbroken_line.png",
+      "sha256": "0333e6a1186110ba317d747b67ffc6235326a31bbf7305507e9b0c1a632678ac",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/trade_remembered.png",
+      "sha256": "eea98f49a0d78f200fcc6e383c80f0cef3503ef93117b3c5ebed81f7a41d32ff",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/twice_born.png",
+      "sha256": "63e4b3f21b830b48d40e6166d43158048fae8e4b47dfecc4c5002c0103ef7d66",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/veteran.png",
+      "sha256": "1db65f2c43f6231e11557c004749163b9d39d8690c0c98a3d874222f07ca8fc4",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/war_worn.png",
+      "sha256": "024d1b457bfb61d5866b78d71021904930e0b71547481e20e0cc6ddb38ff9cdf",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_0614/winters_bane.png",
+      "sha256": "723c9757ec1b3b1a0b797ca7b29e234e48620a2c171f18655383bc05d4184c4f",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_070/apocryphal_frame.png",
+      "sha256": "180623f80ebc7d0d9890be0ef298d0026deb6c5a008ba1c0a2690dad627a3130",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_070/apocryphal_frame_56.png",
+      "sha256": "1df8ef9f022d32b7369bf8269b03b4c6547cc9370b5f5ebf6ae0883d2ac3375a",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_070/beyond_the_last_tale.png",
+      "sha256": "a776694143f2f3d2608551579e2a085776621b797a9ee69201d696431fc380f3",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/milestones/dcd_070/beyond_the_last_tale_56.png",
+      "sha256": "9bcbe953fe98e3884029b2b71e0636ff3c353dd3f69337db7046ecff28cf7b84",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/skills/dcd_unwritten_blow.png",
+      "sha256": "287057cf606011afcac95c34385a1dcd9a48cad71fc710d33177a33dd6d33b57",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    },
+    {
+      "path": "mod/gfx/ui/skills/dcd_unwritten_blow_disabled.png",
+      "sha256": "d0934367c469c7162b69f307318420545ec395c4f3b6bff338deb2c29aeef048",
+      "disposition": "retain",
+      "reason": "Readable composition/silhouette and fit to the existing scene or distinction; no replacement justified."
+    }
+  ]
+}

@@ -1,0 +1,1159 @@
+{
+  "approved_by": "User approved all 26 review candidates on 6 October 2026",
+  "target_release": "0.5.2",
+  "masters_unchanged_since_user_review": true,
+  "original_masters_preserved": [
+    "blooded",
+    "first_blood",
+    "scarred",
+    "death_dodger"
+  ],
+  "conversion": "Unchanged reviewed master bytes; alpha-aware centered silhouette normalization to 48px in a 56px canvas using premultiplied-alpha Lanczos; no artwork cropping, repainting or upscaling",
+  "native_review_required": true,
+  "assets": {
+    "first_blood": {
+      "sha256": "30d1fd85177a9db513bafa82bbfedd31a7ba5e084b2957f68491630b779ad048",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        18,
+        16,
+        240,
+        236
+      ],
+      "min_padding": 16,
+      "game_sha256": "23b4610679dcd316689c7a0230da5982fec2ffdf0a10d2acd5ad9ad1a834fa02",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        20,
+        17,
+        239,
+        234
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "preserve",
+      "art_grade": "Bronze"
+    },
+    "killers_mark": {
+      "sha256": "dc572c92b05e4425e3de509a9d9ef4dddbf3708229edb1844589873d1b3a9a40",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        42,
+        43,
+        342,
+        360
+      ],
+      "min_padding": 24,
+      "game_sha256": "b33bc66a3c9b7143284c50a7238f7b5ff970f10c0af198c6d380178dd655addb",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        44,
+        45,
+        340,
+        339
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        53,
+        52
+      ],
+      "game_readable_center": [
+        28.5,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Tarnished silver"
+    },
+    "reaper": {
+      "sha256": "0653fdcee10af321745f0d4784cc2f44f0fca9bc2e4d4f3cd39e27445964e505",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        30,
+        49,
+        337,
+        335
+      ],
+      "min_padding": 30,
+      "game_sha256": "ac3037afee629af1d7596b6cb2dfe8b8c678377064957afa455bebc72a967cc1",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        2,
+        54,
+        54
+      ],
+      "readable_bbox": [
+        49,
+        51,
+        335,
+        333
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Antique gold"
+    },
+    "deaths_companion": {
+      "sha256": "5eacd5214b45fca7af297d11f5807ac7488ea825c16b4f136de882bbdce9aab5",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        42,
+        46,
+        342,
+        358
+      ],
+      "min_padding": 26,
+      "game_sha256": "8f415ab4c9e8422efafd30f23f90717820b9d3be588cae099e754805194aa582",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        44,
+        48,
+        340,
+        336
+      ],
+      "game_readable_bbox": [
+        3,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        27.5,
+        28.0
+      ],
+      "action": "new",
+      "art_grade": "Blackened steel / old gold"
+    },
+    "blooded": {
+      "sha256": "83c622d4e7456044f1c4ec250164c59b1a558a222141bc29521c1c3a10c84873",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        19,
+        16,
+        240,
+        232
+      ],
+      "min_padding": 16,
+      "game_sha256": "434628f6458a9e68605e468957eb5d7ff11b5a4e1d14090395cf4bca924bc4c6",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        21,
+        16,
+        239,
+        230
+      ],
+      "game_readable_bbox": [
+        3,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        27.5,
+        28.0
+      ],
+      "action": "preserve",
+      "art_grade": "Bronze"
+    },
+    "veteran": {
+      "sha256": "7a6d1c7311bf757b1a01dcc7fafc2621564565a3301178e28f129342a332eee1",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        47,
+        50,
+        337,
+        356
+      ],
+      "min_padding": 28,
+      "game_sha256": "0b353d7c9d721b6eb6d96e48c428d0b68df714cefbe61153b1bcbeb3458d7fb8",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        49,
+        52,
+        335,
+        332
+      ],
+      "game_readable_bbox": [
+        3,
+        4,
+        53,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Tarnished silver"
+    },
+    "battle_hardened": {
+      "sha256": "66be9ebbb738177c2970c44520d2c3de3009ef3e516baac644342e07f70d25ab",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        38,
+        41,
+        342,
+        343
+      ],
+      "min_padding": 38,
+      "game_sha256": "f0698fcbf156d00a08c0bac34a2a708d03c530379a8bff694b2c550c157cee3a",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        1,
+        54,
+        55
+      ],
+      "readable_bbox": [
+        44,
+        43,
+        340,
+        341
+      ],
+      "game_readable_bbox": [
+        4,
+        3,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        27.5
+      ],
+      "action": "new",
+      "art_grade": "Antique gold"
+    },
+    "old_guard": {
+      "sha256": "e92512203083aed27558165f67d2869755d53d42a765ff21f9c9e0162b6853fa",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        48,
+        49,
+        336,
+        349
+      ],
+      "min_padding": 35,
+      "game_sha256": "93ae45dc1509627b5c34f2ab970b727dd23a83aea517287cf6a637ab4997b6b2",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        50,
+        52,
+        334,
+        332
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Tarnished silver"
+    },
+    "company_relic": {
+      "sha256": "6311c8acafb1cc4a2dbd29bc43d0161cfec05afc0cb24a00702b0012b00e166b",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        41,
+        29,
+        343,
+        352
+      ],
+      "min_padding": 29,
+      "game_sha256": "e60b1e8371df02efaec753ef09b6d381c6d5ba058a3690c6654cbfa5cf449037",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        1,
+        54,
+        55
+      ],
+      "readable_bbox": [
+        43,
+        41,
+        341,
+        343
+      ],
+      "game_readable_bbox": [
+        4,
+        3,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        27.5
+      ],
+      "action": "new",
+      "art_grade": "Antique gold"
+    },
+    "arena_blooded": {
+      "sha256": "fe547dba7d7ddfb75f3a88b292ae3e0edcc0bf0819a6982ac66aa5d43367cb4a",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        47,
+        33,
+        340,
+        354
+      ],
+      "min_padding": 30,
+      "game_sha256": "93e2bd891a6d70eed3f41bce5c5fea0cd65a03e120704b4c127db2f53a63f74b",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        49,
+        50,
+        335,
+        334
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "new",
+      "art_grade": "Bronze"
+    },
+    "arena_champion": {
+      "sha256": "624fc197cdb795dd07a6dee249083a82207271c31cd00fcef054acfe0783280b",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        36,
+        37,
+        347,
+        347
+      ],
+      "min_padding": 36,
+      "game_sha256": "886f3bdb624f39854938277bfa13dffb780e3bbde214544558a724cd235b327a",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        1,
+        55,
+        55
+      ],
+      "readable_bbox": [
+        39,
+        39,
+        345,
+        345
+      ],
+      "game_readable_bbox": [
+        3,
+        3,
+        53,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        27.5
+      ],
+      "action": "new",
+      "art_grade": "Antique gold"
+    },
+    "arena_legend": {
+      "sha256": "f33ff78d571ff91ccffb607e99bb194b553ff7715db630bda30cd20278679198",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        31,
+        30,
+        360,
+        352
+      ],
+      "min_padding": 24,
+      "game_sha256": "e41cbd7b17ee4f8fca9a9fc3e9be710523b8d6b4c3cf41e1d1175459b46e4031",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        33,
+        34,
+        350,
+        350
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        53,
+        52
+      ],
+      "game_readable_center": [
+        28.5,
+        28.0
+      ],
+      "action": "new",
+      "art_grade": "Blackened steel / old gold"
+    },
+    "champions_bane": {
+      "sha256": "b2e4ff95f0173567505048d799c311673ed379a9dafd8dbc179c92a58450560c",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        23,
+        27,
+        361,
+        357
+      ],
+      "min_padding": 23,
+      "game_sha256": "b285ba2b745a86607983edf00a4304eb289f14efa52b3f5816d879c79ca77642",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        25,
+        29,
+        359,
+        355
+      ],
+      "game_readable_bbox": [
+        3,
+        4,
+        53,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Tarnished silver"
+    },
+    "champion_hunter": {
+      "sha256": "7b899a4c28a4db9080fcec75b2809fb2186108bf21fc7819addb687b246581ff",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        50,
+        48,
+        334,
+        335
+      ],
+      "min_padding": 48,
+      "game_sha256": "81b9cdc8802247741babf5b97d72402486cb8ca7f1432aac553d80761ef8b88d",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        1,
+        54,
+        55
+      ],
+      "readable_bbox": [
+        52,
+        50,
+        332,
+        333
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        53
+      ],
+      "game_readable_center": [
+        28.0,
+        28.5
+      ],
+      "action": "new",
+      "art_grade": "Antique gold"
+    },
+    "orcslayer": {
+      "sha256": "64b1efa9983bbcac9fa7ebf9de6ccefb14c3d37cbc273a55009f5d1950db23a8",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        45,
+        46,
+        339,
+        349
+      ],
+      "min_padding": 35,
+      "game_sha256": "a371ada0c5a13e3dffecc973022f2346541406ec2b8c19c36d6a338ef908ea06",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        47,
+        48,
+        337,
+        336
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Tarnished silver"
+    },
+    "beast_hunter": {
+      "sha256": "190daeb6ec59b7a9f7ab7eb11d7c37c73f69d3f75f7fdfb2d923ba8efb357315",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        45,
+        47,
+        339,
+        355
+      ],
+      "min_padding": 29,
+      "game_sha256": "6ed29a08d690f579897130cdb367cf4d7a514e02b3c9d9e52bd27e76618e90ce",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        54,
+        54
+      ],
+      "readable_bbox": [
+        47,
+        49,
+        337,
+        335
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Tarnished silver"
+    },
+    "scarred": {
+      "sha256": "c2ab738f2afa3d0b02749387e09eaf9f5efe8d2baf3494396475089ede0c096f",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        18,
+        16,
+        237,
+        235
+      ],
+      "min_padding": 16,
+      "game_sha256": "0688a3132e1e4e6438ac28522f57267cdba0c43399542508b5f8c09dc41c18e9",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        2,
+        54,
+        54
+      ],
+      "readable_bbox": [
+        20,
+        16,
+        237,
+        233
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "preserve",
+      "art_grade": "Bronze"
+    },
+    "iron_remains": {
+      "sha256": "e2530c60b8b630a279e37aceb0ba054ea83cc6e056dd3a3b4196f8eb5d284ea8",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        46,
+        48,
+        337,
+        356
+      ],
+      "min_padding": 28,
+      "game_sha256": "d91b48d062c403c5ce8c80145ee8570c1dd992fb43de9f7a1beca55ade98baf8",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        48,
+        50,
+        335,
+        334
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        53,
+        52
+      ],
+      "game_readable_center": [
+        28.5,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Tarnished / repaired silver"
+    },
+    "death_dodger": {
+      "sha256": "0d8aa33e4d09b766fca78a47492c613757fb1beae7873e1943e9dcca6e5a8deb",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        16,
+        17,
+        240,
+        238
+      ],
+      "min_padding": 16,
+      "game_sha256": "373c471a54f00d9c3cc3179ea05ba1955ca04702c71af71b156e40fe3bfc051b",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        2,
+        54,
+        54
+      ],
+      "readable_bbox": [
+        19,
+        17,
+        239,
+        237
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "preserve",
+      "art_grade": "Bronze"
+    },
+    "twice_born": {
+      "sha256": "f7afe8b70760ab58b556923b3eb87d42baef71a89c7b2747d958ab437e83030a",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        48,
+        50,
+        336,
+        349
+      ],
+      "min_padding": 35,
+      "game_sha256": "275bb2febd1c3f12760d3c65e027144faed7301a98fba8c7ac33f2f536c48b22",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        54,
+        54
+      ],
+      "readable_bbox": [
+        51,
+        52,
+        334,
+        332
+      ],
+      "game_readable_bbox": [
+        3,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        27.5,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Scorched silver"
+    },
+    "grave_walker": {
+      "sha256": "f88da05ec231515316cd42b07a64835a1e930d485eccd6bc672fe7aa43f5be67",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        53,
+        55,
+        331,
+        349
+      ],
+      "min_padding": 35,
+      "game_sha256": "b4c8d8e14db95b09a2c5d8fe435a35272cfbbe57a65f32fdce19b363e0254fe7",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        2,
+        54,
+        54
+      ],
+      "readable_bbox": [
+        55,
+        57,
+        329,
+        327
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Sooted silver"
+    },
+    "mark_of_flight": {
+      "sha256": "61b2ee58fd9ec0d2da34b7273625f2fa3a5c1fb7412ca09272dac56949f685da",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        60,
+        63,
+        324,
+        321
+      ],
+      "min_padding": 60,
+      "game_sha256": "73816bdb27afde1a4fcead8a5456512c45b0212a788272f02924b93b181d5aef",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        54,
+        54
+      ],
+      "readable_bbox": [
+        62,
+        65,
+        322,
+        319
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "revise",
+      "art_grade": "Heavily tarnished / sooted silver"
+    },
+    "leviathans_bane": {
+      "sha256": "2ff64a17766ea95a75ea60c8dce551ed71012cfef87713d82eafc578bec659d9",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        34,
+        36,
+        350,
+        349
+      ],
+      "min_padding": 34,
+      "game_sha256": "68f0050b3f65f1c73cbc4b886e8d26959cfb2411a2fad8fe6211069c05264881",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        36,
+        38,
+        348,
+        345
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "new",
+      "art_grade": "Blackened steel / old gold"
+    },
+    "the_unbroken_line": {
+      "sha256": "0f0dc537648a19bbf65d033107bbe76fc990a301a3b5c22ac9bb2e02570672c1",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        33,
+        38,
+        350,
+        350
+      ],
+      "min_padding": 33,
+      "game_sha256": "fd450c897a3f7d6f2d764f224280c56535856fd74472736a58442297eefd84d2",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        35,
+        40,
+        348,
+        344
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        53,
+        52
+      ],
+      "game_readable_center": [
+        28.5,
+        28.0
+      ],
+      "action": "new",
+      "art_grade": "Blackened steel / old gold"
+    },
+    "lorebreaker": {
+      "sha256": "4e3e80cc59390346183dc7e7b2e1b6ea1e9d3155cc49f8b4d19f71688f263366",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        35,
+        38,
+        349,
+        349
+      ],
+      "min_padding": 35,
+      "game_sha256": "1d4284fc486702b5d7257ad448dc1ad885fd0bc838e849b81d406415644358b2",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        1,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        37,
+        40,
+        347,
+        343
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "new",
+      "art_grade": "Blackened steel / old gold"
+    },
+    "winters_bane": {
+      "sha256": "57d4fa789b9b8eea6dd4fc338f90e6649315bc98324ee1d0823d8d34e2e0ce1a",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "visible_bbox": [
+        32,
+        43,
+        350,
+        349
+      ],
+      "min_padding": 32,
+      "game_sha256": "d713faa49443068138cfcaef00c091b782821efc7001be7ae56baefcd1609e3e",
+      "game_dimensions": [
+        56,
+        56
+      ],
+      "game_visible_bbox": [
+        2,
+        2,
+        55,
+        54
+      ],
+      "readable_bbox": [
+        42,
+        45,
+        342,
+        339
+      ],
+      "game_readable_bbox": [
+        4,
+        4,
+        52,
+        52
+      ],
+      "game_readable_center": [
+        28.0,
+        28.0
+      ],
+      "action": "new",
+      "art_grade": "Blackened steel / old gold"
+    }
+  }
+}

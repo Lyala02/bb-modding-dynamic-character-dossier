@@ -1,0 +1,50 @@
+[
+  {
+    "id": "seasoned",
+    "prompt": "Use case: stylized-concept. Asset type: Battle Brothers medieval distinction medal CENTER artwork. Inputs are STYLE REFERENCES only; create a new illustration, not an edit. Match the gritty hand-painted, bold ink outlines, weathered iron and wood, muted red/ivory palette, readable chunky shapes of the reference. Single centered circular dark reddish wooden disc containing the requested symbol. NO METAL OUTER FRAME OR BORDER; the separate approved tier frame will be applied later. The round wooden disc fills 86% of a square canvas with genuine transparent pixels outside the circle. Symbols stay within the circle, fit completely, and remain readable at 40 pixels. Flat front view, illustrated not photorealistic, no text, no typography, no multiple panels, no sparkles, no watermark. Subject: An old battered round shield painted in alternating muted red and ivory quarters, iron central boss, visibly repaired with TWO broad riveted metal straps, several arrow scars. More repaired and experienced than the veteran reference, not destroyed.",
+    "ref": "veteran",
+    "path": "assets-source/milestones/tiers-0.6.14/centres/seasoned.png",
+    "sha256": "5022eed05e92ebd5cfe4c09ee5a8ac2c2345db61eaa6eeef5da5dcf74169199c",
+    "approval": "PENDING_HUMAN_VISUAL_REVIEW"
+  },
+  {
+    "id": "company_hand",
+    "prompt": "Use case: stylized-concept. Asset type: Battle Brothers medieval distinction medal CENTER artwork. Inputs are STYLE REFERENCES only; create a new illustration, not an edit. Match the gritty hand-painted, bold ink outlines, weathered iron and wood, muted red/ivory palette, readable chunky shapes of the reference. Single centered circular dark reddish wooden disc containing the requested symbol. NO METAL OUTER FRAME OR BORDER; the separate approved tier frame will be applied later. The round wooden disc fills 86% of a square canvas with genuine transparent pixels outside the circle. Symbols stay within the circle, fit completely, and remain readable at 40 pixels. Flat front view, illustrated not photorealistic, no text, no typography, no multiple panels, no sparkles, no watermark. Subject: A small tightly rolled red-and-ivory company pennant tied by thick brown cord to a short upright wooden staff. The humble carried standard of a dependable company hand; compact simple silhouette.",
+    "ref": "old_guard",
+    "path": "assets-source/milestones/tiers-0.6.14/centres/company_hand.png",
+    "sha256": "5a32d73465f2d69921b8ccd8d4ae3ff15cb2f5a1589c125295ea43e1c16347a4",
+    "approval": "PENDING_HUMAN_VISUAL_REVIEW"
+  },
+  {
+    "id": "company_pillar",
+    "prompt": "Use case: stylized-concept. Asset type: Battle Brothers medieval distinction medal CENTER artwork. Inputs are STYLE REFERENCES only; create a new illustration, not an edit. Match the gritty hand-painted, bold ink outlines, weathered iron and wood, muted red/ivory palette, readable chunky shapes of the reference. Single centered circular dark reddish wooden disc containing the requested symbol. NO METAL OUTER FRAME OR BORDER; the separate approved tier frame will be applied later. The round wooden disc fills 86% of a square canvas with genuine transparent pixels outside the circle. Symbols stay within the circle, fit completely, and remain readable at 40 pixels. Flat front view, illustrated not photorealistic, no text, no typography, no multiple panels, no sparkles, no watermark. Subject: Two crossed sturdy wooden banner staffs carrying small red-and-ivory company pennants, held together by one thick central rope knot. A steady supporting symbol of long company service, worn cloth but legible.",
+    "ref": "old_guard",
+    "path": "assets-source/milestones/tiers-0.6.14/centres/company_pillar.png",
+    "sha256": "79510c038942e313817dffde4bdcb104ccb54a7f168acb512cab05ce21f53605",
+    "approval": "PENDING_HUMAN_VISUAL_REVIEW"
+  },
+  {
+    "id": "first_bout",
+    "prompt": "Use case: stylized-concept. Asset type: Battle Brothers medieval distinction medal CENTER artwork. Inputs are STYLE REFERENCES only; create a new illustration, not an edit. Match the gritty hand-painted, bold ink outlines, weathered iron and wood, muted red/ivory palette, readable chunky shapes of the reference. Single centered circular dark reddish wooden disc containing the requested symbol. NO METAL OUTER FRAME OR BORDER; the separate approved tier frame will be applied later. The round wooden disc fills 86% of a square canvas with genuine transparent pixels outside the circle. Symbols stay within the circle, fit completely, and remain readable at 40 pixels. Flat front view, illustrated not photorealistic, no text, no typography, no multiple panels, no sparkles, no watermark. Subject: One worn short gladiator sword standing diagonally over a small patch of ochre arena sand with a restrained blood stain. A first earned arena victory; simple and modest. Bold pale blade contrasts against red wood.",
+    "ref": "arena_blooded",
+    "path": "assets-source/milestones/tiers-0.6.14/centres/first_bout.png",
+    "sha256": "07609d27ac5e8571e43c728f3b29b03bec59a902f274e5f6a8f9ec8477ec1a80",
+    "approval": "PENDING_HUMAN_VISUAL_REVIEW"
+  },
+  {
+    "id": "arena_contender",
+    "prompt": "Use case: stylized-concept. Asset type: Battle Brothers medieval distinction medal CENTER artwork. Inputs are STYLE REFERENCES only; create a new illustration, not an edit. Match the gritty hand-painted, bold ink outlines, weathered iron and wood, muted red/ivory palette, readable chunky shapes of the reference. Single centered circular dark reddish wooden disc containing the requested symbol. NO METAL OUTER FRAME OR BORDER; the separate approved tier frame will be applied later. The round wooden disc fills 86% of a square canvas with genuine transparent pixels outside the circle. Symbols stay within the circle, fit completely, and remain readable at 40 pixels. Flat front view, illustrated not photorealistic, no text, no typography, no multiple panels, no sparkles, no watermark. Subject: Two crossed worn curved gladiator swords with a small dented iron buckler at their crossing above ochre arena sand. Distinct from the two-sword reference by a clearly visible small central shield. A skilled arena contender, not a champion crown.",
+    "ref": "arena_blooded",
+    "path": "assets-source/milestones/tiers-0.6.14/centres/arena_contender.png",
+    "sha256": "a82e8d708c29641bddd484d7016a0c1f3679d70c662ef30ed901a4be4ea538cf",
+    "approval": "PENDING_HUMAN_VISUAL_REVIEW"
+  },
+  {
+    "id": "war_worn",
+    "prompt": "Use case: stylized-concept. Asset type: Battle Brothers medieval distinction medal CENTER artwork. Inputs are STYLE REFERENCES only; create a new illustration, not an edit. Match the gritty hand-painted, bold ink outlines, weathered iron and wood, muted red/ivory palette, readable chunky shapes of the reference. Single centered circular dark reddish wooden disc containing the requested symbol. NO METAL OUTER FRAME OR BORDER; the separate approved tier frame will be applied later. The round wooden disc fills 86% of a square canvas with genuine transparent pixels outside the circle. Symbols stay within the circle, fit completely, and remain readable at 40 pixels. Flat front view, illustrated not photorealistic, no text, no typography, no multiple panels, no sparkles, no watermark. Subject: A battered medieval closed iron helm with TWO deep separate diagonal scar seams repaired with dark riveted patches. Distinct from Scarred and less ruined than Iron Remains. Strong readable two-wound motif, no face or character body.",
+    "ref": "scarred",
+    "path": "assets-source/milestones/tiers-0.6.14/centres/war_worn.png",
+    "sha256": "d7581cd0c293208eb4dbd4963f6b2fd969a37e6a9bf633a0884743c797a7b5b9",
+    "approval": "PENDING_HUMAN_VISUAL_REVIEW"
+  }
+]

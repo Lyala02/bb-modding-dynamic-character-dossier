@@ -1,0 +1,324 @@
+{
+  "source": "README.md",
+  "title": "Dynamic Character Dossier player wiki",
+  "headings": [
+    {
+      "depth": 1,
+      "text": "Dynamic Character Dossier player wiki",
+      "id": "dynamic-character-dossier-player-wiki"
+    },
+    {
+      "depth": 2,
+      "text": "Contents",
+      "id": "contents"
+    },
+    {
+      "depth": 2,
+      "text": "Installation and saves",
+      "id": "installation-and-saves"
+    },
+    {
+      "depth": 2,
+      "text": "Opening and reading a dossier",
+      "id": "opening-and-reading-a-dossier"
+    },
+    {
+      "depth": 2,
+      "text": "Career facts and the Chronicle",
+      "id": "career-facts-and-the-chronicle"
+    },
+    {
+      "depth": 2,
+      "text": "Notes and earned titles",
+      "id": "notes-and-earned-titles"
+    },
+    {
+      "depth": 2,
+      "text": "How distinctions work",
+      "id": "how-distinctions-work"
+    },
+    {
+      "depth": 2,
+      "text": "Complete distinction catalogue",
+      "id": "complete-distinction-catalogue"
+    },
+    {
+      "depth": 3,
+      "text": "Battle service",
+      "id": "battle-service"
+    },
+    {
+      "depth": 3,
+      "text": "Company service",
+      "id": "company-service"
+    },
+    {
+      "depth": 3,
+      "text": "Kills",
+      "id": "kills"
+    },
+    {
+      "depth": 3,
+      "text": "Arena",
+      "id": "arena"
+    },
+    {
+      "depth": 3,
+      "text": "Champion slayer",
+      "id": "champion-slayer"
+    },
+    {
+      "depth": 3,
+      "text": "Lasting wounds",
+      "id": "lasting-wounds"
+    },
+    {
+      "depth": 3,
+      "text": "Survival",
+      "id": "survival"
+    },
+    {
+      "depth": 3,
+      "text": "Teaching",
+      "id": "teaching"
+    },
+    {
+      "depth": 3,
+      "text": "Other deeds and exceptional rewards",
+      "id": "other-deeds-and-exceptional-rewards"
+    },
+    {
+      "depth": 2,
+      "text": "The Unwritten Blow",
+      "id": "the-unwritten-blow"
+    },
+    {
+      "depth": 2,
+      "text": "Story perks and other recorded rewards",
+      "id": "story-perks-and-other-recorded-rewards"
+    },
+    {
+      "depth": 2,
+      "text": "Honours after battle",
+      "id": "honours-after-battle"
+    },
+    {
+      "depth": 2,
+      "text": "Fallen former brothers and retirement",
+      "id": "fallen-former-brothers-and-retirement"
+    },
+    {
+      "depth": 2,
+      "text": "Settings and optional mods",
+      "id": "settings-and-optional-mods"
+    },
+    {
+      "depth": 2,
+      "text": "Native life event catalogue",
+      "id": "native-life-event-catalogue"
+    },
+    {
+      "depth": 2,
+      "text": "Questions and limits",
+      "id": "questions-and-limits"
+    },
+    {
+      "depth": 2,
+      "text": "Images",
+      "id": "images"
+    }
+  ],
+  "links": [
+    {
+      "source": "assets/veteran.png",
+      "rendered": "assets/veteran.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/seasoned.png",
+      "rendered": "assets/seasoned.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/battle_hardened_100.png",
+      "rendered": "assets/battle_hardened_100.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/company_hand.png",
+      "rendered": "assets/company_hand.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/old_guard.png",
+      "rendered": "assets/old_guard.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/company_pillar.png",
+      "rendered": "assets/company_pillar.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/company_relic.png",
+      "rendered": "assets/company_relic.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/first_blood.png",
+      "rendered": "assets/first_blood.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/killer.png",
+      "rendered": "assets/killer.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/seasoned_killer.png",
+      "rendered": "assets/seasoned_killer.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/deaths_companion.png",
+      "rendered": "assets/deaths_companion.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/first_bout.png",
+      "rendered": "assets/first_bout.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/arena_blooded.png",
+      "rendered": "assets/arena_blooded.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/arena_contender.png",
+      "rendered": "assets/arena_contender.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/arena_champion.png",
+      "rendered": "assets/arena_champion.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/arena_legend.png",
+      "rendered": "assets/arena_legend.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/champions_bane.png",
+      "rendered": "assets/champions_bane.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/champion_hunter.png",
+      "rendered": "assets/champion_hunter.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/scarred_once.png",
+      "rendered": "assets/scarred_once.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/war_worn.png",
+      "rendered": "assets/war_worn.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/iron_remains.png",
+      "rendered": "assets/iron_remains.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/survivor.png",
+      "rendered": "assets/survivor.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/twice_born.png",
+      "rendered": "assets/twice_born.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/teacher.png",
+      "rendered": "assets/teacher.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/camp_mentor.png",
+      "rendered": "assets/camp_mentor.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/blooded.png",
+      "rendered": "assets/blooded.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/orcslayer.png",
+      "rendered": "assets/orcslayer.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/grave_walker.png",
+      "rendered": "assets/grave_walker.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/beast_hunter.png",
+      "rendered": "assets/beast_hunter.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/mark_of_flight.png",
+      "rendered": "assets/mark_of_flight.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/trade_remembered.png",
+      "rendered": "assets/trade_remembered.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/learned_on_road.png",
+      "rendered": "assets/learned_on_road.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/leviathans_bane.png",
+      "rendered": "assets/leviathans_bane.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/the_unbroken_line.png",
+      "rendered": "assets/the_unbroken_line.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/lorebreaker.png",
+      "rendered": "assets/lorebreaker.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/winters_bane.png",
+      "rendered": "assets/winters_bane.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/beyond_the_last_tale.png",
+      "rendered": "assets/beyond_the_last_tale.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/unwritten_blow.png",
+      "rendered": "assets/unwritten_blow.png",
+      "type": "image"
+    }
+  ],
+  "bytes": 49997
+}

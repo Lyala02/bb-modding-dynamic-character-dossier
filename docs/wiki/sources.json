@@ -1,0 +1,287 @@
+{
+  "version": "0.16.1",
+  "images": [
+    {
+      "file": "assets/veteran.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/veteran.png",
+      "sha256": "1db65f2c43f6231e11557c004749163b9d39d8690c0c98a3d874222f07ca8fc4",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/old_guard.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/old_guard.png",
+      "sha256": "204391c6e47e20089a8056ab58568f432bb8c79c7a4984d484380c5f365376e4",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/blooded.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/blooded.png",
+      "sha256": "447380e6caa66ae97fe26ad3b46e9035c48ced73918cb76dd5db9269f2ace765",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/first_blood.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/first_blood.png",
+      "sha256": "2e7ac642909932a561d4ecfd1da9d9d398616eadfdc5606de1461892927fa8e1",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/killer.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/killer.png",
+      "sha256": "49c1015cdee4baabee948f8665070455f4831c7fae25c4fed048068e69864004",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/seasoned_killer.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/seasoned_killer.png",
+      "sha256": "71db9d08d680cff3b4824ff1e39174c17ae087723aa6cfacd46070eb0fb4d45a",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/champions_bane.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/champions_bane.png",
+      "sha256": "b718298a816f8c27de68f93dd7782d2c08944fcbdbdb28e58b71b64388f9ed87",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/scarred_once.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/scarred_once.png",
+      "sha256": "3ff9c76688b87b318e9f10cb70bf6a13a9c64d9cdd17a061409c44769385adac",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/iron_remains.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/iron_remains.png",
+      "sha256": "9dc7bdf9b03dd38de1f792147d03c7163327a13b19c690c0ab12d24caee59d45",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/survivor.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/survivor.png",
+      "sha256": "a41cc1e90536594d11c90475103591fc3d6208463dc5ae15adfd52ad4eb850ed",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/twice_born.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/twice_born.png",
+      "sha256": "63e4b3f21b830b48d40e6166d43158048fae8e4b47dfecc4c5002c0103ef7d66",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/orcslayer.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/orcslayer.png",
+      "sha256": "c18f77ea3c83380025bc1965c19d2d86929cbb79158c2242fd5e37f37fba8841",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/grave_walker.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/grave_walker.png",
+      "sha256": "02d8ba68e6e427dd4c850349b5e9812d50dc01aaaf5c0432c2dc25dd6c648e11",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/beast_hunter.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/beast_hunter.png",
+      "sha256": "a88ac6d1ba89ee5455f68a916ac2eda22dcacba7b620d611b4f0092bb0a6f06a",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/mark_of_flight.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/mark_of_flight.png",
+      "sha256": "94d6edd2ccd68078324672a471640f44cb50f5af22bab7a1873f92717847cb10",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/teacher.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/teacher.png",
+      "sha256": "31b4c8b956169493d6460fc4a12d8708ea55ad7155f944f5d078df2c9bd18a1e",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/trade_remembered.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/trade_remembered.png",
+      "sha256": "eea98f49a0d78f200fcc6e383c80f0cef3503ef93117b3c5ebed81f7a41d32ff",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/learned_on_road.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/learned_on_road.png",
+      "sha256": "a1964a005febb7b8cd9d1fcf93a686173e459c14b438c1bd6cbf2fdb46aa899b",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/battle_hardened_100.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/battle_hardened_100.png",
+      "sha256": "4dd54dd419cda0f6aaebb178f65dc8e0e494ae60e87147a9fbeae75a45f100f0",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/company_relic.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/company_relic.png",
+      "sha256": "1aec0df8ddc40aa098373e243c24b621b4af1b8c04f8b3c64515b9da22579b4e",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/deaths_companion.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/deaths_companion.png",
+      "sha256": "9306b654b621412395e2e26fe7a439bd68c43b08da08270b6c7b46db5a2bff1b",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/arena_blooded.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/arena_blooded.png",
+      "sha256": "1cdbfa2d19df8be5053b59cab8d16c5261978f001867600f49ab09f02cb0169d",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/arena_champion.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/arena_champion.png",
+      "sha256": "b0dfc8e8c996299a171d0e0ce9d8b966d499d3f65a6db96ae787e264a479cf54",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/arena_legend.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/arena_legend.png",
+      "sha256": "611fefe0d078698ad860a9d0bda695c85406e28c5fa8182c382c6ec2c6754656",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/champion_hunter.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/champion_hunter.png",
+      "sha256": "7b5de0973c8f831f0596b95b4f5736c8423e47bc02cc0cd9399c5815623a88ed",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/leviathans_bane.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/leviathans_bane.png",
+      "sha256": "1f8eedd0537e4385f2819c21b57637399a1066df114f5b3fcaa1f126a5138c54",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/the_unbroken_line.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/the_unbroken_line.png",
+      "sha256": "0333e6a1186110ba317d747b67ffc6235326a31bbf7305507e9b0c1a632678ac",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/lorebreaker.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/lorebreaker.png",
+      "sha256": "37cf2dae60a034126230ea91295f57967b8520e1232674408c0d017b0ddccfbd",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/winters_bane.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/winters_bane.png",
+      "sha256": "723c9757ec1b3b1a0b797ca7b29e234e48620a2c171f18655383bc05d4184c4f",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/company_hand.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/company_hand.png",
+      "sha256": "22d934159ecc956cbb7c1022b6cf3be1d25d24eb08de635661991f743c489234",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/company_pillar.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/company_pillar.png",
+      "sha256": "94835330de2f33c68f792d6b8ec7cafb15b5a71d07f1fd348d05c7aa0872e3d0",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/seasoned.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/seasoned.png",
+      "sha256": "bccd0fa5937a07b3e2bc830955ce3f1b8c97c33eb2e07310aedd605606930786",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/first_bout.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/first_bout.png",
+      "sha256": "620833ddc32b7889f75e1254904065a93b2a5e330d8bdd9a828934ec9e3577d4",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/arena_contender.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/arena_contender.png",
+      "sha256": "b1bbd7c7b37d063cbfda96d50f7f4aa6c74c90fe8d7856cde39e60212c40789e",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/war_worn.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/war_worn.png",
+      "sha256": "024d1b457bfb61d5866b78d71021904930e0b71547481e20e0cc6ddb38ff9cdf",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/beyond_the_last_tale.png",
+      "source": "mod/gfx/ui/milestones/dcd_070/beyond_the_last_tale_56.png",
+      "sha256": "9bcbe953fe98e3884029b2b71e0636ff3c353dd3f69337db7046ecff28cf7b84",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/camp_mentor.png",
+      "source": "mod/gfx/ui/milestones/dcd_0614/camp_mentor.png",
+      "sha256": "bf6a53bee5e1156e5e844f2dd3663e73d05f3ae5270d91de0e9795a64cd74f57",
+      "kind": "existing mod artwork, copied unchanged"
+    },
+    {
+      "file": "assets/unwritten_blow.png",
+      "source": "mod/gfx/ui/skills/dcd_unwritten_blow.png",
+      "sha256": "287057cf606011afcac95c34385a1dcd9a48cad71fc710d33177a33dd6d33b57",
+      "kind": "existing mod artwork, copied unchanged"
+    }
+  ],
+  "mechanical_sources": [
+    {
+      "file": "mod/dynamic_character_dossier/core/milestones.nut",
+      "sha256": "c9a5efe9b1e497ecb25d8a4a9ddb7f4b9a56231c531ec0631092bd60eb8f0c99"
+    },
+    {
+      "file": "mod/dynamic_character_dossier/core/distinctions.nut",
+      "sha256": "f88958a798a3e02966a3184bf983a24eecd35b2f1e1b8411aa3fff554ae1d172"
+    },
+    {
+      "file": "mod/dynamic_character_dossier/core/camp_mentor.nut",
+      "sha256": "c66cb0c1e646c760a2c5755997029611898a6a7d85edf091396fca45de834da3"
+    },
+    {
+      "file": "mod/dynamic_character_dossier/core/apocryphal.nut",
+      "sha256": "00bd048f2caf30db058af0ea5dc92f60d147be0cc7fd9ae96b7294b6db93901b"
+    },
+    {
+      "file": "mod/dynamic_character_dossier/integration/vanilla_memories_catalogue.nut",
+      "sha256": "6a35c56b409dfa8fb10680cbaef63ba1e1ce29cad03e554405ae6eb022bd2728"
+    },
+    {
+      "file": "mod/dynamic_character_dossier/integration/vanilla_memories.nut",
+      "sha256": "629863049a3effe846ce47c548537e46cdd343ceeb0bf083006a1089393a8f08"
+    },
+    {
+      "file": "mod/dynamic_character_dossier/integration/distinctions.nut",
+      "sha256": "287abd59e47caea401610bbd40eb481f389733171d421c322d5d75ae9a775f62"
+    },
+    {
+      "file": "mod/ui/mods/dynamic_character_dossier/dossier.js",
+      "sha256": "6a2c52308728ec041289b0cdfd6c061024f8763988dedc4debe1e1e892e2acea"
+    },
+    {
+      "file": "mod/dynamic_character_dossier/integration/retirement.nut",
+      "sha256": "56d9aab668246b01446472620075309961fae0f530c3f54b1da7101718d88a86"
+    },
+    {
+      "file": "mod/scripts/skills/actives/dcd_unwritten_blow.nut",
+      "sha256": "49da9c2799bdc6d3b609b0ca75d0ae1d106eb36eee726f909a2451782e5ec90a"
+    },
+    {
+      "file": "mod/ui/mods/dynamic_character_dossier/dossier_actions.js",
+      "sha256": "b138d8a6ab00251d400dd4efb44fe9fc832b8fc19e32a34562bc8fd3c3ca0a7a"
+    },
+    {
+      "file": "mod/ui/mods/dynamic_character_dossier/dossier_chronicle.js",
+      "sha256": "07f4bff7abb449057ed337ab7b0b81de0131cbf8833d7d99b88de40370a65e32"
+    },
+    {
+      "file": "mod/ui/mods/dynamic_character_dossier/dossier.css",
+      "sha256": "fa80c1a56fce74be56d818cb8fd6c4362b14ab065ee5d3f8aee8af7afa292560"
+    }
+  ]
+}

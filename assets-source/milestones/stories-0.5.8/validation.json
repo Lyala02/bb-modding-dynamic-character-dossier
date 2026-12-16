@@ -1,0 +1,89 @@
+{
+  "teacher": {
+    "generated": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "7d6756a8d68662a1cd08127bc9d9fd6355504b6e9e7de8520cd6bd19a6c34a05"
+    },
+    "master": {
+      "width": 384,
+      "height": 384,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "08b86f704112aef4738e2f9f259a693f8a62c2e1f91edefd82dd65a2d8f21af4"
+    },
+    "runtime": {
+      "width": 56,
+      "height": 56,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "fd012515e0b6a32ffdd4940f6393200fbff04f301c6595f9169bdff3d40b8b9e"
+    },
+    "runtime_alpha_bounds": [
+      1,
+      2,
+      55,
+      54
+    ]
+  },
+  "trade_remembered": {
+    "generated": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "2edca52af6b8ff8b4a81bc90a32860db2f0988ef6db57e6d452c59d405a414d3"
+    },
+    "master": {
+      "width": 384,
+      "height": 384,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "29ea85163883dd2a639bb000bd551ec4334805f56cc7cadac716bce023adeb47"
+    },
+    "runtime": {
+      "width": 56,
+      "height": 56,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "b5e2640e9dd9d277243f0115ffebff3ce84ceb9eb551560a97fac1254649306b"
+    },
+    "runtime_alpha_bounds": [
+      2,
+      2,
+      55,
+      54
+    ]
+  },
+  "learned_on_road": {
+    "generated": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "828c46b79ed826605ab00b4b0d91e4ac65cbf702053e1849e051e6d15953ed8d"
+    },
+    "master": {
+      "width": 384,
+      "height": 384,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "c0b7bd885fed7cd59aee300343c626a28024f117a77dc4afd25289f7e4378f50"
+    },
+    "runtime": {
+      "width": 56,
+      "height": 56,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "bb7f780d76761fd89181d8319422d82dc8c22858f16fe96e29a087fe07c535c3"
+    },
+    "runtime_alpha_bounds": [
+      1,
+      2,
+      54,
+      54
+    ]
+  }
+}

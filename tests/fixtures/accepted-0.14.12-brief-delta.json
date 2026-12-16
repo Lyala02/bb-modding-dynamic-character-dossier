@@ -1,0 +1,372 @@
+{
+  "version": "0.14.12",
+  "baseline": "accepted-current-contracts.json",
+  "baseline_sha256": "2bcbf5a906726fc1bb9360bb3c69ab0b377ccb267700eea859c77104605b5b04",
+  "previous_career_delta_sha256": "9680c8f8e1a8f02370997a41bb46d2f1b5b9ba3aef1ff8d04d613ee9da49df17",
+  "scope": "33 additive BriefText presentation leaves individually reviewed in the 2026-11-03 coordinator comparison. All prior Text, Data, dates, counters, membership, catalogue and exact packed archive stream remain exact. No baseline recapture.",
+  "changes": [
+    {
+      "path": [
+        "memorial",
+        "History",
+        0,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "First kill recorded in this chronicle: Sir Roland.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        1,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 50th kill.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        2,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 5th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        3,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Won his first arena fight.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        4,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 15th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        5,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Fought his first battle with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        6,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Shared in his first victory with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        7,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Survived his 25th battle with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        8,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed 8 kills, slew the champion Sir Roland, lost an eye and was struck down but lived to return.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        9,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 25th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        10,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Slain by an Orc Warrior.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        0,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "First kill recorded in this chronicle: Sir Roland.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        1,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 50th kill.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        2,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 5th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        3,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Won his first arena fight.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        4,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 15th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        5,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Fought his first battle with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        6,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Shared in his first victory with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        7,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Survived his 25th battle with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        8,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed 8 kills, slew the champion Sir Roland, lost an eye and was struck down but lived to return.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        9,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 25th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        10,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Slain by an Orc Warrior.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        0,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "First kill recorded in this chronicle: Sir Roland.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        1,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 50th kill.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        2,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 5th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        3,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Won his first arena fight.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        4,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 15th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        5,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Fought his first battle with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        6,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Shared in his first victory with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        7,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Survived his 25th battle with the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        8,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed 8 kills, slew the champion Sir Roland, lost an eye and was struck down but lived to return.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        9,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Claimed his 25th arena victory.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    },
+    {
+      "path": [
+        "fresh",
+        "History",
+        0,
+        "BriefText"
+      ],
+      "before": null,
+      "after": "Joined the company.",
+      "reason": "Accepted current brief Chronicle presentation of the same preserved history entry; original full Text and facts remain unchanged."
+    }
+  ]
+}

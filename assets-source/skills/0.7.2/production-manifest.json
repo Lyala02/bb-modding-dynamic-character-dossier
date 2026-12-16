@@ -1,0 +1,26 @@
+{
+  "approval": "pending",
+  "method": "Built-in ImageGen master; unchanged RGBA native-size LANCZOS resampling; grayscale disabled variant.",
+  "master": {
+    "file": "assets-source/skills/0.7.2/unwritten-blow-master.png",
+    "sha256": "920e838e805589aba7cac98459a56affa7d7e9f499301de88984c945dfd9b420"
+  },
+  "exports": [
+    {
+      "file": "mod/gfx/ui/skills/dcd_unwritten_blow.png",
+      "sha256": "287057cf606011afcac95c34385a1dcd9a48cad71fc710d33177a33dd6d33b57",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/skills/dcd_unwritten_blow_disabled.png",
+      "sha256": "d0934367c469c7162b69f307318420545ec395c4f3b6bff338deb2c29aeef048",
+      "size": [
+        56,
+        56
+      ]
+    }
+  ]
+}

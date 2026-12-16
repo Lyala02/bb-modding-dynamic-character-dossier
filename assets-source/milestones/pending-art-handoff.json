@@ -1,0 +1,124 @@
+{
+  "manifestVersion": 1,
+  "targetRelease": "0.6.0",
+  "catalogue": "mod/dynamic_character_dossier/core/milestones.nut",
+  "technicalSpecification": "docs/ART.md",
+  "conceptDirections": "docs/ART.md",
+  "validation": {
+    "format": "PNG RGBA",
+    "masterDimensions": [
+      256,
+      384
+    ],
+    "transparentOuterEdge": true,
+    "gameCanvas": [
+      56,
+      56
+    ],
+    "normalizedVisibleDiameter": 48,
+    "upscalingAllowed": false,
+    "artworkSuppliesCircularRim": true,
+    "nativeReviewRequired": true
+  },
+  "assets": [
+    {
+      "milestoneID": "battle_hardened_100",
+      "displayName": "Battle-Hardened",
+      "filename": "battle_hardened.png",
+      "sourcePath": "assets-source/milestones/battle_hardened.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/battle_hardened.png",
+      "currentArt": "approved",
+      "gameSHA256": "f0698fcbf156d00a08c0bac34a2a708d03c530379a8bff694b2c550c157cee3a"
+    },
+    {
+      "milestoneID": "company_relic",
+      "displayName": "Company Relic",
+      "filename": "company_relic.png",
+      "sourcePath": "assets-source/milestones/company_relic.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/company_relic.png",
+      "currentArt": "approved",
+      "gameSHA256": "e60b1e8371df02efaec753ef09b6d381c6d5ba058a3690c6654cbfa5cf449037"
+    },
+    {
+      "milestoneID": "deaths_companion",
+      "displayName": "Death's Companion",
+      "filename": "deaths_companion.png",
+      "sourcePath": "assets-source/milestones/deaths_companion.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/deaths_companion.png",
+      "currentArt": "approved",
+      "gameSHA256": "8f415ab4c9e8422efafd30f23f90717820b9d3be588cae099e754805194aa582"
+    },
+    {
+      "milestoneID": "arena_blooded",
+      "displayName": "Arena Blooded",
+      "filename": "arena_blooded.png",
+      "sourcePath": "assets-source/milestones/arena_blooded.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/arena_blooded.png",
+      "currentArt": "approved",
+      "gameSHA256": "93e2bd891a6d70eed3f41bce5c5fea0cd65a03e120704b4c127db2f53a63f74b"
+    },
+    {
+      "milestoneID": "arena_champion",
+      "displayName": "Arena Champion",
+      "filename": "arena_champion.png",
+      "sourcePath": "assets-source/milestones/arena_champion.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/arena_champion.png",
+      "currentArt": "approved",
+      "gameSHA256": "886f3bdb624f39854938277bfa13dffb780e3bbde214544558a724cd235b327a"
+    },
+    {
+      "milestoneID": "arena_legend",
+      "displayName": "Legend of the Arena",
+      "filename": "arena_legend.png",
+      "sourcePath": "assets-source/milestones/arena_legend.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/arena_legend.png",
+      "currentArt": "approved",
+      "gameSHA256": "e41cbd7b17ee4f8fca9a9fc3e9be710523b8d6b4c3cf41e1d1175459b46e4031"
+    },
+    {
+      "milestoneID": "champion_hunter",
+      "displayName": "Champion Hunter",
+      "filename": "champion_hunter.png",
+      "sourcePath": "assets-source/milestones/champion_hunter.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/champion_hunter.png",
+      "currentArt": "approved",
+      "gameSHA256": "81b9cdc8802247741babf5b97d72402486cb8ca7f1432aac553d80761ef8b88d"
+    },
+    {
+      "milestoneID": "leviathans_bane",
+      "displayName": "Leviathan's Bane",
+      "filename": "leviathans_bane.png",
+      "sourcePath": "assets-source/milestones/leviathans_bane.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/leviathans_bane.png",
+      "currentArt": "approved",
+      "gameSHA256": "68f0050b3f65f1c73cbc4b886e8d26959cfb2411a2fad8fe6211069c05264881"
+    },
+    {
+      "milestoneID": "the_unbroken_line",
+      "displayName": "The Unbroken Line",
+      "filename": "the_unbroken_line.png",
+      "sourcePath": "assets-source/milestones/the_unbroken_line.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/the_unbroken_line.png",
+      "currentArt": "approved",
+      "gameSHA256": "fd450c897a3f7d6f2d764f224280c56535856fd74472736a58442297eefd84d2"
+    },
+    {
+      "milestoneID": "lorebreaker",
+      "displayName": "Lorebreaker",
+      "filename": "lorebreaker.png",
+      "sourcePath": "assets-source/milestones/lorebreaker.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/lorebreaker.png",
+      "currentArt": "approved",
+      "gameSHA256": "1d4284fc486702b5d7257ad448dc1ad885fd0bc838e849b81d406415644358b2"
+    },
+    {
+      "milestoneID": "winters_bane",
+      "displayName": "Winter's Bane",
+      "filename": "winters_bane.png",
+      "sourcePath": "assets-source/milestones/winters_bane.png",
+      "gamePath": "mod/gfx/ui/milestones/dcd/deeds/winters_bane.png",
+      "currentArt": "approved",
+      "gameSHA256": "d713faa49443068138cfcaef00c091b782821efc7001be7ae56baefcd1609e3e"
+    }
+  ]
+}

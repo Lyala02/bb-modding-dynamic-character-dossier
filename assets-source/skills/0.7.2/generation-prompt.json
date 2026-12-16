@@ -1,0 +1,7 @@
+{
+  "mode": "built-in ImageGen",
+  "use_case": "stylized-concept",
+  "asset": "The Unwritten Blow skill icon",
+  "prompt": "Use case: stylized-concept. Asset type: a single transparent-background raster game skill icon for Battle Brothers, called The Unwritten Blow, readable when reduced to 56 by 56 pixels. Primary request: a bold steel sword blade slicing diagonally through one ivory parchment page, leaving one clean dark split, expressing a certain strike that cuts through a written fate. Just two large readable objects: the blade and the torn page. Simple hand-painted medieval game UI art, restrained charcoal, parchment ivory, silver and a small antique-gold accent. Strong silhouette, thick clean edges, broad color masses, little surface detail. Compact centered composition inside a dark charcoal round field with a thin worn bronze rim, occupying most of a square image with a small transparent outer margin. The blade must look straight. No lettering, no runes, no star, no sparkle, no tiny decorative marks, no text, no character, no landscape, no extra weapons, no watermark. Actual transparent background outside the circular icon. This is a new standalone skill icon, not a medal or full illustration.",
+  "approval": "pending; user visual review required"
+}

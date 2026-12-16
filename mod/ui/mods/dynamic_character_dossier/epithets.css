@@ -1,0 +1,4 @@
+.dcd-panel .dcd-epithet-offer { box-sizing: border-box; margin: 1rem 0; padding: .8rem 1rem; border-top: 1px solid rgba(105, 83, 48, .45); border-bottom: 1px solid rgba(105, 83, 48, .45); }
+.dcd-panel .dcd-epithet-preview { overflow-wrap: break-word; word-wrap: break-word; }
+.dcd-panel .dcd-epithet-action-slot { width: 9.8rem; height: 3.6rem; margin-top: .5rem; }
+.dcd-panel .dcd-epithet-status { margin-top: .3rem; }

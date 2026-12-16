@@ -1,0 +1,136 @@
+{
+  "version": "0.14.13",
+  "previous_brief_delta_sha256": "c123891f0786e811745741d94432400ca81f38cd4e7f692c19aab51ca851b158",
+  "changes": [
+    {
+      "path": [
+        "catalogue",
+        "all",
+        27,
+        "FlavorText"
+      ],
+      "before": "He stood before something that should not have existed and lived to see it fall.",
+      "after": "When the men speak of the mire, he listens before he says a word."
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        28,
+        "FlavorText"
+      ],
+      "before": "He held his place when the ancient legion marched again.",
+      "after": "When he speaks of the Monolith, he starts with the march home."
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        30,
+        "FlavorText"
+      ],
+      "before": "He saw the old terror of the north fall silent.",
+      "after": "He has one more reason to remember the cold."
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        32,
+        "Description"
+      ],
+      "before": "Delivered a verified successful lesson",
+      "after": "Taught another brother a lesson he took to heart"
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        33,
+        "Description"
+      ],
+      "before": "Completed a verified useful craft",
+      "after": "Put an old trade to use for the company"
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        34,
+        "Description"
+      ],
+      "before": "Received a verified successful lesson",
+      "after": "Took another brother's lesson to heart"
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        35,
+        "Description"
+      ],
+      "before": "Delivered verified successful lessons to three distinct brothers",
+      "after": "Taught three different brothers a lasting lesson"
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        11,
+        "FlavorText"
+      ],
+      "before": "He stood before something that should not have existed and lived to see it fall.",
+      "after": "When the men speak of the mire, he listens before he says a word."
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        12,
+        "FlavorText"
+      ],
+      "before": "He held his place when the ancient legion marched again.",
+      "after": "When he speaks of the Monolith, he starts with the march home."
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        14,
+        "FlavorText"
+      ],
+      "before": "He saw the old terror of the north fall silent.",
+      "after": "He has one more reason to remember the cold."
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        16,
+        "Description"
+      ],
+      "before": "Completed a verified useful craft",
+      "after": "Put an old trade to use for the company"
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        17,
+        "Description"
+      ],
+      "before": "Received a verified successful lesson",
+      "after": "Took another brother's lesson to heart"
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        18,
+        "Description"
+      ],
+      "before": "Delivered verified successful lessons to three distinct brothers",
+      "after": "Taught three different brothers a lasting lesson"
+    }
+  ]
+}

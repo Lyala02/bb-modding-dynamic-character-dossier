@@ -1,0 +1,38 @@
+{
+  "approval": "pending",
+  "method": "Independent unchanged-master RGBA resampling; no double rim/centre extraction.",
+  "exports": [
+    {
+      "file": "mod/gfx/ui/milestones/dcd_070/beyond_the_last_tale_56.png",
+      "sha256": "9bcbe953fe98e3884029b2b71e0636ff3c353dd3f69337db7046ecff28cf7b84",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/milestones/dcd_070/beyond_the_last_tale.png",
+      "sha256": "a776694143f2f3d2608551579e2a085776621b797a9ee69201d696431fc380f3",
+      "size": [
+        112,
+        112
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/milestones/dcd_070/apocryphal_frame_56.png",
+      "sha256": "1df8ef9f022d32b7369bf8269b03b4c6547cc9370b5f5ebf6ae0883d2ac3375a",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/milestones/dcd_070/apocryphal_frame.png",
+      "sha256": "180623f80ebc7d0d9890be0ef298d0026deb6c5a008ba1c0a2690dad627a3130",
+      "size": [
+        112,
+        112
+      ]
+    }
+  ]
+}

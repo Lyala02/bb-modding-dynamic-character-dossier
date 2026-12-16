@@ -1,0 +1,211 @@
+teacher|Teacher|teaching|1
++2 Resolve with at least two adjacent allied brothers.
+An additional +5 Resolve with at least two adjacent allied brothers.
+Passive|Bravery|2|formation|general
+Active|Bravery|5|formation|general
+trade_remembered|A Trade Remembered|crafting|1
++5 Initiative while current Fatigue is at least half Maximum Fatigue.
++5 Maximum Fatigue.
+Passive|Initiative|5|high_fatigue|general
+Active|Stamina|5|always|general
+learned_on_road|Learned on the Road|learning|1
++5 Initiative with no adjacent allied brother.
++3 Melee Skill and +3 Ranged Skill.
+Passive|Initiative|5|solo|general
+Active|MeleeSkill|3|always|general
+Active|RangedSkill|3|always|general
+blooded|Blooded|blooded|1
++1 Resolve.
++5 Resolve.
+Passive|Bravery|1|always|general
+Active|Bravery|5|always|general
+first_blood|First Blood|kills|1
++1 Melee Skill.
++3 Melee Skill.
+Passive|MeleeSkill|1|always|general
+Active|MeleeSkill|3|always|general
+killer|Killer's Mark|kills|2
++2 Melee Skill and +1 Ranged Skill.
++4 Melee Skill and +4 Ranged Skill.
+Passive|MeleeSkill|2|always|general
+Passive|RangedSkill|1|always|general
+Active|MeleeSkill|4|always|general
+Active|RangedSkill|4|always|general
+seasoned_killer|Reaper|kills|3
++3 Melee Skill and +2 Ranged Skill.
++5 Melee Skill and +5 Ranged Skill.
+Passive|MeleeSkill|3|always|general
+Passive|RangedSkill|2|always|general
+Active|MeleeSkill|5|always|general
+Active|RangedSkill|5|always|general
+deaths_companion|Death's Companion|kills|4
++3 Melee Skill and +3 Ranged Skill.
++5 Melee Skill and +5 Ranged Skill. Recover 8 Fatigue after the first credited hostile kill during his own turn; once per turn.
+Passive|MeleeSkill|3|always|general
+Passive|RangedSkill|3|always|general
+Active|MeleeSkill|5|always|general
+Active|RangedSkill|5|always|general
+veteran|Veteran|battles|1
++2 Maximum Fatigue.
++4 Melee Defence.
+Passive|Stamina|2|always|general
+Active|MeleeDefense|4|always|general
+battle_hardened_100|Battle-Hardened|battles|3
++3 Maximum Fatigue.
++5 Melee Defence. Shieldwall and Riposte cost 4 less Fatigue, before other cost multipliers.
+Passive|Stamina|3|always|general
+Active|MeleeDefense|5|always|general
+old_guard|Old Guard|days|2
++2 Resolve.
++6 Resolve with at least two adjacent allied brothers.
+Passive|Bravery|2|always|general
+Active|Bravery|6|formation|general
+company_relic|Company Relic|days|4
++3 Resolve.
++6 Resolve and recover 4 additional Fatigue per turn with at least two adjacent allied brothers.
+Passive|Bravery|3|always|general
+Active|Bravery|6|formation|general
+Active|FatigueRecoveryRate|4|formation|general
+arena_blooded|Arena Blooded|arena|2
++1 Melee Defence with no adjacent allied brother.
++4 Melee Skill with no adjacent allied brother.
+Passive|MeleeDefense|1|solo|general
+Active|MeleeSkill|4|solo|general
+arena_champion|Arena Champion|arena|4
++2 Melee Defence and +3 Initiative with no adjacent allied brother.
+An additional +4 Melee Defence and +8 Initiative with no adjacent allied brother.
+Passive|MeleeDefense|2|solo|general
+Passive|Initiative|3|solo|general
+Active|MeleeDefense|4|solo|general
+Active|Initiative|8|solo|general
+arena_legend|Legend of the Arena|arena|5
++3 Melee Defence and +5 Initiative with no adjacent allied brother.
+An additional +7 Melee Defence and +15 Initiative with no adjacent allied brother (+10 Melee Defence and +20 Initiative total).
+Passive|MeleeDefense|3|solo|general
+Passive|Initiative|5|solo|general
+Active|MeleeDefense|7|solo|general
+Active|Initiative|15|solo|general
+champions_bane|Champion's Bane|champions|1
++2 Melee Skill and +2 Ranged Skill when attacking an enemy champion.
+An additional +6 Melee Skill and +6 Ranged Skill when attacking an enemy champion (+8 total).
+Passive|MeleeSkill|2|Champion|attack
+Passive|RangedSkill|2|Champion|attack
+Active|MeleeSkill|6|Champion|attack
+Active|RangedSkill|6|Champion|attack
+champion_hunter|Champion Hunter|champions|2
++3 Melee Skill and +3 Ranged Skill when attacking an enemy champion.
+An additional +9 Melee Skill and +9 Ranged Skill when attacking an enemy champion (+12 total).
+Passive|MeleeSkill|3|Champion|attack
+Passive|RangedSkill|3|Champion|attack
+Active|MeleeSkill|9|Champion|attack
+Active|RangedSkill|9|Champion|attack
+scarred_once|Scarred|scars|1
++2 Maximum Fatigue.
++5 Maximum Fatigue.
+Passive|Stamina|2|always|general
+Active|Stamina|5|always|general
+iron_remains|Iron Remains|scars|3
++3 Maximum Fatigue.
++8 Maximum Fatigue and +4 Resolve.
+Passive|Stamina|3|always|general
+Active|Stamina|8|always|general
+Active|Bravery|4|always|general
+survivor|Death-Dodger|survivals|1
++3 Resolve while at or below half Hitpoints.
++8 Resolve while at or below half Hitpoints.
+Passive|Bravery|3|low_health|general
+Active|Bravery|8|low_health|general
+twice_born|Twice-Born|survivals|2
++4 Resolve while at or below half Hitpoints.
++12 Resolve and +4 Melee Defence while at or below half Hitpoints.
+Passive|Bravery|4|low_health|general
+Active|Bravery|12|low_health|general
+Active|MeleeDefense|4|low_health|general
+orcslayer|Orcslayer|orcslayer|1
++7% armour damage against hostile orcs.
+An additional +18% armour damage against hostile orcs (+25% total).
+Passive|DamageArmorMult|7|Orc|attack
+Active|DamageArmorMult|18|Orc|attack
+beast_hunter|Beast Hunter|beast_hunter|1
++7% Hitpoint damage against hostile beasts.
+An additional +18% Hitpoint damage against hostile beasts (+25% total).
+Passive|DamageRegularMult|7|Beast|attack
+Active|DamageRegularMult|18|Beast|attack
+grave_walker|Grave-Walker|grave_walker|1
++3 Melee Defence when attacked by hostile undead.
+An additional +6 Melee Defence and +6 Ranged Defence when attacked by hostile undead.
+Passive|MeleeDefense|3|Undead|defense
+Active|MeleeDefense|6|Undead|defense
+Active|RangedDefense|6|Undead|defense
+mark_of_flight|Mark of Flight|mark_of_flight|1
++5 Initiative.
++20 Initiative and movement costs 1 less Fatigue before cost multipliers.
+Passive|Initiative|5|always|general
+Active|Initiative|20|always|general
+Active|MovementFatigueCostAdditional|-1|always|general
+leviathans_bane|Leviathan's Bane|leviathans_bane|1
+Receive 7% less Hitpoint and armour damage from hostile beasts.
+Receive an additional 13% less Hitpoint and armour damage from hostile beasts (20% total).
+Passive|DamageReceivedRegularMult|-7|Beast|damage
+Passive|DamageReceivedArmorMult|-7|Beast|damage
+Active|DamageReceivedRegularMult|-13|Beast|damage
+Active|DamageReceivedArmorMult|-13|Beast|damage
+the_unbroken_line|The Unbroken Line|the_unbroken_line|1
++5 Resolve with at least two adjacent allied brothers.
++7 Melee Defence and +7 Ranged Defence with at least two adjacent allied brothers.
+Passive|Bravery|5|formation|general
+Active|MeleeDefense|7|formation|general
+Active|RangedDefense|7|formation|general
+lorebreaker|Lorebreaker|lorebreaker|1
++8 percentage points to the chance of rerolling a failed morale check.
+An additional +17 percentage points to failed morale rerolls (+25 total), and receive 40% less miasma damage.
+Passive|RerollMoraleChance|8|morale|general
+Active|RerollMoraleChance|17|morale|general
+Active|DamageReceivedMiasmaMult|-40|miasma|general
+company_hand|Company Hand|days|1
++1 Resolve.
++3 Resolve with at least two adjacent allied brothers.
+Passive|Bravery|1|always|general
+Active|Bravery|3|formation|general
+company_pillar|Company Pillar|days|3
++3 Resolve.
++6 Resolve and recover 2 additional Fatigue per turn with at least two adjacent allied brothers.
+Passive|Bravery|3|always|general
+Active|Bravery|6|formation|general
+Active|FatigueRecoveryRate|2|formation|general
+seasoned|Seasoned|battles|2
++3 Maximum Fatigue.
++5 Melee Defence.
+Passive|Stamina|3|always|general
+Active|MeleeDefense|5|always|general
+first_bout|First Bout|arena|1
++1 Melee Defence with no adjacent allied brother.
++2 Melee Skill with no adjacent allied brother.
+Passive|MeleeDefense|1|solo|general
+Active|MeleeSkill|2|solo|general
+arena_contender|Arena Contender|arena|3
++2 Melee Defence and +1 Initiative with no adjacent allied brother.
+An additional +2 Melee Defence and +5 Initiative with no adjacent allied brother.
+Passive|MeleeDefense|2|solo|general
+Passive|Initiative|1|solo|general
+Active|MeleeDefense|2|solo|general
+Active|Initiative|5|solo|general
+war_worn|War-Worn|scars|2
++3 Maximum Fatigue.
++6 Maximum Fatigue and +2 Resolve.
+Passive|Stamina|3|always|general
+Active|Stamina|6|always|general
+Active|Bravery|2|always|general
+winters_bane|Winter's Bane|winters_bane|1
++4 Maximum Fatigue, and +8 Initiative while current Fatigue is at least half Maximum Fatigue.
+Recover 4 additional Fatigue per turn.
+Passive|Stamina|4|always|general
+Passive|Initiative|8|high_fatigue|general
+Active|FatigueRecoveryRate|4|always|general
+camp_mentor|Camp Mentor|teaching|2
++4 Resolve with at least two adjacent allied brothers.
+An additional +8 Resolve, +2 Melee Defence and +2 Ranged Defence with at least two adjacent allied brothers.
+Passive|Bravery|4|formation|general
+Active|Bravery|8|formation|general
+Active|MeleeDefense|2|formation|general
+Active|RangedDefense|2|formation|general

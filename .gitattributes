@@ -1,0 +1,16 @@
+* text=auto eol=lf
+
+*.png binary
+*.zip binary
+
+# Packages, validation receipts and art checks use exact bytes.
+/mod/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/modder/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/assets-source/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/assets-source/milestones/apocryphal-0.7.0/research/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol,-blank-at-eof
+/coverage/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/docs/wiki/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/tests/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/tools/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/current_test_plan.md -text
+/release/** -text

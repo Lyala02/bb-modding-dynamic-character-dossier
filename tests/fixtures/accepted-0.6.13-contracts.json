@@ -1,0 +1,2955 @@
+{
+  "archive": {
+    "data": {
+      "Links": [
+        {
+          "Row": {
+            "Battles": 26,
+            "Expendable": false,
+            "KilledBy": "Slain by an Orc Warrior",
+            "Kills": 50,
+            "Name": "Hermann the Ashen",
+            "Time": 10,
+            "TimeWithCompany": 9
+          },
+          "UID": 3
+        }
+      ],
+      "Records": {
+        "3": {
+          "Background": "Hedge Knight",
+          "Counters": {
+            "arena_victories": 25,
+            "battles": 26,
+            "company_retreats": 0,
+            "injuries": 1,
+            "kills": 50,
+            "observed_battles": 1,
+            "permanent_injuries": 1,
+            "retreats": 0,
+            "undead_battles": 0,
+            "victories": 1
+          },
+          "Counts": {
+            "champion_kill": 1,
+            "death": 1
+          },
+          "CurrentPermanentInjuries": [
+            "Missing Eye"
+          ],
+          "DaysWithCompany": 9,
+          "Death": {
+            "Cause": "Slain by an Orc Warrior",
+            "Day": 10,
+            "Enemy": "Orc Warrior",
+            "EnemyType": 2,
+            "Kind": "battle"
+          },
+          "FinalInjuries": [
+            {
+              "ID": "injury.missing_eye",
+              "Name": "Missing Eye",
+              "Permanent": true
+            }
+          ],
+          "History": [
+            {
+              "Data": {
+                "category": "battles",
+                "enemy": "Sir Roland",
+                "enemyType": 1
+              },
+              "Day": 9,
+              "Importance": 0,
+              "Type": "first_observed_kill"
+            },
+            {
+              "Data": {
+                "category": "milestones",
+                "milestone": "killer"
+              },
+              "Day": 9,
+              "Importance": 0,
+              "Type": "milestone"
+            },
+            {
+              "Data": {
+                "category": "milestones",
+                "milestone": "arena_blooded"
+              },
+              "Day": 9,
+              "Importance": 0,
+              "Type": "milestone"
+            },
+            {
+              "Data": {
+                "category": "battles",
+                "imported": false
+              },
+              "Day": 9,
+              "Importance": 2,
+              "Type": "first_battle"
+            },
+            {
+              "Data": {
+                "battleResult": "victory",
+                "category": "battles",
+                "imported": false
+              },
+              "Day": 9,
+              "Importance": 0,
+              "Type": "first_victory"
+            },
+            {
+              "Data": {
+                "category": "milestones",
+                "milestone": "veteran"
+              },
+              "Day": 9,
+              "Importance": 0,
+              "Type": "milestone"
+            },
+            {
+              "Data": {
+                "battleResult": "victory",
+                "champion": "Sir Roland",
+                "championType": 1,
+                "firstRecovery": true,
+                "injury": "injury.missing_eye",
+                "name": "Missing Eye",
+                "personalKills": 8,
+                "recovered": true
+              },
+              "Day": 9,
+              "Importance": 2,
+              "Type": "battle_episode"
+            },
+            {
+              "Data": {
+                "category": "milestones",
+                "milestone": "arena_champion"
+              },
+              "Day": 9,
+              "Importance": 1,
+              "Type": "milestone"
+            },
+            {
+              "Data": {
+                "category": "battles",
+                "cause": "Slain by an Orc Warrior",
+                "enemy": "Orc Warrior",
+                "kind": "battle"
+              },
+              "Day": 10,
+              "Importance": 2,
+              "Type": "death"
+            }
+          ],
+          "JoinedDay": 1,
+          "Level": 5,
+          "MemorialProjection": 2,
+          "MemorialUID": 3,
+          "MilestoneDetails": {
+            "arena_blooded": {
+              "Data": {},
+              "day": 9,
+              "source": "observed"
+            },
+            "arena_champion": {
+              "Data": {},
+              "day": 9,
+              "source": "observed"
+            },
+            "blooded": {
+              "Data": {},
+              "day": null,
+              "source": "native_total"
+            },
+            "champions_bane": {
+              "Data": {
+                "enemy": "Sir Roland",
+                "enemyType": 1
+              },
+              "day": 9,
+              "source": "observed"
+            },
+            "first_blood": {
+              "Data": {},
+              "day": null,
+              "source": "native_total"
+            },
+            "killer": {
+              "Data": {},
+              "day": 9,
+              "source": "observed"
+            },
+            "scarred_once": {
+              "Data": {},
+              "day": 9,
+              "source": "observed"
+            },
+            "survivor": {
+              "Data": {},
+              "day": 9,
+              "source": "observed"
+            },
+            "veteran": {
+              "Data": {},
+              "day": 9,
+              "source": "observed"
+            }
+          },
+          "Milestones": {
+            "arena_blooded": 9,
+            "arena_champion": 9,
+            "blooded": null,
+            "champions_bane": 9,
+            "first_blood": null,
+            "killer": 9,
+            "scarred_once": 9,
+            "survivor": 9,
+            "veteran": 9
+          },
+          "Name": "Hermann",
+          "Narrative": {},
+          "NotableKill": {
+            "day": 9,
+            "enemy": "Sir Roland",
+            "imported": false,
+            "xp": 700
+          },
+          "OriginalDossierUID": 3,
+          "PermanentInjuryIDs": {
+            "injury.missing_eye": true
+          },
+          "RetentionVersion": 1,
+          "Schema": 1,
+          "Survivals": 1,
+          "Title": "the Ashen",
+          "UID": 3
+        }
+      },
+      "Schema": 1
+    },
+    "codecContract": {
+      "bytes": 2043,
+      "tokens": 328,
+      "chunks": 1,
+      "sha256": "6f02fafebf121fe0b9a5326b1295ccea376fd2d0b4f89bf66e3a33a276c9be62",
+      "codec": 2
+    }
+  },
+  "catalogue": {
+    "all": [
+      {
+        "Category": "service",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived 25 battles",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has seen enough fighting to no longer mistake courage for ignorance.",
+        "ID": "veteran",
+        "Icon": "ui/milestones/dcd/veteran.png",
+        "Name": "Veteran",
+        "ProgressionFamily": "battle_service",
+        "Rank": 1,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "combat",
+          "experience",
+          "discipline"
+        ]
+      },
+      {
+        "Category": "service",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Served 100 days with the company",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He remained when many others would have gone.",
+        "ID": "old_guard",
+        "Icon": "ui/milestones/dcd/old_guard.png",
+        "Name": "Old Guard",
+        "ProgressionFamily": "company_service",
+        "Rank": 1,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "service",
+          "loyalty",
+          "company"
+        ]
+      },
+      {
+        "Category": "service",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived 100 participated battles",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "A hundred fields of battle have failed to break him.",
+        "ID": "battle_hardened_100",
+        "Icon": "ui/milestones/dcd/deeds/battle_hardened.png",
+        "Name": "Battle-Hardened",
+        "ProgressionFamily": "battle_service",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "battle",
+          "veteran",
+          "endurance",
+          "mentor"
+        ]
+      },
+      {
+        "Category": "service",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Served 250 days with the company",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has become part of the company's history.",
+        "ID": "company_relic",
+        "Icon": "ui/milestones/dcd/deeds/company_relic.png",
+        "Name": "Company Relic",
+        "ProgressionFamily": "company_service",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "service",
+          "loyalty",
+          "old_guard",
+          "company",
+          "mentor"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived a first battle with the company",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "The brother has stood in battle and did not break.",
+        "ID": "blooded",
+        "Icon": "ui/milestones/dcd/blooded.png",
+        "Name": "Blooded",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "fixture",
+        "Tags": [
+          "combat",
+          "early-career",
+          "confidence"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Claimed a first kill",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "Every sellsword remembers the first life he took.",
+        "ID": "first_blood",
+        "Icon": "ui/milestones/dcd/first_blood.png",
+        "Name": "First Blood",
+        "ProgressionFamily": "kills",
+        "Rank": 1,
+        "Rarity": "common",
+        "Source": "fixture",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "early-career"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Claimed 50 kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "His tally has grown too long to remember by face.",
+        "ID": "killer",
+        "Icon": "ui/milestones/dcd/killers_mark.png",
+        "Name": "Killer's Mark",
+        "ProgressionFamily": "kills",
+        "Rank": 2,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Claimed 100 kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "Too many dead now follow in his wake.",
+        "ID": "seasoned_killer",
+        "Icon": "ui/milestones/dcd/reaper.png",
+        "Name": "Reaper",
+        "ProgressionFamily": "kills",
+        "Rank": 3,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "kill",
+          "combat",
+          "death",
+          "occult-candidate"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Killed an enemy champion",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He felled a foe whose death is remembered by name.",
+        "ID": "champions_bane",
+        "Icon": "ui/milestones/dcd/champions_bane.png",
+        "Name": "Champion's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "champion",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Claimed 200 credited kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "Death has learned to follow where he walks.",
+        "ID": "deaths_companion",
+        "Icon": "ui/milestones/dcd/deeds/deaths_companion.png",
+        "Name": "Death's Companion",
+        "ProgressionFamily": "kills",
+        "Rank": 4,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "kills",
+          "legendary",
+          "reputation",
+          "death",
+          "veteran"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Won 5 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "The sand has tasted his blood, and the crowd knows his face.",
+        "ID": "arena_blooded",
+        "Icon": "ui/milestones/dcd/deeds/arena_blooded.png",
+        "Name": "Arena Blooded",
+        "ProgressionFamily": "arena",
+        "Rank": 1,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "arena",
+          "combat",
+          "gladiator"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Won 25 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has earned the roar that greets him on the sand.",
+        "ID": "arena_champion",
+        "Icon": "ui/milestones/dcd/deeds/arena_champion.png",
+        "Name": "Arena Champion",
+        "ProgressionFamily": "arena",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "arena",
+          "champion",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Won 50 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "His name is carried beyond the walls that watched him fight.",
+        "ID": "arena_legend",
+        "Icon": "ui/milestones/dcd/deeds/arena_legend.png",
+        "Name": "Legend of the Arena",
+        "ProgressionFamily": "arena",
+        "Rank": 3,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "arena",
+          "mythic",
+          "legend",
+          "duelist",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Personally killed 5 enemy champions",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "More than one celebrated foe has met his end at this man's hand.",
+        "ID": "champion_hunter",
+        "Icon": "ui/milestones/dcd/deeds/champion_hunter.png",
+        "Name": "Champion Hunter",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "champion",
+          "elite-kill",
+          "hunter",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Suffered a permanent injury",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "The world has written itself onto his flesh.",
+        "ID": "scarred_once",
+        "Icon": "ui/milestones/dcd/scarred.png",
+        "Name": "Scarred",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "fixture",
+        "Tags": [
+          "injury",
+          "trauma",
+          "body",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Suffered three distinct permanent injuries",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "What remains is not untouched, only unremoved.",
+        "ID": "iron_remains",
+        "Icon": "ui/milestones/dcd/iron_remains.png",
+        "Name": "Iron Remains",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "injury",
+          "body",
+          "endurance",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Was struck down and lived to return",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has already looked over the edge once.",
+        "ID": "survivor",
+        "Icon": "ui/milestones/dcd/death_dodger.png",
+        "Name": "Death-Dodger",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Returned from being struck down in three battles",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "Some men survive by luck. Others refuse the grave out of habit.",
+        "ID": "twice_born",
+        "Icon": "ui/milestones/dcd/twice_born.png",
+        "Name": "Twice-Born",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate",
+          "occult-candidate"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Killed an Orc Warrior, Berserker or Warlord",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He has broken one of the green tide's true killers.",
+        "ID": "orcslayer",
+        "Icon": "ui/milestones/dcd/orcslayer.png",
+        "Name": "Orcslayer",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "orc",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Fought in ten battles against predominantly undead foes",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has marched where the dead do not stay buried.",
+        "ID": "grave_walker",
+        "Icon": "ui/milestones/dcd/grave_walker.png",
+        "Name": "Grave-Walker",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "undead",
+          "enemy",
+          "death",
+          "occult-candidate"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Killed an Unhold, adult Schrat or Lindwurm",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He has brought down something that should have remained a story.",
+        "ID": "beast_hunter",
+        "Icon": "ui/milestones/dcd/beast_hunter.png",
+        "Name": "Beast Hunter",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "beast",
+          "enemy",
+          "hunt",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious battle against the Kraken",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He stood before something that should not have existed and lived to see it fall.",
+        "ID": "leviathans_bane",
+        "Icon": "ui/milestones/dcd/deeds/leviathans_bane.png",
+        "Name": "Leviathan's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "kraken",
+          "boss",
+          "mythic",
+          "beast",
+          "survivor"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious Black Monolith battle",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He held his place when the ancient legion marched again.",
+        "ID": "the_unbroken_line",
+        "Icon": "ui/milestones/dcd/deeds/the_unbroken_line.png",
+        "Name": "The Unbroken Line",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "black_monolith",
+          "undead",
+          "ancient_dead",
+          "mythic",
+          "survivor"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious Sunken Library battle",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He entered the keeper's domain and lived to leave it behind.",
+        "ID": "lorebreaker",
+        "Icon": "ui/milestones/dcd/deeds/lorebreaker.png",
+        "Name": "Lorebreaker",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "lorekeeper",
+          "library",
+          "mythic",
+          "undead",
+          "arcane"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious Ijirok battle",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He saw the old terror of the north fall silent.",
+        "ID": "winters_bane",
+        "Icon": "ui/milestones/dcd/deeds/winters_bane.png",
+        "Name": "Winter's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "ijirok",
+          "beast",
+          "mythic",
+          "survivor",
+          "north"
+        ]
+      },
+      {
+        "Category": "story",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Retreated with the company from three battles",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has lived through days better forgotten and done what was needed to leave them alive.",
+        "ID": "mark_of_flight",
+        "Icon": "ui/milestones/dcd/mark_of_flight.png",
+        "Name": "Mark of Flight",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "retreat",
+          "survival",
+          "trauma",
+          "company"
+        ]
+      }
+    ],
+    "display": [
+      {
+        "Category": "service",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived 100 participated battles",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "A hundred fields of battle have failed to break him.",
+        "ID": "battle_hardened_100",
+        "Icon": "ui/milestones/dcd/deeds/battle_hardened.png",
+        "Name": "Battle-Hardened",
+        "ProgressionFamily": "battle_service",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "battle",
+          "veteran",
+          "endurance",
+          "mentor"
+        ]
+      },
+      {
+        "Category": "service",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Served 250 days with the company",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has become part of the company's history.",
+        "ID": "company_relic",
+        "Icon": "ui/milestones/dcd/deeds/company_relic.png",
+        "Name": "Company Relic",
+        "ProgressionFamily": "company_service",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "service",
+          "loyalty",
+          "old_guard",
+          "company",
+          "mentor"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived a first battle with the company",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "The brother has stood in battle and did not break.",
+        "ID": "blooded",
+        "Icon": "ui/milestones/dcd/blooded.png",
+        "Name": "Blooded",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "fixture",
+        "Tags": [
+          "combat",
+          "early-career",
+          "confidence"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Killed an enemy champion",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He felled a foe whose death is remembered by name.",
+        "ID": "champions_bane",
+        "Icon": "ui/milestones/dcd/champions_bane.png",
+        "Name": "Champion's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "champion",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Claimed 200 credited kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "Death has learned to follow where he walks.",
+        "ID": "deaths_companion",
+        "Icon": "ui/milestones/dcd/deeds/deaths_companion.png",
+        "Name": "Death's Companion",
+        "ProgressionFamily": "kills",
+        "Rank": 4,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "kills",
+          "legendary",
+          "reputation",
+          "death",
+          "veteran"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Won 50 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "His name is carried beyond the walls that watched him fight.",
+        "ID": "arena_legend",
+        "Icon": "ui/milestones/dcd/deeds/arena_legend.png",
+        "Name": "Legend of the Arena",
+        "ProgressionFamily": "arena",
+        "Rank": 3,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "arena",
+          "mythic",
+          "legend",
+          "duelist",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Personally killed 5 enemy champions",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "More than one celebrated foe has met his end at this man's hand.",
+        "ID": "champion_hunter",
+        "Icon": "ui/milestones/dcd/deeds/champion_hunter.png",
+        "Name": "Champion Hunter",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "champion",
+          "elite-kill",
+          "hunter",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Suffered a permanent injury",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "The world has written itself onto his flesh.",
+        "ID": "scarred_once",
+        "Icon": "ui/milestones/dcd/scarred.png",
+        "Name": "Scarred",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "fixture",
+        "Tags": [
+          "injury",
+          "trauma",
+          "body",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Suffered three distinct permanent injuries",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "What remains is not untouched, only unremoved.",
+        "ID": "iron_remains",
+        "Icon": "ui/milestones/dcd/iron_remains.png",
+        "Name": "Iron Remains",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "injury",
+          "body",
+          "endurance",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Was struck down and lived to return",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has already looked over the edge once.",
+        "ID": "survivor",
+        "Icon": "ui/milestones/dcd/death_dodger.png",
+        "Name": "Death-Dodger",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Returned from being struck down in three battles",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "Some men survive by luck. Others refuse the grave out of habit.",
+        "ID": "twice_born",
+        "Icon": "ui/milestones/dcd/twice_born.png",
+        "Name": "Twice-Born",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate",
+          "occult-candidate"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Killed an Orc Warrior, Berserker or Warlord",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He has broken one of the green tide's true killers.",
+        "ID": "orcslayer",
+        "Icon": "ui/milestones/dcd/orcslayer.png",
+        "Name": "Orcslayer",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "orc",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Fought in ten battles against predominantly undead foes",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has marched where the dead do not stay buried.",
+        "ID": "grave_walker",
+        "Icon": "ui/milestones/dcd/grave_walker.png",
+        "Name": "Grave-Walker",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "undead",
+          "enemy",
+          "death",
+          "occult-candidate"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Killed an Unhold, adult Schrat or Lindwurm",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He has brought down something that should have remained a story.",
+        "ID": "beast_hunter",
+        "Icon": "ui/milestones/dcd/beast_hunter.png",
+        "Name": "Beast Hunter",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "beast",
+          "enemy",
+          "hunt",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious battle against the Kraken",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He stood before something that should not have existed and lived to see it fall.",
+        "ID": "leviathans_bane",
+        "Icon": "ui/milestones/dcd/deeds/leviathans_bane.png",
+        "Name": "Leviathan's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "kraken",
+          "boss",
+          "mythic",
+          "beast",
+          "survivor"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious Black Monolith battle",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He held his place when the ancient legion marched again.",
+        "ID": "the_unbroken_line",
+        "Icon": "ui/milestones/dcd/deeds/the_unbroken_line.png",
+        "Name": "The Unbroken Line",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "black_monolith",
+          "undead",
+          "ancient_dead",
+          "mythic",
+          "survivor"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious Sunken Library battle",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He entered the keeper's domain and lived to leave it behind.",
+        "ID": "lorebreaker",
+        "Icon": "ui/milestones/dcd/deeds/lorebreaker.png",
+        "Name": "Lorebreaker",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "lorekeeper",
+          "library",
+          "mythic",
+          "undead",
+          "arcane"
+        ]
+      },
+      {
+        "Category": "enemy",
+        "Class": "Mythic Distinction",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Survived the victorious Ijirok battle",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He saw the old terror of the north fall silent.",
+        "ID": "winters_bane",
+        "Icon": "ui/milestones/dcd/deeds/winters_bane.png",
+        "Name": "Winter's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "fixture",
+        "Tags": [
+          "ijirok",
+          "beast",
+          "mythic",
+          "survivor",
+          "north"
+        ]
+      },
+      {
+        "Category": "story",
+        "Class": "Mark",
+        "Data": {
+          "enemy": "Named Opponent"
+        },
+        "Day": null,
+        "Description": "Retreated with the company from three battles",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has lived through days better forgotten and done what was needed to leave them alive.",
+        "ID": "mark_of_flight",
+        "Icon": "ui/milestones/dcd/mark_of_flight.png",
+        "Name": "Mark of Flight",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "fixture",
+        "Tags": [
+          "retreat",
+          "survival",
+          "trauma",
+          "company"
+        ]
+      }
+    ]
+  },
+  "composedBattle": {
+    "AuthoredKeys": {},
+    "Background": "Hedge Knight",
+    "Counters": {
+      "arena_victories": 25,
+      "battles": 25,
+      "company_retreats": 0,
+      "injuries": 1,
+      "kills": 50,
+      "observed_battles": 1,
+      "permanent_injuries": 1,
+      "retreats": 0,
+      "undead_battles": 0,
+      "victories": 1
+    },
+    "Counts": {
+      "battle_episode": 1,
+      "champion_kill": 1,
+      "first_battle": 1,
+      "first_observed_kill": 1,
+      "first_victory": 1,
+      "milestone": 4,
+      "notable_battle": 1,
+      "permanent_injury": 1,
+      "struck_down_survived": 1
+    },
+    "CurrentPermanentInjuries": [],
+    "DaysWithCompany": 8,
+    "DisplayMilestones": [
+      {
+        "Category": "service",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Survived 25 battles",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has seen enough fighting to no longer mistake courage for ignorance.",
+        "ID": "veteran",
+        "Icon": "ui/milestones/dcd/veteran.png",
+        "Name": "Veteran",
+        "ProgressionFamily": "battle_service",
+        "Rank": 1,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "combat",
+          "experience",
+          "discipline"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {},
+        "Day": null,
+        "Description": "Survived a first battle with the company",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "The brother has stood in battle and did not break.",
+        "ID": "blooded",
+        "Icon": "ui/milestones/dcd/blooded.png",
+        "Name": "Blooded",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "native_total",
+        "Tags": [
+          "combat",
+          "early-career",
+          "confidence"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Claimed 50 kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "His tally has grown too long to remember by face.",
+        "ID": "killer",
+        "Icon": "ui/milestones/dcd/killers_mark.png",
+        "Name": "Killer's Mark",
+        "ProgressionFamily": "kills",
+        "Rank": 2,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "Day": 9,
+        "Description": "Killed an enemy champion",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He felled a foe whose death is remembered by name.",
+        "ID": "champions_bane",
+        "Icon": "ui/milestones/dcd/champions_bane.png",
+        "Name": "Champion's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "champion",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Won 25 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has earned the roar that greets him on the sand.",
+        "ID": "arena_champion",
+        "Icon": "ui/milestones/dcd/deeds/arena_champion.png",
+        "Name": "Arena Champion",
+        "ProgressionFamily": "arena",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "arena",
+          "champion",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Suffered a permanent injury",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "The world has written itself onto his flesh.",
+        "ID": "scarred_once",
+        "Icon": "ui/milestones/dcd/scarred.png",
+        "Name": "Scarred",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "observed",
+        "Tags": [
+          "injury",
+          "trauma",
+          "body",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Was struck down and lived to return",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has already looked over the edge once.",
+        "ID": "survivor",
+        "Icon": "ui/milestones/dcd/death_dodger.png",
+        "Name": "Death-Dodger",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate"
+        ]
+      }
+    ],
+    "FirstKill": {
+      "day": 9,
+      "enemy": "Sir Roland",
+      "first_lifetime": false
+    },
+    "History": [
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Added Sir Roland to his tally.",
+        "Type": "first_observed_kill"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "killer"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Claimed his 50th kill.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "arena_blooded"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Claimed his 5th arena victory.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "imported": false
+        },
+        "Day": 9,
+        "Importance": 2,
+        "Text": "Fought his first battle with the company.",
+        "Type": "first_battle"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "battleResult": "victory",
+          "category": "battles",
+          "imported": false
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Shared in his first victory with the company.",
+        "Type": "first_victory"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "veteran"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Survived his 25th battle with the company.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles",
+          "injuries"
+        ],
+        "Category": "battles",
+        "Data": {
+          "battleResult": "victory",
+          "champion": "Sir Roland",
+          "championType": 1,
+          "firstRecovery": true,
+          "injury": "injury.missing_eye",
+          "name": "Missing Eye",
+          "personalKills": 8,
+          "recovered": true
+        },
+        "Day": 9,
+        "Importance": 2,
+        "Text": "Claimed 8 kills, slew the champion Sir Roland, lost an eye and was struck down but lived to return.",
+        "Type": "battle_episode"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "arena_champion"
+        },
+        "Day": 9,
+        "Importance": 1,
+        "Text": "Claimed his 25th arena victory.",
+        "Type": "milestone"
+      }
+    ],
+    "Imported": false,
+    "JoinedDay": 1,
+    "LastArenaWins": 25,
+    "LastCompletedBattles": 25,
+    "MilestoneDetails": {
+      "arena_blooded": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "arena_champion": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "blooded": {
+        "Data": {},
+        "day": null,
+        "source": "native_total"
+      },
+      "champions_bane": {
+        "Data": {
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "day": 9,
+        "source": "observed"
+      },
+      "first_blood": {
+        "Data": {},
+        "day": null,
+        "source": "native_total"
+      },
+      "killer": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "scarred_once": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "survivor": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "veteran": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      }
+    },
+    "MilestoneList": [
+      {
+        "Category": "service",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Survived 25 battles",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has seen enough fighting to no longer mistake courage for ignorance.",
+        "ID": "veteran",
+        "Icon": "ui/milestones/dcd/veteran.png",
+        "Name": "Veteran",
+        "ProgressionFamily": "battle_service",
+        "Rank": 1,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "combat",
+          "experience",
+          "discipline"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {},
+        "Day": null,
+        "Description": "Survived a first battle with the company",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "The brother has stood in battle and did not break.",
+        "ID": "blooded",
+        "Icon": "ui/milestones/dcd/blooded.png",
+        "Name": "Blooded",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "native_total",
+        "Tags": [
+          "combat",
+          "early-career",
+          "confidence"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {},
+        "Day": null,
+        "Description": "Claimed a first kill",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "Every sellsword remembers the first life he took.",
+        "ID": "first_blood",
+        "Icon": "ui/milestones/dcd/first_blood.png",
+        "Name": "First Blood",
+        "ProgressionFamily": "kills",
+        "Rank": 1,
+        "Rarity": "common",
+        "Source": "native_total",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "early-career"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Claimed 50 kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "His tally has grown too long to remember by face.",
+        "ID": "killer",
+        "Icon": "ui/milestones/dcd/killers_mark.png",
+        "Name": "Killer's Mark",
+        "ProgressionFamily": "kills",
+        "Rank": 2,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "Day": 9,
+        "Description": "Killed an enemy champion",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He felled a foe whose death is remembered by name.",
+        "ID": "champions_bane",
+        "Icon": "ui/milestones/dcd/champions_bane.png",
+        "Name": "Champion's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "champion",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Won 5 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "The sand has tasted his blood, and the crowd knows his face.",
+        "ID": "arena_blooded",
+        "Icon": "ui/milestones/dcd/deeds/arena_blooded.png",
+        "Name": "Arena Blooded",
+        "ProgressionFamily": "arena",
+        "Rank": 1,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "arena",
+          "combat",
+          "gladiator"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Won 25 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has earned the roar that greets him on the sand.",
+        "ID": "arena_champion",
+        "Icon": "ui/milestones/dcd/deeds/arena_champion.png",
+        "Name": "Arena Champion",
+        "ProgressionFamily": "arena",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "arena",
+          "champion",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Suffered a permanent injury",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "The world has written itself onto his flesh.",
+        "ID": "scarred_once",
+        "Icon": "ui/milestones/dcd/scarred.png",
+        "Name": "Scarred",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "observed",
+        "Tags": [
+          "injury",
+          "trauma",
+          "body",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Was struck down and lived to return",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has already looked over the edge once.",
+        "ID": "survivor",
+        "Icon": "ui/milestones/dcd/death_dodger.png",
+        "Name": "Death-Dodger",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate"
+        ]
+      }
+    ],
+    "Milestones": {
+      "arena_blooded": 9,
+      "arena_champion": 9,
+      "blooded": null,
+      "champions_bane": 9,
+      "first_blood": null,
+      "killer": 9,
+      "scarred_once": 9,
+      "survivor": 9,
+      "veteran": 9
+    },
+    "Name": "Hermann",
+    "Narrative": {},
+    "NotableKill": {
+      "day": 9,
+      "enemy": "Sir Roland",
+      "imported": false,
+      "xp": 700
+    },
+    "PermanentInjuryIDs": {
+      "injury.missing_eye": true
+    },
+    "RetentionVersion": 1,
+    "Schema": 1,
+    "Summary": "Hermann has served for 8 days and fought in 25 battles. He has claimed 50 kills. His strongest opponent was Sir Roland. He has claimed twenty-five victories on the arena sand.",
+    "Survivals": 1,
+    "Title": "the Ashen",
+    "TrackingDay": 1,
+    "UID": 3
+  },
+  "fresh": {
+    "AuthoredKeys": {},
+    "Background": "Hedge Knight",
+    "Counters": {
+      "arena_victories": 0,
+      "battles": 0,
+      "company_retreats": 0,
+      "injuries": 0,
+      "kills": 0,
+      "observed_battles": 0,
+      "permanent_injuries": 0,
+      "retreats": 0,
+      "undead_battles": 0,
+      "victories": 0
+    },
+    "Counts": {
+      "recruited": 1
+    },
+    "CurrentPermanentInjuries": [],
+    "DaysWithCompany": 0,
+    "DisplayMilestones": [],
+    "FirstKill": null,
+    "History": [
+      {
+        "Categories": [
+          "events"
+        ],
+        "Category": "events",
+        "Data": {},
+        "Day": 7,
+        "Importance": 2,
+        "Text": "Joined the company.",
+        "Type": "recruited"
+      }
+    ],
+    "Imported": false,
+    "JoinedDay": 7,
+    "LastCompletedBattles": 0,
+    "MilestoneDetails": {},
+    "MilestoneList": [],
+    "Milestones": {},
+    "Name": "Hermann",
+    "Narrative": {},
+    "NotableKill": null,
+    "PermanentInjuryIDs": {},
+    "RetentionVersion": 1,
+    "Schema": 1,
+    "Summary": "Hermann has just joined the company; his first battle still lies ahead. He has yet to claim his first kill.",
+    "Survivals": 0,
+    "Title": "the Ashen",
+    "TrackingDay": 7,
+    "UID": 1
+  },
+  "memorial": {
+    "Background": "Hedge Knight",
+    "Counters": {
+      "arena_victories": 25,
+      "battles": 26,
+      "company_retreats": 0,
+      "injuries": 1,
+      "kills": 50,
+      "observed_battles": 1,
+      "permanent_injuries": 1,
+      "retreats": 0,
+      "undead_battles": 0,
+      "victories": 1
+    },
+    "Counts": {
+      "champion_kill": 1,
+      "death": 1
+    },
+    "CurrentPermanentInjuries": [],
+    "DaysWithCompany": 9,
+    "Death": {
+      "Cause": "Slain by an Orc Warrior",
+      "Day": 10,
+      "Enemy": "Orc Warrior",
+      "EnemyType": 2,
+      "Kind": "battle"
+    },
+    "DisplayMilestones": [
+      {
+        "Category": "service",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Survived 25 battles",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has seen enough fighting to no longer mistake courage for ignorance.",
+        "ID": "veteran",
+        "Icon": "ui/milestones/dcd/veteran.png",
+        "Name": "Veteran",
+        "ProgressionFamily": "battle_service",
+        "Rank": 1,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "combat",
+          "experience",
+          "discipline"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {},
+        "Day": null,
+        "Description": "Survived a first battle with the company",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "The brother has stood in battle and did not break.",
+        "ID": "blooded",
+        "Icon": "ui/milestones/dcd/blooded.png",
+        "Name": "Blooded",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "native_total",
+        "Tags": [
+          "combat",
+          "early-career",
+          "confidence"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Claimed 50 kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "His tally has grown too long to remember by face.",
+        "ID": "killer",
+        "Icon": "ui/milestones/dcd/killers_mark.png",
+        "Name": "Killer's Mark",
+        "ProgressionFamily": "kills",
+        "Rank": 2,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "Day": 9,
+        "Description": "Killed an enemy champion",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He felled a foe whose death is remembered by name.",
+        "ID": "champions_bane",
+        "Icon": "ui/milestones/dcd/champions_bane.png",
+        "Name": "Champion's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "champion",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Won 25 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has earned the roar that greets him on the sand.",
+        "ID": "arena_champion",
+        "Icon": "ui/milestones/dcd/deeds/arena_champion.png",
+        "Name": "Arena Champion",
+        "ProgressionFamily": "arena",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "arena",
+          "champion",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Suffered a permanent injury",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "The world has written itself onto his flesh.",
+        "ID": "scarred_once",
+        "Icon": "ui/milestones/dcd/scarred.png",
+        "Name": "Scarred",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "observed",
+        "Tags": [
+          "injury",
+          "trauma",
+          "body",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Was struck down and lived to return",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has already looked over the edge once.",
+        "ID": "survivor",
+        "Icon": "ui/milestones/dcd/death_dodger.png",
+        "Name": "Death-Dodger",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate"
+        ]
+      }
+    ],
+    "FinalInjuries": [
+      {
+        "ID": "injury.missing_eye",
+        "Name": "Missing Eye",
+        "Permanent": true
+      }
+    ],
+    "History": [
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Added Sir Roland to his tally.",
+        "Type": "first_observed_kill"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "killer"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Claimed his 50th kill.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "arena_blooded"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Claimed his 5th arena victory.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "imported": false
+        },
+        "Day": 9,
+        "Importance": 2,
+        "Text": "Fought his first battle with the company.",
+        "Type": "first_battle"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "battleResult": "victory",
+          "category": "battles",
+          "imported": false
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Shared in his first victory with the company.",
+        "Type": "first_victory"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "veteran"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Survived his 25th battle with the company.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles",
+          "injuries"
+        ],
+        "Category": "battles",
+        "Data": {
+          "battleResult": "victory",
+          "champion": "Sir Roland",
+          "championType": 1,
+          "firstRecovery": true,
+          "injury": "injury.missing_eye",
+          "name": "Missing Eye",
+          "personalKills": 8,
+          "recovered": true
+        },
+        "Day": 9,
+        "Importance": 2,
+        "Text": "Claimed 8 kills, slew the champion Sir Roland, lost an eye and was struck down but lived to return.",
+        "Type": "battle_episode"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "arena_champion"
+        },
+        "Day": 9,
+        "Importance": 1,
+        "Text": "Claimed his 25th arena victory.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "cause": "Slain by an Orc Warrior",
+          "enemy": "Orc Warrior",
+          "kind": "battle"
+        },
+        "Day": 10,
+        "Importance": 2,
+        "Text": "Slain by an Orc Warrior.",
+        "Type": "death"
+      }
+    ],
+    "JoinedDay": 1,
+    "Level": 5,
+    "Memorial": true,
+    "MemorialProjection": 2,
+    "MemorialUID": 3,
+    "MilestoneDetails": {
+      "arena_blooded": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "arena_champion": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "blooded": {
+        "Data": {},
+        "day": null,
+        "source": "native_total"
+      },
+      "champions_bane": {
+        "Data": {
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "day": 9,
+        "source": "observed"
+      },
+      "first_blood": {
+        "Data": {},
+        "day": null,
+        "source": "native_total"
+      },
+      "killer": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "scarred_once": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "survivor": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      },
+      "veteran": {
+        "Data": {},
+        "day": 9,
+        "source": "observed"
+      }
+    },
+    "MilestoneList": [
+      {
+        "Category": "service",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Survived 25 battles",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has seen enough fighting to no longer mistake courage for ignorance.",
+        "ID": "veteran",
+        "Icon": "ui/milestones/dcd/veteran.png",
+        "Name": "Veteran",
+        "ProgressionFamily": "battle_service",
+        "Rank": 1,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "combat",
+          "experience",
+          "discipline"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {},
+        "Day": null,
+        "Description": "Survived a first battle with the company",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "The brother has stood in battle and did not break.",
+        "ID": "blooded",
+        "Icon": "ui/milestones/dcd/blooded.png",
+        "Name": "Blooded",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "native_total",
+        "Tags": [
+          "combat",
+          "early-career",
+          "confidence"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Mark",
+        "Data": {},
+        "Day": null,
+        "Description": "Claimed a first kill",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "Every sellsword remembers the first life he took.",
+        "ID": "first_blood",
+        "Icon": "ui/milestones/dcd/first_blood.png",
+        "Name": "First Blood",
+        "ProgressionFamily": "kills",
+        "Rank": 1,
+        "Rarity": "common",
+        "Source": "native_total",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "early-career"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Claimed 50 kills",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "His tally has grown too long to remember by face.",
+        "ID": "killer",
+        "Icon": "ui/milestones/dcd/killers_mark.png",
+        "Name": "Killer's Mark",
+        "ProgressionFamily": "kills",
+        "Rank": 2,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "kill",
+          "combat",
+          "violence",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "Day": 9,
+        "Description": "Killed an enemy champion",
+        "DisplayHighestOnly": false,
+        "Family": "honor",
+        "FlavorText": "He felled a foe whose death is remembered by name.",
+        "ID": "champions_bane",
+        "Icon": "ui/milestones/dcd/champions_bane.png",
+        "Name": "Champion's Bane",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "champion",
+          "enemy",
+          "combat",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Won 5 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "The sand has tasted his blood, and the crowd knows his face.",
+        "ID": "arena_blooded",
+        "Icon": "ui/milestones/dcd/deeds/arena_blooded.png",
+        "Name": "Arena Blooded",
+        "ProgressionFamily": "arena",
+        "Rank": 1,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "arena",
+          "combat",
+          "gladiator"
+        ]
+      },
+      {
+        "Category": "combat",
+        "Class": "Legendary Distinction",
+        "Data": {},
+        "Day": 9,
+        "Description": "Won 25 arena fights",
+        "DisplayHighestOnly": true,
+        "Family": "honor",
+        "FlavorText": "He has earned the roar that greets him on the sand.",
+        "ID": "arena_champion",
+        "Icon": "ui/milestones/dcd/deeds/arena_champion.png",
+        "Name": "Arena Champion",
+        "ProgressionFamily": "arena",
+        "Rank": 2,
+        "Rarity": "rare",
+        "Source": "observed",
+        "Tags": [
+          "arena",
+          "champion",
+          "reputation"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Suffered a permanent injury",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "The world has written itself onto his flesh.",
+        "ID": "scarred_once",
+        "Icon": "ui/milestones/dcd/scarred.png",
+        "Name": "Scarred",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "common",
+        "Source": "observed",
+        "Tags": [
+          "injury",
+          "trauma",
+          "body",
+          "survival"
+        ]
+      },
+      {
+        "Category": "survival",
+        "Class": "Mark",
+        "Data": {},
+        "Day": 9,
+        "Description": "Was struck down and lived to return",
+        "DisplayHighestOnly": false,
+        "Family": "mark",
+        "FlavorText": "He has already looked over the edge once.",
+        "ID": "survivor",
+        "Icon": "ui/milestones/dcd/death_dodger.png",
+        "Name": "Death-Dodger",
+        "ProgressionFamily": null,
+        "Rank": 0,
+        "Rarity": "uncommon",
+        "Source": "observed",
+        "Tags": [
+          "near-death",
+          "survival",
+          "fate"
+        ]
+      }
+    ],
+    "Milestones": {
+      "arena_blooded": 9,
+      "arena_champion": 9,
+      "blooded": null,
+      "champions_bane": 9,
+      "first_blood": null,
+      "killer": 9,
+      "scarred_once": 9,
+      "survivor": 9,
+      "veteran": 9
+    },
+    "Name": "Hermann",
+    "Narrative": {},
+    "NotableKill": {
+      "day": 9,
+      "enemy": "Sir Roland",
+      "imported": false,
+      "xp": 700
+    },
+    "OriginalDossierUID": 3,
+    "PermanentInjuryIDs": {
+      "injury.missing_eye": true
+    },
+    "RetentionVersion": 1,
+    "Schema": 1,
+    "Summary": "Hermann fell on Day 10 after 9 days with the company. He fought in 26 battles. He claimed 50 kills. His strongest opponent was Sir Roland. He has claimed twenty-five victories on the arena sand.",
+    "Survivals": 1,
+    "Title": "the Ashen",
+    "UID": 3
+  },
+  "missing": {
+    "AuthoredKeys": {},
+    "Background": "Hedge Knight",
+    "Counters": {
+      "arena_victories": 25,
+      "battles": 26,
+      "company_retreats": 0,
+      "injuries": 1,
+      "kills": 50,
+      "observed_battles": 1,
+      "permanent_injuries": 1,
+      "retreats": 0,
+      "undead_battles": 0,
+      "victories": 1
+    },
+    "Counts": {
+      "battle_episode": 1,
+      "champion_kill": 1,
+      "death": 1,
+      "first_battle": 1,
+      "first_observed_kill": 1,
+      "first_victory": 1,
+      "milestone": 4,
+      "notable_battle": 1,
+      "permanent_injury": 1,
+      "struck_down_survived": 1
+    },
+    "CurrentPermanentInjuries": [],
+    "DaysWithCompany": 9,
+    "Death": {
+      "Cause": "Missing",
+      "Day": 10,
+      "Enemy": "Orc Warrior",
+      "EnemyType": 2,
+      "Kind": "missing"
+    },
+    "DisplayMilestones": [],
+    "FinalInjuries": [
+      {
+        "ID": "injury.missing_eye",
+        "Name": "Missing Eye",
+        "Permanent": true
+      }
+    ],
+    "FirstKill": {
+      "day": 9,
+      "enemy": "Sir Roland",
+      "first_lifetime": false
+    },
+    "History": [
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "enemy": "Sir Roland",
+          "enemyType": 1
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Added Sir Roland to his tally.",
+        "Type": "first_observed_kill"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "killer"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Claimed his 50th kill.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "arena_blooded"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Claimed his 5th arena victory.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "imported": false
+        },
+        "Day": 9,
+        "Importance": 2,
+        "Text": "Fought his first battle with the company.",
+        "Type": "first_battle"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "battleResult": "victory",
+          "category": "battles",
+          "imported": false
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Shared in his first victory with the company.",
+        "Type": "first_victory"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "veteran"
+        },
+        "Day": 9,
+        "Importance": 0,
+        "Text": "Survived his 25th battle with the company.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles",
+          "injuries"
+        ],
+        "Category": "battles",
+        "Data": {
+          "battleResult": "victory",
+          "champion": "Sir Roland",
+          "championType": 1,
+          "firstRecovery": true,
+          "injury": "injury.missing_eye",
+          "name": "Missing Eye",
+          "personalKills": 8,
+          "recovered": true
+        },
+        "Day": 9,
+        "Importance": 2,
+        "Text": "Claimed 8 kills, slew the champion Sir Roland, lost an eye and was struck down but lived to return.",
+        "Type": "battle_episode"
+      },
+      {
+        "Categories": [
+          "milestones"
+        ],
+        "Category": "milestones",
+        "Data": {
+          "category": "milestones",
+          "milestone": "arena_champion"
+        },
+        "Day": 9,
+        "Importance": 1,
+        "Text": "Claimed his 25th arena victory.",
+        "Type": "milestone"
+      },
+      {
+        "Categories": [
+          "battles"
+        ],
+        "Category": "battles",
+        "Data": {
+          "category": "battles",
+          "cause": "Slain by an Orc Warrior",
+          "enemy": "Orc Warrior",
+          "kind": "battle"
+        },
+        "Day": 10,
+        "Importance": 2,
+        "Text": "Slain by an Orc Warrior.",
+        "Type": "death"
+      }
+    ],
+    "Imported": false,
+    "JoinedDay": 1,
+    "LastArenaWins": 25,
+    "LastCompletedBattles": 25,
+    "Level": 5,
+    "MemorialUID": 3,
+    "MilestoneDetails": {},
+    "MilestoneList": [],
+    "Milestones": {},
+    "Name": "Hermann",
+    "Narrative": {},
+    "NotableKill": {
+      "day": 9,
+      "enemy": "Sir Roland",
+      "imported": false,
+      "xp": 700
+    },
+    "OriginalDossierUID": 3,
+    "PermanentInjuryIDs": {
+      "injury.missing_eye": true
+    },
+    "RetentionVersion": 1,
+    "Schema": 1,
+    "Summary": "Hermann went missing on Day 10 after 9 days with the company. He fought in 26 battles. He claimed 50 kills. His strongest opponent was Sir Roland.",
+    "Survivals": 1,
+    "Title": "the Ashen",
+    "TrackingDay": 1,
+    "UID": 3
+  },
+  "retention": {
+    "AuthoredKeys": {
+      "23:mod_narrative_expansionred_oath": true
+    },
+    "Counts": {
+      "narrative_event": 1,
+      "note": 300,
+      "recruited": 1
+    },
+    "Narrative": {
+      "red_oath": [
+        "keep"
+      ]
+    },
+    "accepted": true,
+    "duplicate": false,
+    "retained": [
+      {
+        "Data": {},
+        "Day": 1,
+        "Importance": 2,
+        "Type": "recruited"
+      },
+      {
+        "Data": {
+          "choice": "keep",
+          "event": "red_oath",
+          "text": "Kept the Red Oath.",
+          "title": "The Red Oath"
+        },
+        "Day": 2,
+        "Importance": 2,
+        "Source": "mod_narrative_expansion",
+        "Type": "narrative_event"
+      },
+      {
+        "Data": {
+          "text": "Ordinary memory 46"
+        },
+        "Day": 50,
+        "Importance": 0,
+        "Type": "note"
+      },
+      {
+        "Data": {
+          "text": "Ordinary memory 297"
+        },
+        "Day": 301,
+        "Importance": 0,
+        "Type": "note"
+      },
+      {
+        "Data": {
+          "text": "Ordinary memory 298"
+        },
+        "Day": 302,
+        "Importance": 0,
+        "Type": "note"
+      },
+      {
+        "Data": {
+          "text": "Ordinary memory 299"
+        },
+        "Day": 303,
+        "Importance": 0,
+        "Type": "note"
+      }
+    ],
+    "rows": 256
+  }
+}

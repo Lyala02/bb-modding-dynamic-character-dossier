@@ -1,0 +1,432 @@
+{
+  "status": "FRAMES_APPROVED_2026_10_13",
+  "image_generation": "built-in image_gen",
+  "runtime_changes": false,
+  "original_art_modified": false,
+  "tier_frame_policy": "one exact shared ornament frame per tier; same plain circular alpha silhouette for all tiers",
+  "frame_count": 5,
+  "rivets_per_frame": 0,
+  "decorations": {
+    "Common": "Plain hammered rim",
+    "Notable": "Coarse braided relief",
+    "Renowned": "Four raised scroll motifs",
+    "Legendary": "Ten laurel leaves",
+    "Mythical": "Ten leaves + four floral rosettes"
+  },
+  "raised_edges_per_frame": 2,
+  "display_canvas_px": 56,
+  "visible_diameter_px": 48,
+  "nominal_band_width_px": 4,
+  "center_visible_diameter_px": 40,
+  "frame_viewbox": "-48.416667 -51.916667 1349.833333 1349.833333",
+  "original_centres": [
+    {
+      "id": "blooded",
+      "path": "mod/gfx/ui/milestones/dcd/blooded.png",
+      "sha256": "434628f6458a9e68605e468957eb5d7ff11b5a4e1d14090395cf4bca924bc4c6"
+    },
+    {
+      "id": "first_blood",
+      "path": "mod/gfx/ui/milestones/dcd/first_blood.png",
+      "sha256": "23b4610679dcd316689c7a0230da5982fec2ffdf0a10d2acd5ad9ad1a834fa02"
+    },
+    {
+      "id": "mark_of_flight",
+      "path": "mod/gfx/ui/milestones/dcd/mark_of_flight.png",
+      "sha256": "73816bdb27afde1a4fcead8a5456512c45b0212a788272f02924b93b181d5aef"
+    },
+    {
+      "id": "scarred_once",
+      "path": "mod/gfx/ui/milestones/dcd/scarred.png",
+      "sha256": "0688a3132e1e4e6438ac28522f57267cdba0c43399542508b5f8c09dc41c18e9"
+    },
+    {
+      "id": "trade_remembered",
+      "path": "mod/gfx/ui/milestones/dcd/stories/trade_remembered.png",
+      "sha256": "b5e2640e9dd9d277243f0115ffebff3ce84ceb9eb551560a97fac1254649306b"
+    },
+    {
+      "id": "arena_blooded",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/arena_blooded.png",
+      "sha256": "93e2bd891a6d70eed3f41bce5c5fea0cd65a03e120704b4c127db2f53a63f74b"
+    },
+    {
+      "id": "survivor",
+      "path": "mod/gfx/ui/milestones/dcd/death_dodger.png",
+      "sha256": "373c471a54f00d9c3cc3179ea05ba1955ca04702c71af71b156e40fe3bfc051b"
+    },
+    {
+      "id": "killer",
+      "path": "mod/gfx/ui/milestones/dcd/killers_mark.png",
+      "sha256": "b33bc66a3c9b7143284c50a7238f7b5ff970f10c0af198c6d380178dd655addb"
+    },
+    {
+      "id": "learned_on_road",
+      "path": "mod/gfx/ui/milestones/dcd/stories/learned_on_road.png",
+      "sha256": "bb7f780d76761fd89181d8319422d82dc8c22858f16fe96e29a087fe07c535c3"
+    },
+    {
+      "id": "old_guard",
+      "path": "mod/gfx/ui/milestones/dcd/old_guard.png",
+      "sha256": "93ae45dc1509627b5c34f2ab970b727dd23a83aea517287cf6a637ab4997b6b2"
+    },
+    {
+      "id": "teacher",
+      "path": "mod/gfx/ui/milestones/dcd/stories/teacher.png",
+      "sha256": "fd012515e0b6a32ffdd4940f6393200fbff04f301c6595f9169bdff3d40b8b9e"
+    },
+    {
+      "id": "veteran",
+      "path": "mod/gfx/ui/milestones/dcd/veteran.png",
+      "sha256": "0b353d7c9d721b6eb6d96e48c428d0b68df714cefbe61153b1bcbeb3458d7fb8"
+    },
+    {
+      "id": "beast_hunter",
+      "path": "mod/gfx/ui/milestones/dcd/beast_hunter.png",
+      "sha256": "6ed29a08d690f579897130cdb367cf4d7a514e02b3c9d9e52bd27e76618e90ce"
+    },
+    {
+      "id": "camp_mentor",
+      "path": "mod/gfx/ui/milestones/dcd_060/camp_mentor.png",
+      "sha256": "ce69dd43f1445b4ab00e258490b55db04553289963781cfd5c48300bd9bc7607"
+    },
+    {
+      "id": "champions_bane",
+      "path": "mod/gfx/ui/milestones/dcd/champions_bane.png",
+      "sha256": "b285ba2b745a86607983edf00a4304eb289f14efa52b3f5816d879c79ca77642"
+    },
+    {
+      "id": "grave_walker",
+      "path": "mod/gfx/ui/milestones/dcd/grave_walker.png",
+      "sha256": "b4c8d8e14db95b09a2c5d8fe435a35272cfbbe57a65f32fdce19b363e0254fe7"
+    },
+    {
+      "id": "iron_remains",
+      "path": "mod/gfx/ui/milestones/dcd/iron_remains.png",
+      "sha256": "d91b48d062c403c5ce8c80145ee8570c1dd992fb43de9f7a1beca55ade98baf8"
+    },
+    {
+      "id": "orcslayer",
+      "path": "mod/gfx/ui/milestones/dcd/orcslayer.png",
+      "sha256": "a371ada0c5a13e3dffecc973022f2346541406ec2b8c19c36d6a338ef908ea06"
+    },
+    {
+      "id": "seasoned_killer",
+      "path": "mod/gfx/ui/milestones/dcd/reaper.png",
+      "sha256": "ac3037afee629af1d7596b6cb2dfe8b8c678377064957afa455bebc72a967cc1"
+    },
+    {
+      "id": "twice_born",
+      "path": "mod/gfx/ui/milestones/dcd/twice_born.png",
+      "sha256": "275bb2febd1c3f12760d3c65e027144faed7301a98fba8c7ac33f2f536c48b22"
+    },
+    {
+      "id": "arena_champion",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/arena_champion.png",
+      "sha256": "886f3bdb624f39854938277bfa13dffb780e3bbde214544558a724cd235b327a"
+    },
+    {
+      "id": "battle_hardened_100",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/battle_hardened.png",
+      "sha256": "f0698fcbf156d00a08c0bac34a2a708d03c530379a8bff694b2c550c157cee3a"
+    },
+    {
+      "id": "champion_hunter",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/champion_hunter.png",
+      "sha256": "81b9cdc8802247741babf5b97d72402486cb8ca7f1432aac553d80761ef8b88d"
+    },
+    {
+      "id": "company_relic",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/company_relic.png",
+      "sha256": "e60b1e8371df02efaec753ef09b6d381c6d5ba058a3690c6654cbfa5cf449037"
+    },
+    {
+      "id": "deaths_companion",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/deaths_companion.png",
+      "sha256": "8f415ab4c9e8422efafd30f23f90717820b9d3be588cae099e754805194aa582"
+    },
+    {
+      "id": "arena_legend",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/arena_legend.png",
+      "sha256": "e41cbd7b17ee4f8fca9a9fc3e9be710523b8d6b4c3cf41e1d1175459b46e4031"
+    },
+    {
+      "id": "leviathans_bane",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/leviathans_bane.png",
+      "sha256": "68f0050b3f65f1c73cbc4b886e8d26959cfb2411a2fad8fe6211069c05264881"
+    },
+    {
+      "id": "lorebreaker",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/lorebreaker.png",
+      "sha256": "1d4284fc486702b5d7257ad448dc1ad885fd0bc838e849b81d406415644358b2"
+    },
+    {
+      "id": "the_unbroken_line",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/the_unbroken_line.png",
+      "sha256": "fd450c897a3f7d6f2d764f224280c56535856fd74472736a58442297eefd84d2"
+    },
+    {
+      "id": "winters_bane",
+      "path": "mod/gfx/ui/milestones/dcd/deeds/winters_bane.png",
+      "sha256": "d713faa49443068138cfcaef00c091b782821efc7001be7ae56baefcd1609e3e"
+    }
+  ],
+  "proposals": {
+    "seasoned": {
+      "name": "Seasoned",
+      "requirement": "50 battles",
+      "tier": "Renowned",
+      "priority": "Concept approved",
+      "reason": "Bridges Veteran (25) and Battle-Hardened (100)."
+    },
+    "company_pillar": {
+      "name": "Company Pillar",
+      "requirement": "150 company days",
+      "tier": "Renowned",
+      "priority": "Concept approved",
+      "reason": "Adds the silver stage between Old Guard (100 days) and Company Relic (250)."
+    },
+    "arena_contender": {
+      "name": "Arena Contender",
+      "requirement": "15 arena wins",
+      "tier": "Renowned",
+      "priority": "Concept approved",
+      "reason": "Bridges Arena Blooded (5 wins) and Arena Champion (25)."
+    },
+    "war_worn": {
+      "name": "War-Worn",
+      "requirement": "2 distinct lasting injuries",
+      "tier": "Notable",
+      "priority": "Concept approved",
+      "reason": "Adds the missing bronze step between Scarred (1) and Iron Remains (3)."
+    },
+    "company_hand": {
+      "name": "Company Hand",
+      "requirement": "50 company days",
+      "tier": "Common",
+      "priority": "Concept approved",
+      "reason": "Gives the company-service chain an earlier grey starting point."
+    },
+    "first_bout": {
+      "name": "First Bout",
+      "requirement": "1 arena win",
+      "tier": "Common",
+      "priority": "Concept approved",
+      "reason": "Gives the arena chain a natural grey introduction."
+    }
+  },
+  "selected_frames": [
+    {
+      "tier": "common",
+      "path": "generated/common-frame.png",
+      "sha256": "213d2ba95caae437ca9576a77db070e180268f7e4bd68483fc1f6c0453c25aa6"
+    },
+    {
+      "tier": "notable",
+      "path": "generated/notable-frame.png",
+      "sha256": "37f8f4df4498a9850bffba465191b7cf8d16e7f9e79b21e744ed11656079fa5a"
+    },
+    {
+      "tier": "renowned",
+      "path": "generated/renowned-frame.png",
+      "sha256": "92f7c67fd745b1459990f3c842c52c77c4d897b69e34b6e3a76296c822f1272f"
+    },
+    {
+      "tier": "legendary",
+      "path": "generated/legendary-frame.png",
+      "sha256": "864c85926d0a54d9c038fb149d6e3ad11db143aa427f3fc1feb16730f4bbb4aa"
+    },
+    {
+      "tier": "mythical",
+      "path": "generated/mythical-frame.png",
+      "sha256": "4e324327026bf1457a4262fe9091a283b5176184c63e62d0c5c51342f0a17a9f"
+    }
+  ],
+  "shared_alpha_frame_sha256": "213d2ba95caae437ca9576a77db070e180268f7e4bd68483fc1f6c0453c25aa6",
+  "native_visual_verification": {
+    "medals": 30,
+    "sourceImages": 30,
+    "frames": [
+      {
+        "tier": "Common",
+        "nativeAlphaSHA256": "7874936e1cc4ff9fdc4ec0f6e6737fd2b6ad1823cf92442131540099a8ec2480"
+      },
+      {
+        "tier": "Notable",
+        "nativeAlphaSHA256": "7874936e1cc4ff9fdc4ec0f6e6737fd2b6ad1823cf92442131540099a8ec2480"
+      },
+      {
+        "tier": "Renowned",
+        "nativeAlphaSHA256": "7874936e1cc4ff9fdc4ec0f6e6737fd2b6ad1823cf92442131540099a8ec2480"
+      },
+      {
+        "tier": "Legendary",
+        "nativeAlphaSHA256": "7874936e1cc4ff9fdc4ec0f6e6737fd2b6ad1823cf92442131540099a8ec2480"
+      },
+      {
+        "tier": "Mythical",
+        "nativeAlphaSHA256": "7874936e1cc4ff9fdc4ec0f6e6737fd2b6ad1823cf92442131540099a8ec2480"
+      }
+    ],
+    "nativeBorderAlphaIdentical": true,
+    "mobile": {
+      "overflow": 0,
+      "cardsFit": true
+    },
+    "errors": []
+  },
+  "master_centres": [
+    {
+      "id": "blooded",
+      "path": "assets-source/milestones/blooded.png",
+      "sha256": "83c622d4e7456044f1c4ec250164c59b1a558a222141bc29521c1c3a10c84873"
+    },
+    {
+      "id": "first_blood",
+      "path": "assets-source/milestones/first_blood.png",
+      "sha256": "30d1fd85177a9db513bafa82bbfedd31a7ba5e084b2957f68491630b779ad048"
+    },
+    {
+      "id": "mark_of_flight",
+      "path": "assets-source/milestones/mark_of_flight.png",
+      "sha256": "61b2ee58fd9ec0d2da34b7273625f2fa3a5c1fb7412ca09272dac56949f685da"
+    },
+    {
+      "id": "scarred_once",
+      "path": "assets-source/milestones/scarred.png",
+      "sha256": "c2ab738f2afa3d0b02749387e09eaf9f5efe8d2baf3494396475089ede0c096f"
+    },
+    {
+      "id": "trade_remembered",
+      "path": "assets-source/milestones/stories-0.5.8/trade_remembered.png",
+      "sha256": "29ea85163883dd2a639bb000bd551ec4334805f56cc7cadac716bce023adeb47"
+    },
+    {
+      "id": "arena_blooded",
+      "path": "assets-source/milestones/arena_blooded.png",
+      "sha256": "fe547dba7d7ddfb75f3a88b292ae3e0edcc0bf0819a6982ac66aa5d43367cb4a"
+    },
+    {
+      "id": "survivor",
+      "path": "assets-source/milestones/death_dodger.png",
+      "sha256": "0d8aa33e4d09b766fca78a47492c613757fb1beae7873e1943e9dcca6e5a8deb"
+    },
+    {
+      "id": "killer",
+      "path": "assets-source/milestones/killers_mark.png",
+      "sha256": "dc572c92b05e4425e3de509a9d9ef4dddbf3708229edb1844589873d1b3a9a40"
+    },
+    {
+      "id": "learned_on_road",
+      "path": "assets-source/milestones/stories-0.5.8/learned_on_road.png",
+      "sha256": "c0b7bd885fed7cd59aee300343c626a28024f117a77dc4afd25289f7e4378f50"
+    },
+    {
+      "id": "old_guard",
+      "path": "assets-source/milestones/old_guard.png",
+      "sha256": "e92512203083aed27558165f67d2869755d53d42a765ff21f9c9e0162b6853fa"
+    },
+    {
+      "id": "teacher",
+      "path": "assets-source/milestones/stories-0.5.8/teacher.png",
+      "sha256": "08b86f704112aef4738e2f9f259a693f8a62c2e1f91edefd82dd65a2d8f21af4"
+    },
+    {
+      "id": "veteran",
+      "path": "assets-source/milestones/veteran.png",
+      "sha256": "7a6d1c7311bf757b1a01dcc7fafc2621564565a3301178e28f129342a332eee1"
+    },
+    {
+      "id": "beast_hunter",
+      "path": "assets-source/milestones/beast_hunter.png",
+      "sha256": "190daeb6ec59b7a9f7ab7eb11d7c37c73f69d3f75f7fdfb2d923ba8efb357315"
+    },
+    {
+      "id": "camp_mentor",
+      "path": "assets-source/milestones/teaching-0.6.0/camp_mentor.png",
+      "sha256": "4d8b0475810112a65890e61d4ba74e922c4a38f960a5312b1dfaeae697b9c097"
+    },
+    {
+      "id": "champions_bane",
+      "path": "assets-source/milestones/champions_bane.png",
+      "sha256": "b2e4ff95f0173567505048d799c311673ed379a9dafd8dbc179c92a58450560c"
+    },
+    {
+      "id": "grave_walker",
+      "path": "assets-source/milestones/grave_walker.png",
+      "sha256": "f88da05ec231515316cd42b07a64835a1e930d485eccd6bc672fe7aa43f5be67"
+    },
+    {
+      "id": "iron_remains",
+      "path": "assets-source/milestones/iron_remains.png",
+      "sha256": "e2530c60b8b630a279e37aceb0ba054ea83cc6e056dd3a3b4196f8eb5d284ea8"
+    },
+    {
+      "id": "orcslayer",
+      "path": "assets-source/milestones/orcslayer.png",
+      "sha256": "64b1efa9983bbcac9fa7ebf9de6ccefb14c3d37cbc273a55009f5d1950db23a8"
+    },
+    {
+      "id": "seasoned_killer",
+      "path": "assets-source/milestones/reaper.png",
+      "sha256": "0653fdcee10af321745f0d4784cc2f44f0fca9bc2e4d4f3cd39e27445964e505"
+    },
+    {
+      "id": "twice_born",
+      "path": "assets-source/milestones/twice_born.png",
+      "sha256": "f7afe8b70760ab58b556923b3eb87d42baef71a89c7b2747d958ab437e83030a"
+    },
+    {
+      "id": "arena_champion",
+      "path": "assets-source/milestones/arena_champion.png",
+      "sha256": "624fc197cdb795dd07a6dee249083a82207271c31cd00fcef054acfe0783280b"
+    },
+    {
+      "id": "battle_hardened_100",
+      "path": "assets-source/milestones/battle_hardened.png",
+      "sha256": "66be9ebbb738177c2970c44520d2c3de3009ef3e516baac644342e07f70d25ab"
+    },
+    {
+      "id": "champion_hunter",
+      "path": "assets-source/milestones/champion_hunter.png",
+      "sha256": "7b899a4c28a4db9080fcec75b2809fb2186108bf21fc7819addb687b246581ff"
+    },
+    {
+      "id": "company_relic",
+      "path": "assets-source/milestones/company_relic.png",
+      "sha256": "6311c8acafb1cc4a2dbd29bc43d0161cfec05afc0cb24a00702b0012b00e166b"
+    },
+    {
+      "id": "deaths_companion",
+      "path": "assets-source/milestones/deaths_companion.png",
+      "sha256": "5eacd5214b45fca7af297d11f5807ac7488ea825c16b4f136de882bbdce9aab5"
+    },
+    {
+      "id": "arena_legend",
+      "path": "assets-source/milestones/arena_legend.png",
+      "sha256": "f33ff78d571ff91ccffb607e99bb194b553ff7715db630bda30cd20278679198"
+    },
+    {
+      "id": "leviathans_bane",
+      "path": "assets-source/milestones/leviathans_bane.png",
+      "sha256": "2ff64a17766ea95a75ea60c8dce551ed71012cfef87713d82eafc578bec659d9"
+    },
+    {
+      "id": "lorebreaker",
+      "path": "assets-source/milestones/lorebreaker.png",
+      "sha256": "4e3e80cc59390346183dc7e7b2e1b6ea1e9d3155cc49f8b4d19f71688f263366"
+    },
+    {
+      "id": "the_unbroken_line",
+      "path": "assets-source/milestones/the_unbroken_line.png",
+      "sha256": "0f0dc537648a19bbf65d033107bbe76fc990a301a3b5c22ac9bb2e02570672c1"
+    },
+    {
+      "id": "winters_bane",
+      "path": "assets-source/milestones/winters_bane.png",
+      "sha256": "57d4fa789b9b8eea6dd4fc338f90e6649315bc98324ee1d0823d8d34e2e0ce1a"
+    }
+  ],
+  "approval": "Project review approved the five tier frames and their border-only derivation.",
+  "scope": "Selected five frames and reviewed border-only derivation; original centre approvals are retained separately."
+}

@@ -1,0 +1,52 @@
+/* The 98x43 and 175x43 native plates fit the two owned action sizes.
+   Long actions keep the native button helper and label contract; only their
+   artwork changes. Do not stretch the short plate to make a long action. */
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button {
+    background-image: url('coui://gfx/ui/skin/button_01_default.png');
+    background-size: 17.5rem 4.3rem;
+}
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button:hover,
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button:focus,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button:hover,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button:focus,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button:hover,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button:focus,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button:hover,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button:focus {
+    background-image: url('coui://gfx/ui/skin/button_01_hovered.png');
+}
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button.is-active,
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button.is-selected,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button.is-active,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button.is-selected,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button.is-active,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button.is-selected,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button.is-active,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button.is-selected {
+    background-image: url('coui://gfx/ui/skin/button_01_pressed.png');
+}
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button[disabled],
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button[disabled]:focus,
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button[disabled]:hover,
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button[disabled].is-active,
+.character-screen-container .dcd-panel .ui-control.button-2.dcd-wide-button[disabled].is-selected,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button[disabled],
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button[disabled]:focus,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button[disabled]:hover,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button[disabled].is-active,
+.world-obituary-screen .dcd-panel .ui-control.button-2.dcd-wide-button[disabled].is-selected,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button[disabled],
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button[disabled]:focus,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button[disabled]:hover,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button[disabled].is-active,
+.world-obituary-screen .dcd-archive-tabs .ui-control.button-2.dcd-wide-button[disabled].is-selected,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button[disabled],
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button[disabled]:focus,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button[disabled]:hover,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button[disabled].is-active,
+.world-obituary-screen .dcd-search-panel .ui-control.button-2.dcd-wide-button[disabled].is-selected {
+    background-image: url('coui://gfx/ui/skin/button_01_inactive.png');
+}

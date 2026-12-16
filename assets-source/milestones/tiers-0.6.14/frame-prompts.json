@@ -1,0 +1,68 @@
+{
+  "method": "built-in image_gen",
+  "status": "candidate-review-only",
+  "date": "2026-10-13",
+  "frames": [
+    {
+      "tier": "common",
+      "prompt": "Use case: precise-object-edit. Asset type: ONE reusable transparent circular Battle Brothers medal BORDER layer. Input image 1 is the edit target and the reference for exact dimensions, framing, painterly texture, lighting and metal palette. User-approved new direction: worn medieval ornament, replacing industrial rivets and plates. COMMON, dull iron: a plain strong continuous hammered iron rim. REMOVE all four round rivets and their mounting blocks, filling their places with the same uninterrupted metal band. No decorative symbols or studs. Two simple restrained raised edges and practical worn iron texture only. Geometry invariants: keep the original front-facing center, overall outer diameter and empty inner opening. Uniform band thickness stays approximately one twelfth of the visible outer diameter, equivalent to 4px on a 48px visible medal in a 56px canvas. Remove former rivet projections so the outer contour is a clean circle. All decoration fits within the ring band, never covering the future central illustration. Rough hand-painted Battle Brothers art, broad tactile scratches, deep dark outlines, earthy antique metals, muted top-left light. Genuine transparent RGBA exterior and fully transparent empty center. No studs, bolts, armour clamps, segmented plates, gems, chains, outer leaves, fantasy glow, glossy 3D finish, text, numbers, watermark or checkerboard. One isolated border layer only.",
+      "source": "Generated common tier frame concept"
+    },
+    {
+      "tier": "notable",
+      "prompt": "Use case: precise-object-edit. Asset type: ONE reusable transparent circular Battle Brothers medal BORDER layer. Input image 1 is the edit target and the reference for exact dimensions, framing, painterly texture, lighting and metal palette. User-approved new direction: worn medieval ornament, replacing industrial rivets and plates. NOTABLE, bronze: REMOVE the rivets and mounting blocks. Replace them with a continuous, simple worn bronze braided / rope relief running around the middle of the band. One repeating coarse two-strand braid, about 24 broad turns around the circle, legible at tiny size. Keep two narrow plain framing edges. No fasteners or isolated bosses. Restrained medieval ornament carved into metal, not a literal loose rope. Geometry invariants: keep the original front-facing center, overall outer diameter and empty inner opening. Uniform band thickness stays approximately one twelfth of the visible outer diameter, equivalent to 4px on a 48px visible medal in a 56px canvas. Remove former rivet projections so the outer contour is a clean circle. All decoration fits within the ring band, never covering the future central illustration. Rough hand-painted Battle Brothers art, broad tactile scratches, deep dark outlines, earthy antique metals, muted top-left light. Genuine transparent RGBA exterior and fully transparent empty center. No studs, bolts, armour clamps, segmented plates, gems, chains, outer leaves, fantasy glow, glossy 3D finish, text, numbers, watermark or checkerboard. One isolated border layer only.",
+      "source": "Generated notable tier frame concept"
+    },
+    {
+      "tier": "renowned",
+      "prompt": "Use case: precise-object-edit. Asset type: ONE reusable transparent circular Battle Brothers medal BORDER layer. Input image 1 is the edit target and the reference for exact dimensions, framing, painterly texture, lighting and metal palette. User-approved new direction: worn medieval ornament, replacing industrial rivets and plates. RENOWNED, silver: REMOVE the rivets and mounting blocks. Integrate exactly FOUR bold symmetrical embossed scroll motifs into the band, centered at 12, 3, 6, 9 o'clock. Each is a broad paired C-scroll / curling foliage ornament, oriented along the curve of the rim, directly sculpted into the metal, no separate square backing plate or hardware. The intervening silver band stays restrained with a subtle braided edge. Ornamental medieval metalwork, strong simple curling shapes rather than fine filigree. Geometry invariants: keep the original front-facing center, overall outer diameter and empty inner opening. Uniform band thickness stays approximately one twelfth of the visible outer diameter, equivalent to 4px on a 48px visible medal in a 56px canvas. Remove former rivet projections so the outer contour is a clean circle. All decoration fits within the ring band, never covering the future central illustration. Rough hand-painted Battle Brothers art, broad tactile scratches, deep dark outlines, earthy antique metals, muted top-left light. Genuine transparent RGBA exterior and fully transparent empty center. No studs, bolts, armour clamps, segmented plates, gems, chains, outer leaves, fantasy glow, glossy 3D finish, text, numbers, watermark or checkerboard. One isolated border layer only.",
+      "source": "Generated renowned tier frame concept"
+    },
+    {
+      "tier": "legendary",
+      "prompt": "Use case: precise-object-edit. Asset type: ONE reusable transparent circular Battle Brothers medal BORDER layer. Input image 1 is the edit target and the reference for exact dimensions, framing, painterly texture, lighting and metal palette. User-approved new direction: worn medieval ornament, replacing industrial rivets and plates. LEGENDARY, antique gold: REMOVE the rivets and mounting blocks. Sculpt two mirrored worn GOLD LAUREL BRANCHES directly into the continuous gold band. Stems join at 6 o'clock in a very small engraved tie and curve upward along the left and right sides. Exactly FIVE broad elongated leaves on EACH branch, TEN leaves TOTAL: left leaves at roughly 7/8/9/10/11 o'clock, right leaves at 1/2/3/4/5. The leaf relief and stems stay fully INSIDE the existing band footprint, no external wreath, no hanging ribbon, no expansion into the hole. Broad simple leaf silhouettes with one vein each, clear at native 56px. This is a worn ceremonial laurel frame with a continuous supporting band, not jewellery. Geometry invariants: keep the original front-facing center, overall outer diameter and empty inner opening. Uniform band thickness stays approximately one twelfth of the visible outer diameter, equivalent to 4px on a 48px visible medal in a 56px canvas. Remove former rivet projections so the outer contour is a clean circle. All decoration fits within the ring band, never covering the future central illustration. Rough hand-painted Battle Brothers art, broad tactile scratches, deep dark outlines, earthy antique metals, muted top-left light. Genuine transparent RGBA exterior and fully transparent empty center. No studs, bolts, armour clamps, segmented plates, gems, chains, outer leaves, fantasy glow, glossy 3D finish, text, numbers, watermark or checkerboard. One isolated border layer only.",
+      "source": "Generated legendary tier frame concept"
+    },
+    {
+      "tier": "mythical",
+      "prompt": "Use case: precise-object-edit. Asset type: ONE transparent reusable MYTHICAL Battle Brothers medal BORDER layer. Input image 1 is the edit target: the finished ten-leaf Legendary laurel frame. Keep its EXACT ring dimensions, band width, inner hole, outer circular contour, top-left light, two branches, FIVE leaves on each branch, TEN leaves total, stem positions and worn painterly texture. Make the supporting middle band BLACKENED STEEL, readable charcoal-grey with muted broad midtones; keep the leaf relief, stems and both narrow edge trims in OLD GOLD. Add exactly FOUR small sculpted heraldic QUATREFOIL ROSETTES, one at 12, 3, 6 and 9 o'clock, directly carved into the band. Each rosette has four rounded floral petals, broad simple form, with a dark recessed center and old-gold relief; no mounting plate, gem or rivet. Integrate the rosettes with the existing laurel at these four points while retaining all ten leaves. Rosettes must lie entirely within the same annulus, about one band-width in radial height; never protrude outside or into the transparent inner hole. Richer medieval ceremonial ornament, still worn and hand-painted, legible at 56px. Genuine RGBA alpha outside and in the empty center. No hardware studs, bolts, clamps, square plates, diamonds, jewellery, text, glow, outer wreath or hanging ribbons. One isolated border layer only.",
+      "source": "Generated mythical tier frame concept"
+    }
+  ],
+  "revisions": [
+    {
+      "method": "built-in image_gen",
+      "tier": "legendary",
+      "prompt": "Use case: precise-object-edit. Input image 1 is the EDIT TARGET, a transparent gold laurel border. Make ONE precise change: remove the LOWEST leaf from each branch, the two leaves immediately above the bottom tie at roughly 6:40 and 5:20. Fill only those two leaf areas with the matching worn plain gold band and retain the stems and bottom tie. There must then be exactly FIVE large leaves on the left branch and FIVE on the right, TEN leaves total. Keep the other ten leaf shapes, their placements, veins, size, branches, exact metal texture, colours, ring dimensions, hole, outline and lighting unchanged. Genuine transparent RGBA exterior and inner opening. No new leaves, no studs, rosettes, gems, text or other edits. One isolated frame layer.",
+      "source": "Generated legendary tier frame revision for review",
+      "status": "REVIEW_ONLY"
+    }
+  ],
+  "selected_frames": [
+    {
+      "tier": "common",
+      "path": "generated/common-frame.png",
+      "sha256": "213d2ba95caae437ca9576a77db070e180268f7e4bd68483fc1f6c0453c25aa6"
+    },
+    {
+      "tier": "notable",
+      "path": "generated/notable-frame.png",
+      "sha256": "37f8f4df4498a9850bffba465191b7cf8d16e7f9e79b21e744ed11656079fa5a"
+    },
+    {
+      "tier": "renowned",
+      "path": "generated/renowned-frame.png",
+      "sha256": "92f7c67fd745b1459990f3c842c52c77c4d897b69e34b6e3a76296c822f1272f"
+    },
+    {
+      "tier": "legendary",
+      "path": "generated/legendary-frame.png",
+      "sha256": "864c85926d0a54d9c038fb149d6e3ad11db143aa427f3fc1feb16730f4bbb4aa"
+    },
+    {
+      "tier": "mythical",
+      "path": "generated/mythical-frame.png",
+      "sha256": "4e324327026bf1457a4262fe9091a283b5176184c63e62d0c5c51342f0a17a9f"
+    }
+  ]
+}

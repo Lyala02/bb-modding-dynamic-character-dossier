@@ -1,0 +1,191 @@
+{
+  "version": "0.10.0",
+  "baseline": "accepted-current-contracts.json",
+  "baseline_sha256": "2bcbf5a906726fc1bb9360bb3c69ab0b377ccb267700eea859c77104605b5b04",
+  "scope": "Seventeen individually reviewed prose leaves only; numeric facts, schema, distinction effects, membership and exact archive stream remain bound to the frozen baseline.",
+  "changes": [
+    {
+      "path": [
+        "missing",
+        "History",
+        3,
+        "Text"
+      ],
+      "before": "Claimed his 1th arena victory.",
+      "after": "Won his first arena fight.",
+      "reason": "Use the natural first-victory ordinal."
+    },
+    {
+      "path": [
+        "missing",
+        "History",
+        0,
+        "Text"
+      ],
+      "before": "Added Sir Roland to his tally.",
+      "after": "First kill recorded in this chronicle: Sir Roland.",
+      "reason": "Distinguish the first observed kill from an imported lifetime first kill."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        3,
+        "Text"
+      ],
+      "before": "Claimed his 1th arena victory.",
+      "after": "Won his first arena fight.",
+      "reason": "Use the natural first-victory ordinal."
+    },
+    {
+      "path": [
+        "memorial",
+        "History",
+        0,
+        "Text"
+      ],
+      "before": "Added Sir Roland to his tally.",
+      "after": "First kill recorded in this chronicle: Sir Roland.",
+      "reason": "Distinguish the first observed kill from an imported lifetime first kill."
+    },
+    {
+      "path": [
+        "memorial",
+        "DisplayMilestones",
+        1,
+        "FlavorText"
+      ],
+      "before": "The brother has stood in battle and did not break.",
+      "after": "He lived through his first battle beside the company.",
+      "reason": "Surviving a battle does not establish that morale never broke."
+    },
+    {
+      "path": [
+        "memorial",
+        "MilestoneList",
+        1,
+        "FlavorText"
+      ],
+      "before": "The brother has stood in battle and did not break.",
+      "after": "He lived through his first battle beside the company.",
+      "reason": "Surviving a battle does not establish that morale never broke."
+    },
+    {
+      "path": [
+        "memorial",
+        "Summary"
+      ],
+      "before": "Hermann fell on Day 10 after 9 days with the company. He fought in 26 battles. He claimed 50 kills. His strongest opponent was Sir Roland. He has claimed twenty-five victories on the arena sand.",
+      "after": "Hermann fell on Day 10 after 9 days with the company. He fought in 26 battles. He claimed 50 kills. His strongest opponent was Sir Roland. He claimed twenty-five victories on the arena sand.",
+      "reason": "Use completed-career past tense for the earned arena signature in living and archived summaries."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        3,
+        "Text"
+      ],
+      "before": "Claimed his 1th arena victory.",
+      "after": "Won his first arena fight.",
+      "reason": "Use the natural first-victory ordinal."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "History",
+        0,
+        "Text"
+      ],
+      "before": "Added Sir Roland to his tally.",
+      "after": "First kill recorded in this chronicle: Sir Roland.",
+      "reason": "Distinguish the first observed kill from an imported lifetime first kill."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "DisplayMilestones",
+        1,
+        "FlavorText"
+      ],
+      "before": "The brother has stood in battle and did not break.",
+      "after": "He lived through his first battle beside the company.",
+      "reason": "Surviving a battle does not establish that morale never broke."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "MilestoneList",
+        1,
+        "FlavorText"
+      ],
+      "before": "The brother has stood in battle and did not break.",
+      "after": "He lived through his first battle beside the company.",
+      "reason": "Surviving a battle does not establish that morale never broke."
+    },
+    {
+      "path": [
+        "composedBattle",
+        "Summary"
+      ],
+      "before": "Hermann has served for 8 days and fought in 25 battles. He has claimed 50 kills. His strongest opponent was Sir Roland. He has claimed twenty-five victories on the arena sand.",
+      "after": "Hermann has served for 8 days and fought in 25 battles. He has claimed 50 kills. His strongest opponent was Sir Roland. He claimed twenty-five victories on the arena sand.",
+      "reason": "Use completed-career past tense for the earned arena signature in living and archived summaries."
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        7,
+        "FlavorText"
+      ],
+      "before": "The brother has stood in battle and did not break.",
+      "after": "He lived through his first battle beside the company.",
+      "reason": "Surviving a battle does not establish that morale never broke."
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        6,
+        "Description"
+      ],
+      "before": "Survived 50 participated battles",
+      "after": "Survived 50 battles with the company",
+      "reason": "Clarify participated battle wording without changing the 50-battle threshold."
+    },
+    {
+      "path": [
+        "catalogue",
+        "all",
+        2,
+        "Description"
+      ],
+      "before": "Survived 100 participated battles",
+      "after": "Survived 100 battles with the company",
+      "reason": "Clarify participated battle wording without changing the 100-battle threshold."
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        2,
+        "FlavorText"
+      ],
+      "before": "The brother has stood in battle and did not break.",
+      "after": "He lived through his first battle beside the company.",
+      "reason": "Surviving a battle does not establish that morale never broke."
+    },
+    {
+      "path": [
+        "catalogue",
+        "display",
+        0,
+        "Description"
+      ],
+      "before": "Survived 100 participated battles",
+      "after": "Survived 100 battles with the company",
+      "reason": "Clarify participated battle wording without changing the 100-battle threshold."
+    }
+  ]
+}

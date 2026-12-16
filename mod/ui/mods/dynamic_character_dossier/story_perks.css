@@ -1,0 +1,4 @@
+/* An earned offer keeps its admission even in a visually locked native row.
+   Keep the vanilla neighbours dim without changing their row or eligibility. */
+.character-screen-container .perks-module .row.dcd-story-perk-row.is-locked { opacity: 1; }
+.character-screen-container .perks-module .row.dcd-story-perk-row.is-locked .l-perk-container:not(.dcd-story-perk) { opacity: 0.33; }

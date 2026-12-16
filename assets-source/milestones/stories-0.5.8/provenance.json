@@ -1,0 +1,39 @@
+{
+  "kind": "candidate-art-provenance",
+  "version": "0.5.8",
+  "created": "2026-10-07",
+  "generation_method": "built-in image_gen",
+  "approval_state": "pending human review",
+  "native_acceptance": "pending",
+  "cache_exception": "User authorized built-in image output cache; outputs copied into owning repositories before consumption.",
+  "references": [
+    "assets-source/milestones/blooded.png",
+    "assets-source/milestones/veteran.png"
+  ],
+  "normalization": "Mechanical whole-canvas premultiplied-alpha Lanczos resize to384px. Learned on the Road was padded by32sourcepixels on every edge before that resize. No pixels cropped or alpha-thresholded; no deterministic drawing/repainting. Existing medal-assets.py downsample/validate used unchanged for56px/48px silhouette runtime assets.",
+  "cleanup": "Imagegen background-extraction edits resolved faint stray exterior alpha for Teacher and Learned on the Road. Original outputs and cleanup candidates preserved in generated/. Trade needed no edit.",
+  "review": "review-sheet.png shows masters and56px/40px/24px previews. Inspected for clear motif, complete rims, exact dimensions, transparency, and painterly style. This developer inspection is not human approval.",
+  "candidates": {
+    "teacher": {
+      "label": "Teacher",
+      "motif": "Practice rod crossed over tied parchment scroll",
+      "material": "bronze",
+      "selected_generated": "generated/teacher-cleanup.png",
+      "source_output": "Generated concept for teacher"
+    },
+    "trade_remembered": {
+      "label": "A Trade Remembered",
+      "motif": "Plain carpenter hammer crossed over an awl",
+      "material": "bronze",
+      "selected_generated": "generated/trade_remembered.png",
+      "source_output": "Generated concept for trade remembered"
+    },
+    "learned_on_road": {
+      "label": "Learned on the Road",
+      "motif": "Tied scroll atop stone waymarker with walking staff",
+      "material": "bronze",
+      "selected_generated": "generated/learned_on_road-cleanup-v2.png",
+      "source_output": "Generated concept for learned on road"
+    }
+  }
+}

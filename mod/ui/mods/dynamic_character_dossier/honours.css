@@ -1,0 +1,27 @@
+.tactical-combat-result-screen .footer .dcd-honours-button-slot {
+    position: absolute; left: 2.0rem; top: 0; bottom: 0; margin: auto;
+    width: 17.5rem; height: 4.3rem; line-height: 3.0rem;
+}
+.tactical-combat-result-screen .dcd-honours-sheet {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 3;
+    display: flex; flex-direction: column; padding: 1.2rem 1.8rem 1.5rem; box-sizing: border-box;
+    /* Match the native 1024x768 dialog's content crop below its 13rem tabs. */
+    background-image: url("coui://gfx/ui/skin/dialog_background_01.png");
+    background-size: 102.4rem 76.8rem; background-position: 0 -13.0rem; background-repeat: no-repeat;
+}
+.tactical-combat-result-screen .dcd-honours-heading { flex: 0 0 auto; padding: 0 .7rem 1.2rem; word-wrap: break-word; }
+.tactical-combat-result-screen .dcd-honours-body { position: relative; flex: 1 1 0; min-height: 0; }
+.tactical-combat-result-screen .dcd-honours-list { position: absolute; top: 0; bottom: 0; left: 0; right: 0; width: 100%; height: 100%; }
+.tactical-combat-result-screen .dcd-honours-button-slot .ui-control:focus { outline: none; }
+.tactical-combat-result-screen .dcd-honour-row {
+    position: relative; min-height: 6.2rem; padding: .8rem 1.6rem .8rem 6.8rem;
+    margin: 0 1.0rem 0.6rem 0; border-bottom: 1px solid rgba(90, 66, 38, 0.4);
+    box-sizing: border-box; overflow-wrap: break-word; word-wrap: break-word;
+}
+.tactical-combat-result-screen .dcd-honour-icon { position: absolute; left: .8rem; top: .8rem; width: 4.5rem; height: 4.5rem; object-fit: contain; }
+.tactical-combat-result-screen .dcd-honour-description { line-height: 2.0rem; }
+.tactical-combat-result-screen .dcd-honour-name { margin-bottom: 0.2rem; }
+.tactical-combat-result-screen .dcd-honour-context { margin-top: 0.4rem; line-height: 1.8rem; }
+.tactical-combat-result-screen .dcd-honour-supplement { min-height: 6.0rem; opacity: 0.85; }
+.tactical-combat-result-screen .dcd-honour-supplement .dcd-honour-icon { width: 3.6rem; height: 3.6rem; top: 1.3rem; }
+.tactical-combat-result-screen .dcd-honour-mythic { border-bottom-color: #a68b50; }

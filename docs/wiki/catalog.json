@@ -1,0 +1,1302 @@
+{
+  "mod": "Dynamic Character Dossier",
+  "version": "0.16.1",
+  "updated": "2026-12-16",
+  "distinctions": [
+    {
+      "id": "veteran",
+      "name": "Veteran",
+      "tier": "Notable",
+      "family": "Battle service",
+      "rank": 1,
+      "qualification": "Survived 25 battles",
+      "passive": "+2 Maximum Fatigue.",
+      "selected_additional": "+4 Melee Defence.",
+      "image": "assets/veteran.png"
+    },
+    {
+      "id": "old_guard",
+      "name": "Old Guard",
+      "tier": "Notable",
+      "family": "Company service",
+      "rank": 2,
+      "qualification": "Served 100 days with the company",
+      "passive": "+2 Resolve.",
+      "selected_additional": "+6 Resolve with at least two adjacent allied brothers.",
+      "image": "assets/old_guard.png"
+    },
+    {
+      "id": "blooded",
+      "name": "Blooded",
+      "tier": "Common",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Survived a first battle with the company",
+      "passive": "+1 Resolve.",
+      "selected_additional": "+5 Resolve.",
+      "image": "assets/blooded.png"
+    },
+    {
+      "id": "first_blood",
+      "name": "First Blood",
+      "tier": "Common",
+      "family": "Kills",
+      "rank": 1,
+      "qualification": "Claimed a first kill",
+      "passive": "+1 Melee Skill.",
+      "selected_additional": "+3 Melee Skill.",
+      "image": "assets/first_blood.png"
+    },
+    {
+      "id": "killer",
+      "name": "Killer's Mark",
+      "tier": "Notable",
+      "family": "Kills",
+      "rank": 2,
+      "qualification": "Claimed 50 kills",
+      "passive": "+2 Melee Skill and +1 Ranged Skill.",
+      "selected_additional": "+4 Melee Skill and +4 Ranged Skill.",
+      "image": "assets/killer.png"
+    },
+    {
+      "id": "seasoned_killer",
+      "name": "Reaper",
+      "tier": "Renowned",
+      "family": "Kills",
+      "rank": 3,
+      "qualification": "Claimed 100 kills",
+      "passive": "+3 Melee Skill and +2 Ranged Skill.",
+      "selected_additional": "+5 Melee Skill and +5 Ranged Skill.",
+      "image": "assets/seasoned_killer.png"
+    },
+    {
+      "id": "champions_bane",
+      "name": "Champion's Bane",
+      "tier": "Renowned",
+      "family": "Champion slayer",
+      "rank": 1,
+      "qualification": "Killed an enemy champion",
+      "passive": "+2 Melee Skill and +2 Ranged Skill when attacking an enemy champion.",
+      "selected_additional": "An additional +6 Melee Skill and +6 Ranged Skill when attacking an enemy champion (+8 total).",
+      "image": "assets/champions_bane.png"
+    },
+    {
+      "id": "scarred_once",
+      "name": "Scarred",
+      "tier": "Common",
+      "family": "Lasting wounds",
+      "rank": 1,
+      "qualification": "Suffered a permanent injury",
+      "passive": "+2 Maximum Fatigue.",
+      "selected_additional": "+5 Maximum Fatigue.",
+      "image": "assets/scarred_once.png"
+    },
+    {
+      "id": "iron_remains",
+      "name": "Iron Remains",
+      "tier": "Renowned",
+      "family": "Lasting wounds",
+      "rank": 3,
+      "qualification": "Suffered three distinct permanent injuries",
+      "passive": "+3 Maximum Fatigue.",
+      "selected_additional": "+8 Maximum Fatigue and +4 Resolve.",
+      "image": "assets/iron_remains.png"
+    },
+    {
+      "id": "survivor",
+      "name": "Death-Dodger",
+      "tier": "Notable",
+      "family": "Survival",
+      "rank": 1,
+      "qualification": "Was struck down and lived to return",
+      "passive": "+3 Resolve while at or below half Hitpoints.",
+      "selected_additional": "+8 Resolve while at or below half Hitpoints.",
+      "image": "assets/survivor.png"
+    },
+    {
+      "id": "twice_born",
+      "name": "Twice-Born",
+      "tier": "Renowned",
+      "family": "Survival",
+      "rank": 2,
+      "qualification": "Returned from being struck down in three battles",
+      "passive": "+4 Resolve while at or below half Hitpoints.",
+      "selected_additional": "+12 Resolve and +4 Melee Defence while at or below half Hitpoints.",
+      "image": "assets/twice_born.png"
+    },
+    {
+      "id": "orcslayer",
+      "name": "Orcslayer",
+      "tier": "Renowned",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Killed an Orc Warrior, Berserker or Warlord",
+      "passive": "+7% armour damage against hostile orcs.",
+      "selected_additional": "An additional +18% armour damage against hostile orcs (+25% total).",
+      "image": "assets/orcslayer.png"
+    },
+    {
+      "id": "grave_walker",
+      "name": "Grave-Walker",
+      "tier": "Renowned",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Fought in ten battles against predominantly undead foes",
+      "passive": "+3 Melee Defence when attacked by hostile undead.",
+      "selected_additional": "An additional +6 Melee Defence and +6 Ranged Defence when attacked by hostile undead.",
+      "image": "assets/grave_walker.png"
+    },
+    {
+      "id": "beast_hunter",
+      "name": "Beast Hunter",
+      "tier": "Renowned",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Killed an Unhold, adult Schrat or Lindwurm",
+      "passive": "+7% Hitpoint damage against hostile beasts.",
+      "selected_additional": "An additional +18% Hitpoint damage against hostile beasts (+25% total).",
+      "image": "assets/beast_hunter.png"
+    },
+    {
+      "id": "mark_of_flight",
+      "name": "Mark of Flight",
+      "tier": "Common",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Retreated with the company from three battles",
+      "passive": "+5 Initiative.",
+      "selected_additional": "+20 Initiative and movement costs 1 less Fatigue before cost multipliers.",
+      "image": "assets/mark_of_flight.png"
+    },
+    {
+      "id": "teacher",
+      "name": "Teacher",
+      "tier": "Notable",
+      "family": "Teaching",
+      "rank": 1,
+      "qualification": "Taught another brother a lesson he took to heart",
+      "passive": "+2 Resolve with at least two adjacent allied brothers.",
+      "selected_additional": "An additional +5 Resolve with at least two adjacent allied brothers.",
+      "image": "assets/teacher.png"
+    },
+    {
+      "id": "trade_remembered",
+      "name": "A Trade Remembered",
+      "tier": "Notable",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Put an old trade to use for the company",
+      "passive": "+5 Initiative while current Fatigue is at least half Maximum Fatigue.",
+      "selected_additional": "+5 Maximum Fatigue.",
+      "image": "assets/trade_remembered.png"
+    },
+    {
+      "id": "learned_on_road",
+      "name": "Learned on the Road",
+      "tier": "Notable",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Took another brother's lesson to heart",
+      "passive": "+5 Initiative with no adjacent allied brother.",
+      "selected_additional": "+3 Melee Skill and +3 Ranged Skill.",
+      "image": "assets/learned_on_road.png"
+    },
+    {
+      "id": "battle_hardened_100",
+      "name": "Battle-Hardened",
+      "tier": "Legendary",
+      "family": "Battle service",
+      "rank": 3,
+      "qualification": "Survived 100 battles with the company",
+      "passive": "+3 Maximum Fatigue.",
+      "selected_additional": "+5 Melee Defence. Shieldwall and Riposte cost 4 less Fatigue, before other cost multipliers.",
+      "image": "assets/battle_hardened_100.png"
+    },
+    {
+      "id": "company_relic",
+      "name": "Company Relic",
+      "tier": "Legendary",
+      "family": "Company service",
+      "rank": 4,
+      "qualification": "Served 250 days with the company",
+      "passive": "+3 Resolve.",
+      "selected_additional": "+6 Resolve and recover 4 additional Fatigue per turn with at least two adjacent allied brothers.",
+      "image": "assets/company_relic.png"
+    },
+    {
+      "id": "deaths_companion",
+      "name": "Death's Companion",
+      "tier": "Legendary",
+      "family": "Kills",
+      "rank": 4,
+      "qualification": "Claimed 200 credited kills",
+      "passive": "+3 Melee Skill and +3 Ranged Skill.",
+      "selected_additional": "+5 Melee Skill and +5 Ranged Skill. Recover 8 Fatigue after the first credited hostile kill during his own turn; once per turn.",
+      "image": "assets/deaths_companion.png"
+    },
+    {
+      "id": "arena_blooded",
+      "name": "Arena Blooded",
+      "tier": "Notable",
+      "family": "Arena",
+      "rank": 2,
+      "qualification": "Won 5 arena fights",
+      "passive": "+1 Melee Defence with no adjacent allied brother.",
+      "selected_additional": "+4 Melee Skill with no adjacent allied brother.",
+      "image": "assets/arena_blooded.png"
+    },
+    {
+      "id": "arena_champion",
+      "name": "Arena Champion",
+      "tier": "Legendary",
+      "family": "Arena",
+      "rank": 4,
+      "qualification": "Won 25 arena fights",
+      "passive": "+2 Melee Defence and +3 Initiative with no adjacent allied brother.",
+      "selected_additional": "An additional +4 Melee Defence and +8 Initiative with no adjacent allied brother.",
+      "image": "assets/arena_champion.png"
+    },
+    {
+      "id": "arena_legend",
+      "name": "Legend of the Arena",
+      "tier": "Mythical",
+      "family": "Arena",
+      "rank": 5,
+      "qualification": "Won 50 arena fights",
+      "passive": "+3 Melee Defence and +5 Initiative with no adjacent allied brother.",
+      "selected_additional": "An additional +7 Melee Defence and +15 Initiative with no adjacent allied brother (+10 Melee Defence and +20 Initiative total).",
+      "image": "assets/arena_legend.png"
+    },
+    {
+      "id": "champion_hunter",
+      "name": "Champion Hunter",
+      "tier": "Legendary",
+      "family": "Champion slayer",
+      "rank": 2,
+      "qualification": "Personally killed 5 enemy champions",
+      "passive": "+3 Melee Skill and +3 Ranged Skill when attacking an enemy champion.",
+      "selected_additional": "An additional +9 Melee Skill and +9 Ranged Skill when attacking an enemy champion (+12 total).",
+      "image": "assets/champion_hunter.png"
+    },
+    {
+      "id": "leviathans_bane",
+      "name": "Leviathan's Bane",
+      "tier": "Mythical",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Survived the victorious battle against the Kraken",
+      "passive": "Receive 7% less Hitpoint and armour damage from hostile beasts.",
+      "selected_additional": "Receive an additional 13% less Hitpoint and armour damage from hostile beasts (20% total).",
+      "image": "assets/leviathans_bane.png"
+    },
+    {
+      "id": "the_unbroken_line",
+      "name": "The Unbroken Line",
+      "tier": "Mythical",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Survived the victorious Black Monolith battle",
+      "passive": "+5 Resolve with at least two adjacent allied brothers.",
+      "selected_additional": "+7 Melee Defence and +7 Ranged Defence with at least two adjacent allied brothers.",
+      "image": "assets/the_unbroken_line.png"
+    },
+    {
+      "id": "lorebreaker",
+      "name": "Lorebreaker",
+      "tier": "Mythical",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Survived the victorious Sunken Library battle",
+      "passive": "+8 percentage points to the chance of rerolling a failed morale check.",
+      "selected_additional": "An additional +17 percentage points to failed morale rerolls (+25 total), and receive 40% less miasma damage.",
+      "image": "assets/lorebreaker.png"
+    },
+    {
+      "id": "winters_bane",
+      "name": "Winter's Bane",
+      "tier": "Mythical",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Survived the victorious Ijirok battle",
+      "passive": "+4 Maximum Fatigue, and +8 Initiative while current Fatigue is at least half Maximum Fatigue.",
+      "selected_additional": "Recover 4 additional Fatigue per turn.",
+      "image": "assets/winters_bane.png"
+    },
+    {
+      "id": "company_hand",
+      "name": "Company Hand",
+      "tier": "Common",
+      "family": "Company service",
+      "rank": 1,
+      "qualification": "Served 50 days with the company",
+      "passive": "+1 Resolve.",
+      "selected_additional": "+3 Resolve with at least two adjacent allied brothers.",
+      "image": "assets/company_hand.png"
+    },
+    {
+      "id": "company_pillar",
+      "name": "Company Pillar",
+      "tier": "Renowned",
+      "family": "Company service",
+      "rank": 3,
+      "qualification": "Served 150 days with the company",
+      "passive": "+3 Resolve.",
+      "selected_additional": "+6 Resolve and recover 2 additional Fatigue per turn with at least two adjacent allied brothers.",
+      "image": "assets/company_pillar.png"
+    },
+    {
+      "id": "seasoned",
+      "name": "Seasoned",
+      "tier": "Renowned",
+      "family": "Battle service",
+      "rank": 2,
+      "qualification": "Survived 50 battles with the company",
+      "passive": "+3 Maximum Fatigue.",
+      "selected_additional": "+5 Melee Defence.",
+      "image": "assets/seasoned.png"
+    },
+    {
+      "id": "first_bout",
+      "name": "First Bout",
+      "tier": "Common",
+      "family": "Arena",
+      "rank": 1,
+      "qualification": "Won a first arena fight",
+      "passive": "+1 Melee Defence with no adjacent allied brother.",
+      "selected_additional": "+2 Melee Skill with no adjacent allied brother.",
+      "image": "assets/first_bout.png"
+    },
+    {
+      "id": "arena_contender",
+      "name": "Arena Contender",
+      "tier": "Renowned",
+      "family": "Arena",
+      "rank": 3,
+      "qualification": "Won 15 arena fights",
+      "passive": "+2 Melee Defence and +1 Initiative with no adjacent allied brother.",
+      "selected_additional": "An additional +2 Melee Defence and +5 Initiative with no adjacent allied brother.",
+      "image": "assets/arena_contender.png"
+    },
+    {
+      "id": "war_worn",
+      "name": "War-Worn",
+      "tier": "Notable",
+      "family": "Lasting wounds",
+      "rank": 2,
+      "qualification": "Suffered two distinct permanent injuries",
+      "passive": "+3 Maximum Fatigue.",
+      "selected_additional": "+6 Maximum Fatigue and +2 Resolve.",
+      "image": "assets/war_worn.png"
+    },
+    {
+      "id": "beyond_the_last_tale",
+      "name": "Beyond the Last Tale",
+      "tier": "Apocryphal",
+      "family": "Individual distinction",
+      "rank": null,
+      "qualification": "Rejected the ending written by the nameless chronicler.",
+      "passive": "+5 Melee Skill, +5 Ranged Skill and +10 Resolve.",
+      "selected_additional": "The Unwritten Blow: once per battle, arm a single-target weapon strike to hit with certainty and bypass armour. Normal attack costs +15 Fatigue.",
+      "image": "assets/beyond_the_last_tale.png"
+    },
+    {
+      "id": "camp_mentor",
+      "name": "Camp Mentor",
+      "tier": "Renowned",
+      "family": "Teaching",
+      "rank": 2,
+      "qualification": "Taught three different brothers a lasting lesson",
+      "passive": "+4 Resolve with at least two adjacent allied brothers.",
+      "selected_additional": "An additional +8 Resolve, +2 Melee Defence and +2 Ranged Defence with at least two adjacent allied brothers.",
+      "image": "assets/camp_mentor.png"
+    }
+  ],
+  "native_life_events": [
+    {
+      "name": "A lesson at camp",
+      "event": "event.apprentice_learns",
+      "gate": "base",
+      "id": "apprentice"
+    },
+    {
+      "name": "The brawler's lesson",
+      "event": "event.brawler_teaches",
+      "gate": "base",
+      "id": "brawler"
+    },
+    {
+      "name": "Learning from an anatomist",
+      "event": "event.apprentice_vs_anatomist",
+      "gate": "paladins",
+      "id": "anatomist"
+    },
+    {
+      "name": "An oathtaker's lesson",
+      "event": "event.apprentice_vs_oathtaker",
+      "gate": "oathtakers",
+      "id": "oathtaker"
+    },
+    {
+      "name": "A net made at camp",
+      "event": "event.ratcatcher_crafts_net",
+      "gate": "base",
+      "id": "net"
+    },
+    {
+      "name": "Blessed water",
+      "event": "event.monk_crafts_holy_water",
+      "gate": "unhold",
+      "id": "holy_water"
+    },
+    {
+      "name": "Something found on the road",
+      "event": "event.wildman_finds_something",
+      "gate": "base",
+      "id": "find"
+    },
+    {
+      "name": "Taken on as an apprentice",
+      "event": "event.master_no_use_apprentice",
+      "gate": "base",
+      "id": "recruit"
+    },
+    {
+      "name": "Every Oath Fulfilled",
+      "event": "event.oathtakers_all_oaths_complete",
+      "gate": "paladins",
+      "id": "oathtakers_all_oaths_complete"
+    },
+    {
+      "name": "The Company's Fortune",
+      "event": "event.player_is_rich_event",
+      "gate": "base",
+      "id": "player_is_rich"
+    },
+    {
+      "name": "A Smaller Company, A Larger Wage",
+      "event": "event.more_men",
+      "gate": "base",
+      "id": "more_men"
+    },
+    {
+      "name": "A Bow With His Name On It",
+      "event": "event.bowyer_crafts_masterwork",
+      "gate": "base",
+      "id": "bowyer_crafts_masterwork"
+    },
+    {
+      "name": "The Wolf That Stayed",
+      "event": "event.houndmaster_tames_wolf",
+      "gate": "base",
+      "id": "houndmaster_tames_wolf"
+    },
+    {
+      "name": "At the Jousting Lists",
+      "event": "event.jousting_tournament",
+      "gate": "base",
+      "id": "jousting_tournament"
+    },
+    {
+      "name": "An Old Swordsman",
+      "event": "event.aging_swordmaster",
+      "gate": "base",
+      "id": "aging_swordmaster"
+    },
+    {
+      "name": "The Price of Experience",
+      "event": "event.aging_swordmaster_paycut",
+      "gate": "base",
+      "id": "aging_swordmaster_paycut"
+    },
+    {
+      "name": "The Weight of Years",
+      "event": "event.aging_swordmaster_preview",
+      "gate": "base",
+      "id": "aging_swordmaster_preview"
+    },
+    {
+      "name": "An Archer and a Fool",
+      "event": "event.archery_stunt",
+      "gate": "base",
+      "id": "archery_stunt"
+    },
+    {
+      "name": "A Curse on the Road",
+      "event": "event.bad_curse",
+      "gate": "base",
+      "id": "bad_curse"
+    },
+    {
+      "name": "A Claim in Blood",
+      "event": "event.bastard_assassin",
+      "gate": "base",
+      "id": "bastard_assassin"
+    },
+    {
+      "name": "A Butcher's Advice",
+      "event": "event.pointers_from_butcher",
+      "gate": "base",
+      "id": "butcher_gives_pointers"
+    },
+    {
+      "name": "A Cat Above the Road",
+      "event": "event.cat_on_tree",
+      "gate": "base",
+      "id": "cat_on_tree"
+    },
+    {
+      "name": "The Children's Crusade",
+      "event": "event.childrens_crusade",
+      "gate": "base",
+      "id": "childrens_crusade"
+    },
+    {
+      "name": "Drill at Camp",
+      "event": "event.combat_drill",
+      "gate": "base",
+      "id": "combat_drill"
+    },
+    {
+      "name": "A Cow in the Dark",
+      "event": "event.cow_tipping",
+      "gate": "base",
+      "id": "cow_tipping"
+    },
+    {
+      "name": "An Uneasy Companion",
+      "event": "event.creepy_guy",
+      "gate": "base",
+      "id": "creepy_guy"
+    },
+    {
+      "name": "A Word for a Wounded Man",
+      "event": "event.cripple_pep_talk",
+      "gate": "base",
+      "id": "cripple_pep_talk"
+    },
+    {
+      "name": "A Soldier Between Banners",
+      "event": "event.crisis.civilwar_deserter",
+      "gate": "base",
+      "id": "civilwar_deserter"
+    },
+    {
+      "name": "A Hunter of Greenskins",
+      "event": "event.crisis.greenskins_slayer",
+      "gate": "base",
+      "id": "greenskins_slayer"
+    },
+    {
+      "name": "The Orcslayer's Road",
+      "event": "event.crisis.greenskins_slayer_leaves",
+      "gate": "base",
+      "id": "greenskins_slayer_leaves"
+    },
+    {
+      "name": "A War Against the Dead",
+      "event": "event.crisis.undead_crusader",
+      "gate": "base",
+      "id": "undead_crusader"
+    },
+    {
+      "name": "The Crusader's Road",
+      "event": "event.crisis.undead_crusader_leaves",
+      "gate": "base",
+      "id": "undead_crusader_leaves"
+    },
+    {
+      "name": "The Last Rite",
+      "event": "event.cultist_finale",
+      "gate": "base",
+      "id": "cultist_finale"
+    },
+    {
+      "name": "The Old Gods and the New",
+      "event": "event.cultist_vs_old_gods",
+      "gate": "base",
+      "id": "cultist_vs_old_gods"
+    },
+    {
+      "name": "Words Beside the Fire",
+      "event": "event.cultist_vs_uneducated",
+      "gate": "base",
+      "id": "cultist_vs_uneducated"
+    },
+    {
+      "name": "A Test of Courage",
+      "event": "event.dastard_loses_trait",
+      "gate": "base",
+      "id": "dastard_loses_trait"
+    },
+    {
+      "name": "A Man in the Trees",
+      "event": "event.deserter_in_forest",
+      "gate": "base",
+      "id": "deserter_in_forest"
+    },
+    {
+      "name": "A House Left Behind",
+      "event": "event.disowned_noble_reminisces",
+      "gate": "base",
+      "id": "disowned_noble_reminisces"
+    },
+    {
+      "name": "A Missing Draught",
+      "event": "event.addict_steals_potion",
+      "gate": "unhold",
+      "id": "addict_steals_potion"
+    },
+    {
+      "name": "A Return to Health",
+      "event": "event.ailing_recovers",
+      "gate": "unhold",
+      "id": "ailing_recovers"
+    },
+    {
+      "name": "A Fear of Beasts",
+      "event": "event.fear_beasts",
+      "gate": "unhold",
+      "id": "fear_beasts"
+    },
+    {
+      "name": "A Fear of Greenskins",
+      "event": "event.fear_greenskins",
+      "gate": "unhold",
+      "id": "fear_greenskins"
+    },
+    {
+      "name": "A Fear of the Dead",
+      "event": "event.fear_undead",
+      "gate": "unhold",
+      "id": "fear_undead"
+    },
+    {
+      "name": "The Next Draught",
+      "event": "event.gain_addiction",
+      "gate": "unhold",
+      "id": "gain_addiction"
+    },
+    {
+      "name": "A Grudge Against Greenskins",
+      "event": "event.hate_greenskins",
+      "gate": "unhold",
+      "id": "hate_greenskins"
+    },
+    {
+      "name": "A Grudge Against the Dead",
+      "event": "event.hate_undead",
+      "gate": "unhold",
+      "id": "hate_undead"
+    },
+    {
+      "name": "A Knight and a Refugee",
+      "event": "event.hedge_knight_vs_refugee",
+      "gate": "unhold",
+      "id": "hedge_knight_vs_refugee"
+    },
+    {
+      "name": "Without the Bottle",
+      "event": "event.lose_addiction",
+      "gate": "unhold",
+      "id": "lose_addiction"
+    },
+    {
+      "name": "Facing the Beasts",
+      "event": "event.lose_fear_beasts",
+      "gate": "unhold",
+      "id": "lose_fear_beasts"
+    },
+    {
+      "name": "Facing the Greenskins",
+      "event": "event.lose_fear_greenskins",
+      "gate": "unhold",
+      "id": "lose_fear_greenskins"
+    },
+    {
+      "name": "Facing the Dead",
+      "event": "event.lose_fear_undead",
+      "gate": "unhold",
+      "id": "lose_fear_undead"
+    },
+    {
+      "name": "The Air Above Ground",
+      "event": "event.miner_fresh_air",
+      "gate": "unhold",
+      "id": "miner_fresh_air"
+    },
+    {
+      "name": "A Place in the Line",
+      "event": "event.teamplayer_is_bro",
+      "gate": "unhold",
+      "id": "teamplayer_is_bro"
+    },
+    {
+      "name": "Something in the Night",
+      "event": "event.youngling_alp",
+      "gate": "unhold",
+      "id": "youngling_alp"
+    },
+    {
+      "name": "A Man from the North",
+      "event": "event.barbarian_volunteer",
+      "gate": "warriors",
+      "id": "barbarian_volunteer"
+    },
+    {
+      "name": "The Final Rite",
+      "event": "event.cultist_origin_finale",
+      "gate": "warriors",
+      "id": "cultist_origin_finale"
+    },
+    {
+      "name": "Among the Faithful",
+      "event": "event.cultist_origin_flock",
+      "gate": "warriors",
+      "id": "cultist_origin_flock"
+    },
+    {
+      "name": "The Price of Devotion",
+      "event": "event.cultist_origin_sacrifice",
+      "gate": "warriors",
+      "id": "cultist_origin_sacrifice"
+    },
+    {
+      "name": "A Lesson in Devotion",
+      "event": "event.cultist_origin_vs_uneducated",
+      "gate": "warriors",
+      "id": "cultist_origin_vs_uneducated"
+    },
+    {
+      "name": "Another Man on the Run",
+      "event": "event.deserter_origin_volunteer",
+      "gate": "warriors",
+      "id": "deserter_origin_volunteer"
+    },
+    {
+      "name": "A Nobleman in His Cups",
+      "event": "event.drunk_nobleman",
+      "gate": "warriors",
+      "id": "drunk_nobleman"
+    },
+    {
+      "name": "A Race on Horseback",
+      "event": "event.horse_race",
+      "gate": "warriors",
+      "id": "horse_race"
+    },
+    {
+      "name": "A Man of the King's Guard",
+      "event": "event.kings_guard_1",
+      "gate": "warriors",
+      "id": "kings_guard_1"
+    },
+    {
+      "name": "The Guard He Once Kept",
+      "event": "event.kings_guard_2",
+      "gate": "warriors",
+      "id": "kings_guard_2"
+    },
+    {
+      "name": "A Place for a Squire",
+      "event": "event.lone_wolf_origin_squire",
+      "gate": "warriors",
+      "id": "lone_wolf_origin_squire"
+    },
+    {
+      "name": "A Race Across the Snow",
+      "event": "event.sled_race",
+      "gate": "warriors",
+      "id": "sled_race"
+    },
+    {
+      "name": "Dogs Beyond the Firelight",
+      "event": "event.wild_dog_sounds",
+      "gate": "warriors",
+      "id": "wild_dog_sounds"
+    },
+    {
+      "name": "A Dancer on the Road",
+      "event": "event.belly_dancer",
+      "gate": "desert",
+      "id": "belly_dancer"
+    },
+    {
+      "name": "Before the Cannon",
+      "event": "event.cannon_execution",
+      "gate": "desert",
+      "id": "cannon_execution"
+    },
+    {
+      "name": "A Man on a Cross",
+      "event": "event.crisis.holywar_crucified_1",
+      "gate": "desert",
+      "id": "holywar_crucified_1"
+    },
+    {
+      "name": "A Well in the Sands",
+      "event": "event.desert_well",
+      "gate": "desert",
+      "id": "desert_well"
+    },
+    {
+      "name": "A Juggler's Fire",
+      "event": "event.fire_juggler",
+      "gate": "desert",
+      "id": "fire_juggler"
+    },
+    {
+      "name": "A New Prisoner",
+      "event": "event.manhunters_origin_capture_prisoner",
+      "gate": "desert",
+      "id": "manhunters_origin_capture_prisoner"
+    },
+    {
+      "name": "Men from the Sea",
+      "event": "event.pirates",
+      "gate": "desert",
+      "id": "pirates"
+    },
+    {
+      "name": "The Black Book",
+      "event": "event.read_black_book",
+      "gate": "desert",
+      "id": "read_black_book"
+    },
+    {
+      "name": "A Man from the Arena",
+      "event": "event.retired_gladiator",
+      "gate": "desert",
+      "id": "retired_gladiator"
+    },
+    {
+      "name": "Doubts at the Dissection Table",
+      "event": "event.anatomist_bummed_at_mutations",
+      "gate": "paladins",
+      "id": "anatomist_bummed_at_mutations"
+    },
+    {
+      "name": "Two Men of Medicine",
+      "event": "event.anatomist_confronts_healer",
+      "gate": "paladins",
+      "id": "anatomist_confronts_healer"
+    },
+    {
+      "name": "An Unfamiliar Ailment",
+      "event": "event.anatomist_helps_blighted_guy_1",
+      "gate": "paladins",
+      "id": "anatomist_helps_blighted_guy_1"
+    },
+    {
+      "name": "The Patient's Return",
+      "event": "event.anatomist_helps_blighted_guy_2",
+      "gate": "paladins",
+      "id": "anatomist_helps_blighted_guy_2"
+    },
+    {
+      "name": "A Man of Anatomy",
+      "event": "event.anatomist_joins",
+      "gate": "paladins",
+      "id": "anatomist_joins"
+    },
+    {
+      "name": "The Price of Alteration",
+      "event": "event.anatomist_ok_with_mutations",
+      "gate": "paladins",
+      "id": "anatomist_ok_with_mutations"
+    },
+    {
+      "name": "The Blood of Noblemen",
+      "event": "event.anatomist_reflects_on_nobles",
+      "gate": "paladins",
+      "id": "anatomist_reflects_on_nobles"
+    },
+    {
+      "name": "A Spider's Work",
+      "event": "event.anatomist_reflects_on_webknechts",
+      "gate": "paladins",
+      "id": "anatomist_reflects_on_webknechts"
+    },
+    {
+      "name": "An Ailing Companion",
+      "event": "event.anatomist_vs_ailing",
+      "gate": "paladins",
+      "id": "anatomist_vs_ailing"
+    },
+    {
+      "name": "A Shortness of Breath",
+      "event": "event.anatomist_vs_asthmatic",
+      "gate": "paladins",
+      "id": "anatomist_vs_asthmatic"
+    },
+    {
+      "name": "The Shape of a Foot",
+      "event": "event.anatomist_vs_clubfooted",
+      "gate": "paladins",
+      "id": "anatomist_vs_clubfooted"
+    },
+    {
+      "name": "A Sound Pair of Lungs",
+      "event": "event.anatomist_vs_ironlungs",
+      "gate": "paladins",
+      "id": "anatomist_vs_iron_lungs"
+    },
+    {
+      "name": "A Splinter and a Scholar",
+      "event": "event.anatomist_vs_splinter",
+      "gate": "paladins",
+      "id": "anatomist_vs_splinter"
+    },
+    {
+      "name": "A Skull for Study",
+      "event": "event.anatomist_wants_skull",
+      "gate": "paladins",
+      "id": "anatomist_wants_skull"
+    },
+    {
+      "name": "A Fight for a Purse",
+      "event": "event.brawler_throw_fight",
+      "gate": "paladins",
+      "id": "brawler_throw_fight"
+    },
+    {
+      "name": "Two Men Without a Banner",
+      "event": "event.disowned_noble_vs_deserter",
+      "gate": "paladins",
+      "id": "disowned_noble_vs_deserter"
+    },
+    {
+      "name": "An Offer from Home",
+      "event": "event.disowned_noble_welcomed_back",
+      "gate": "paladins",
+      "id": "disowned_noble_welcomed_back"
+    },
+    {
+      "name": "An Unwelcome Question",
+      "event": "event.eunuch_vs_insecure",
+      "gate": "paladins",
+      "id": "eunuch_vs_insecure"
+    },
+    {
+      "name": "Flesh and the Fighting Man",
+      "event": "event.gladiator_origin_vs_anatomist",
+      "gate": "paladins",
+      "id": "gladiator_origin_vs_anatomist"
+    },
+    {
+      "name": "An Old Crime",
+      "event": "event.killer_on_the_run_reminisces",
+      "gate": "paladins",
+      "id": "killer_on_the_run_reminisces"
+    },
+    {
+      "name": "A Hunter of Lindwurms",
+      "event": "event.crisis.lindwurm_slayer",
+      "gate": "paladins",
+      "id": "lindwurm_slayer"
+    },
+    {
+      "name": "The Missing Children",
+      "event": "event.missing_kids",
+      "gate": "paladins",
+      "id": "missing_kids"
+    },
+    {
+      "name": "A Changed Companion",
+      "event": "event.mutated_gladiator_annoys_others",
+      "gate": "paladins",
+      "id": "mutated_gladiator_annoys_others"
+    },
+    {
+      "name": "The Broken Oath",
+      "event": "event.oathbreaker",
+      "gate": "paladins",
+      "id": "oathbreaker"
+    },
+    {
+      "name": "Good Company for an Oath",
+      "event": "event.oathtaker_happy_with_company",
+      "gate": "paladins",
+      "id": "oathtaker_happy_with_company"
+    },
+    {
+      "name": "A Man with an Oath",
+      "event": "event.oathtaker_joins",
+      "gate": "paladins",
+      "id": "oathtaker_joins"
+    },
+    {
+      "name": "An Oath and a Cracked Skull",
+      "event": "event.oathtakers_skull_cracked",
+      "gate": "paladins",
+      "id": "oathtakers_skull_cracked"
+    },
+    {
+      "name": "A Shadow on the Table",
+      "event": "event.shadow_dissection",
+      "gate": "paladins",
+      "id": "shadow_dissection"
+    },
+    {
+      "name": "A Scribe on the Road",
+      "event": "event.strange_scribe",
+      "gate": "paladins",
+      "id": "strange_scribe"
+    },
+    {
+      "name": "Men for the Banner",
+      "event": "event.volunteers",
+      "gate": "paladins",
+      "id": "volunteers"
+    },
+    {
+      "name": "A Poor Morning's Account",
+      "event": "event.drunkard_loses_stuff",
+      "gate": "base",
+      "id": "drunkard_loses_stuff"
+    },
+    {
+      "name": "A Lesson Beside the Fire",
+      "event": "event.education",
+      "gate": "base",
+      "id": "education"
+    },
+    {
+      "name": "An Old Hand at Farm Work",
+      "event": "event.farmer_old_tricks",
+      "gate": "base",
+      "id": "farmer_old_tricks"
+    },
+    {
+      "name": "A Belt Drawn Tighter",
+      "event": "event.fat_guy_gets_fit",
+      "gate": "base",
+      "id": "fat_guy_gets_fit"
+    },
+    {
+      "name": "Two Kinds of Penance",
+      "event": "event.flagellant_vs_monk",
+      "gate": "base",
+      "id": "flagellant_vs_monk"
+    },
+    {
+      "name": "The Closing of Old Wounds",
+      "event": "event.flagellants_wounds_heal",
+      "gate": "base",
+      "id": "flagellants_wounds_heal"
+    },
+    {
+      "name": "A Belt Let Out",
+      "event": "event.glutton_gets_fat",
+      "gate": "base",
+      "id": "glutton_gets_fat"
+    },
+    {
+      "name": "A Larger Share",
+      "event": "event.greedy_demands_raise",
+      "gate": "base",
+      "id": "greedy_demands_raise"
+    },
+    {
+      "name": "Two Knights at One Fire",
+      "event": "event.hedgeknight_vs_hedgeknight",
+      "gate": "base",
+      "id": "hedgeknight_vs_hedgeknight"
+    },
+    {
+      "name": "The Historian's Text",
+      "event": "event.historian_mysterious_text",
+      "gate": "base",
+      "id": "historian_mysterious_text"
+    },
+    {
+      "name": "A Man Behind Bars",
+      "event": "event.imprisoned_wildman",
+      "gate": "base",
+      "id": "imprisoned_wildman"
+    },
+    {
+      "name": "One Trick Too Many",
+      "event": "event.juggler_tempts_fate",
+      "gate": "base",
+      "id": "juggler_tempts_fate"
+    },
+    {
+      "name": "An Unsettling Bedfellow",
+      "event": "event.killer_vs_others",
+      "gate": "base",
+      "id": "killer_vs_others"
+    },
+    {
+      "name": "The Law Comes Calling",
+      "event": "event.lawmen_after_criminal",
+      "gate": "base",
+      "id": "lawmen_after_criminal"
+    },
+    {
+      "name": "A Missing Melon",
+      "event": "event.melon_thief",
+      "gate": "base",
+      "id": "melon_thief"
+    },
+    {
+      "name": "Two Men of the Cloth",
+      "event": "event.monk_vs_monk",
+      "gate": "base",
+      "id": "monk_vs_monk"
+    },
+    {
+      "name": "A Run in the Mountains",
+      "event": "event.mountain_running",
+      "gate": "base",
+      "id": "mountain_running"
+    },
+    {
+      "name": "The Price of a Noble Name",
+      "event": "event.noble_more_pay_lowborn",
+      "gate": "base",
+      "id": "noble_more_pay_lowborn"
+    },
+    {
+      "name": "An Old Hand and a Bottle",
+      "event": "event.oldguard_becomes_drunkard",
+      "gate": "base",
+      "id": "oldguard_becomes_drunkard"
+    },
+    {
+      "name": "A Man Tired of Fighting",
+      "event": "event.peacenik",
+      "gate": "base",
+      "id": "peacenik"
+    },
+    {
+      "name": "A Peddler's Bargain",
+      "event": "event.peddler_deal",
+      "gate": "base",
+      "id": "peddler_deal"
+    },
+    {
+      "name": "An Old Acquaintance",
+      "event": "event.pimp_vs_harlot",
+      "gate": "base",
+      "id": "pimp_vs_harlot"
+    },
+    {
+      "name": "A New Man's Mistake",
+      "event": "event.rookie_gets_hurt",
+      "gate": "base",
+      "id": "rookie_gets_hurt"
+    },
+    {
+      "name": "Men Fleeing Their Work",
+      "event": "event.runaway_laborers",
+      "gate": "base",
+      "id": "runaway_laborers"
+    },
+    {
+      "name": "A Run Around Camp",
+      "event": "event.running_around",
+      "gate": "base",
+      "id": "running_around"
+    },
+    {
+      "name": "A Man Marked for Sacrifice",
+      "event": "event.sacrificed_man",
+      "gate": "base",
+      "id": "sacrificed_man"
+    },
+    {
+      "name": "A Better Offer",
+      "event": "event.sellsword_gets_better_deal",
+      "gate": "base",
+      "id": "sellsword_gets_better_deal"
+    },
+    {
+      "name": "A Contest of Aim",
+      "event": "event.shooting_contest",
+      "gate": "base",
+      "id": "shooting_contest"
+    },
+    {
+      "name": "A Little More Supper",
+      "event": "event.spartan_should_eat_more",
+      "gate": "base",
+      "id": "spartan_should_eat_more"
+    },
+    {
+      "name": "A Place Left Empty",
+      "event": "event.desertion",
+      "gate": "base",
+      "id": "desertion"
+    },
+    {
+      "name": "A Squire and a Knight",
+      "event": "event.squire_vs_hedge_knight",
+      "gate": "base",
+      "id": "squire_vs_hedge_knight"
+    },
+    {
+      "name": "A Trial of Strength",
+      "event": "event.strength_contest",
+      "gate": "base",
+      "id": "strength_contest"
+    },
+    {
+      "name": "A Woman Accused",
+      "event": "event.supposed_witch",
+      "gate": "base",
+      "id": "supposed_witch"
+    },
+    {
+      "name": "A Swordsman's Lesson",
+      "event": "event.swordmaster_teaches",
+      "gate": "base",
+      "id": "swordmaster_teaches"
+    },
+    {
+      "name": "The Tailor's New Material",
+      "event": "event.tailor_werewolf_hide_armor",
+      "gate": "without_unhold",
+      "id": "tailor_werewolf_hide_armor"
+    },
+    {
+      "name": "The Horseman",
+      "event": "event.the_horseman",
+      "gate": "base",
+      "id": "the_horseman"
+    },
+    {
+      "name": "A Hand in the Wrong Purse",
+      "event": "event.thief_caught",
+      "gate": "base",
+      "id": "thief_caught"
+    },
+    {
+      "name": "A Wild Man at Camp",
+      "event": "event.wildman_causes_havoc",
+      "gate": "base",
+      "id": "wildman_causes_havoc"
+    },
+    {
+      "name": "The Weight of a Crown",
+      "event": "event.wildman_testing_money",
+      "gate": "base",
+      "id": "wildman_testing_money"
+    }
+  ],
+  "coverage": [
+    "installation and saves",
+    "all 37 distinctions",
+    "highest-family passive and one-active rule",
+    "one lifetime Mythical point",
+    "Apocryphal strike",
+    "all 145 native events",
+    "Record 16 living cells",
+    "Chronicle filters",
+    "notes and titles",
+    "post-battle honours",
+    "Fallen and Former archives",
+    "retirement memories",
+    "two production MSU options",
+    "optional integrations"
+  ]
+}

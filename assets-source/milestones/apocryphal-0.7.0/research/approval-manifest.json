@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "approval_date": "2026-10-14",
+  "status": "user_approved_research_not_implemented",
+  "approved_by": "user in this research chat",
+  "user_approval_quote": "but i like the artwork (considere it approved) for both the border and the art. I also like the skill, the passive, the flow/idea, etc.",
+  "approved_scope": [
+    "v2 full medal artwork",
+    "v2 isolated Apocryphal frame artwork",
+    "Beyond the Last Tale narrative flow",
+    "one campaign story, one chosen brother, at most one award",
+    "passive: +5 Melee Skill, +5 Ranged Skill, +10 Resolve",
+    "selected active: The Unwritten Blow, as specified in APPROVED_DESIGN.md",
+    "obituary final sentence: His story ended. He did not."
+  ],
+  "artwork": [
+    {
+      "file": "beyond-the-last-tale-concept-v2.png",
+      "sha256": "eadc878573614e52c549e7cf13245710d3efffc893d3b875e93876ac3e609fc6",
+      "bytes": 2429040,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "role": "approved full medal master",
+      "generated_original": "Generated concept for full medal master"
+    },
+    {
+      "file": "apocryphal-frame-concept-v2.png",
+      "sha256": "e0631e63778bc37681588797192f259a89ef2b1f34979e5835a10cafaba6ea98",
+      "bytes": 1065013,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "role": "approved empty Apocryphal frame master",
+      "generated_original": "Generated concept for empty Apocryphal frame master"
+    }
+  ],
+  "method": "built-in ImageGen",
+  "runtime_implemented": false,
+  "gameplay_tested": false,
+  "production_derivatives_approved": false,
+  "prior_v1_crown_laurel_design": "rejected; not included",
+  "authoritative_design": "APPROVED_DESIGN.md",
+  "copied_prompts": "Historical generation-time metadata is preserved verbatim. This manifest records the later user approval."
+}

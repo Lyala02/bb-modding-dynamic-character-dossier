@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "importDate": "2026-10-14",
+  "source": "approved local research handoff apocryphal-beyond-the-last-tale-2026-10-14",
+  "sourceBytesPreserved": true,
+  "runtimeImplemented": false,
+  "productionDerivativesApproved": false,
+  "files": [
+    {
+      "file": "apocryphal-frame-concept-v2.png",
+      "sha256": "e0631e63778bc37681588797192f259a89ef2b1f34979e5835a10cafaba6ea98",
+      "bytes": 1065013
+    },
+    {
+      "file": "approval-manifest.json",
+      "sha256": "5dc2c4b8c58458d663d9f2740e55b0839c4e51752d27925efcc1993cfb38134b",
+      "bytes": 1843
+    },
+    {
+      "file": "APPROVED_DESIGN.md",
+      "sha256": "f48b2020fcd71e0883524563ba05896fd8c70b1502faebbb324144f778f824e5",
+      "bytes": 7558
+    },
+    {
+      "file": "beyond-the-last-tale-concept-v2.png",
+      "sha256": "eadc878573614e52c549e7cf13245710d3efffc893d3b875e93876ac3e609fc6",
+      "bytes": 2429040
+    },
+    {
+      "file": "beyond-the-last-tale-review-v2.html",
+      "sha256": "289417fc0eff1e04a78a3a9aa5c49f42f88df6efd3370eecae32b4d932854297",
+      "bytes": 3564
+    },
+    {
+      "file": "beyond-the-last-tale-review-v2.png",
+      "sha256": "48da6b72d69fe2a545e311cd217985363b770bc17fcaf816b32ab05f9122ffb2",
+      "bytes": 323005
+    },
+    {
+      "file": "IMPLEMENTATION_CHAT_PROMPT.md",
+      "sha256": "ddd1ce6883273751f512e5cf4ba8c447c3c1ea60fdc00391780b9f8f1a7eeca4",
+      "bytes": 1658
+    },
+    {
+      "file": "mythical-reference.png",
+      "sha256": "4e324327026bf1457a4262fe9091a283b5176184c63e62d0c5c51342f0a17a9f",
+      "bytes": 917435
+    },
+    {
+      "file": "README.md",
+      "sha256": "eab015ed643c8aaa44a37a422c820c9de320142918b2912d2e98cd881a7a828f",
+      "bytes": 2397
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "sha256": "d263dfe0ec32957023eaadffee4afde1db9f9e4bfb59efe67510ecf2eab0a5f5",
+      "bytes": 693
+    }
+  ]
+}

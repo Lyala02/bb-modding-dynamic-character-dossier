@@ -1,0 +1,68 @@
+{
+  "status": "pending-human-review",
+  "assets": [
+    {
+      "title": "Camp Mentor",
+      "repository": "dcd",
+      "path": "mod/gfx/ui/milestones/dcd_060/camp_mentor.png",
+      "sha256": "ce69dd43f1445b4ab00e258490b55db04553289963781cfd5c48300bd9bc7607",
+      "nativeSize": 56
+    },
+    {
+      "title": "Tools for the Dead",
+      "repository": "bb-modding-narrative-expansion",
+      "path": "mod/gfx/ui/events/ne_tools_for_the_dead.png",
+      "sha256": "0552081c5258e90e589800083b9f75f103463bb11dc0e3574d60e0bf1db03128",
+      "nativeSize": 210
+    },
+    {
+      "title": "The Broken Ferry",
+      "repository": "bb-modding-narrative-expansion",
+      "path": "mod/gfx/ui/events/ne_broken_ferry.png",
+      "sha256": "ff090a2b1317c479b955d59e08f170d6d45fcd1e49d928206b95d356f17a1042",
+      "nativeSize": 210
+    },
+    {
+      "title": "The Wrong Colours",
+      "repository": "bb-modding-narrative-expansion",
+      "path": "mod/gfx/ui/events/ne_wrong_colours.png",
+      "sha256": "8a325027c16aaf3585b0cf109e1ed01b5e8eba07ae59b53f4d9305e0ba08c693",
+      "nativeSize": 210
+    },
+    {
+      "title": "The Shield and the Door",
+      "repository": "bb-modding-narrative-expansion",
+      "path": "mod/gfx/ui/events/ne_shield_and_door.png",
+      "sha256": "28295568428c06d2540b32a039852ecca40ce7e62a35ca9bf208ddb129cc89f8",
+      "nativeSize": 210
+    },
+    {
+      "title": "Ten Breaths Before the Shot",
+      "repository": "bb-modding-narrative-expansion",
+      "path": "mod/gfx/ui/events/ne_ten_breaths_before_shot.png",
+      "sha256": "16b67b289551ee559fbcb1d172902907edf7c4148c33b64897e2dfb92895cac9",
+      "nativeSize": 210
+    },
+    {
+      "title": "Corpse Carter",
+      "repository": "ne",
+      "path": "mod/gfx/ui/backgrounds/ne_corpse_carter.png",
+      "sha256": "f785f2ca9f160a42442cb7f28be7aac5c0d46cff1517d02a3f6cb69f2e880064",
+      "nativeSize": 56
+    },
+    {
+      "title": "Tollboat Hand",
+      "repository": "ne",
+      "path": "mod/gfx/ui/backgrounds/ne_tollboat_hand.png",
+      "sha256": "253480fd9e06dc9cb31ce1e384e41a0b18913cb2283eb16c668f96b8ef2faf6b",
+      "nativeSize": 56
+    },
+    {
+      "title": "Disbanded Levy",
+      "repository": "ne",
+      "path": "mod/gfx/ui/backgrounds/ne_disbanded_levy.png",
+      "sha256": "1471e99ac49c4cc4fc37eaae81b8f766f2ba49b3fbec126868fae40a1859a535",
+      "nativeSize": 56
+    }
+  ]
+}
